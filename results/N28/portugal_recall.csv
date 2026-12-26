@@ -1,0 +1,101 @@
+cohort,method,type,recall
+Portugal,revised,alfalfa_lucerne,0.2
+Portugal,revised,apples,0.061224489795918366
+Portugal,revised,beans,0.0
+Portugal,revised,fallow_land_not_crop,0.26422764227642276
+Portugal,revised,fresh_vegetables,0.18305084745762712
+Portugal,revised,grain_maize_corn_popcorn,0.2627986348122867
+Portugal,revised,oats,0.0
+Portugal,revised,pasture_meadow_grassland_grass,0.005917159763313609
+Portugal,revised,potatoes,0.1
+Portugal,revised,rye,0.14925373134328357
+Portugal,current version,alfalfa_lucerne,0.2
+Portugal,current version,apples,0.061224489795918366
+Portugal,current version,beans,0.0
+Portugal,current version,fallow_land_not_crop,0.26422764227642276
+Portugal,current version,fresh_vegetables,0.18305084745762712
+Portugal,current version,grain_maize_corn_popcorn,0.2627986348122867
+Portugal,current version,oats,0.0
+Portugal,current version,pasture_meadow_grassland_grass,0.005917159763313609
+Portugal,current version,potatoes,0.1
+Portugal,current version,rye,0.14925373134328357
+Portugal,"DE, against every type",alfalfa_lucerne,0.2
+Portugal,"DE, against every type",apples,0.08163265306122448
+Portugal,"DE, against every type",beans,0.015384615384615385
+Portugal,"DE, against every type",fallow_land_not_crop,0.23170731707317074
+Portugal,"DE, against every type",fresh_vegetables,0.12542372881355932
+Portugal,"DE, against every type",grain_maize_corn_popcorn,0.1945392491467577
+Portugal,"DE, against every type",oats,0.006097560975609756
+Portugal,"DE, against every type",pasture_meadow_grassland_grass,0.0
+Portugal,"DE, against every type",potatoes,0.07142857142857142
+Portugal,"DE, against every type",rye,0.29850746268656714
+Portugal,k-TSP (own search),alfalfa_lucerne,0.2
+Portugal,k-TSP (own search),apples,0.04081632653061224
+Portugal,k-TSP (own search),beans,0.0
+Portugal,k-TSP (own search),fallow_land_not_crop,0.17073170731707318
+Portugal,k-TSP (own search),fresh_vegetables,0.0711864406779661
+Portugal,k-TSP (own search),grain_maize_corn_popcorn,0.15358361774744028
+Portugal,k-TSP (own search),oats,0.0
+Portugal,k-TSP (own search),pasture_meadow_grassland_grass,0.009861932938856016
+Portugal,k-TSP (own search),potatoes,0.07857142857142857
+Portugal,k-TSP (own search),rye,0.3582089552238806
+Portugal,"DE, one-vs-rest",alfalfa_lucerne,0.0
+Portugal,"DE, one-vs-rest",apples,0.02040816326530612
+Portugal,"DE, one-vs-rest",beans,0.0
+Portugal,"DE, one-vs-rest",fallow_land_not_crop,0.47560975609756095
+Portugal,"DE, one-vs-rest",fresh_vegetables,0.11864406779661017
+Portugal,"DE, one-vs-rest",grain_maize_corn_popcorn,0.16040955631399317
+Portugal,"DE, one-vs-rest",oats,0.006097560975609756
+Portugal,"DE, one-vs-rest",pasture_meadow_grassland_grass,0.015779092702169626
+Portugal,"DE, one-vs-rest",potatoes,0.05714285714285714
+Portugal,"DE, one-vs-rest",rye,0.029850746268656716
+Portugal,LASSO stability selection,alfalfa_lucerne,0.0
+Portugal,LASSO stability selection,apples,0.02040816326530612
+Portugal,LASSO stability selection,beans,0.0
+Portugal,LASSO stability selection,fallow_land_not_crop,0.12601626016260162
+Portugal,LASSO stability selection,fresh_vegetables,0.16271186440677965
+Portugal,LASSO stability selection,grain_maize_corn_popcorn,0.16723549488054607
+Portugal,LASSO stability selection,oats,0.0
+Portugal,LASSO stability selection,pasture_meadow_grassland_grass,0.0039447731755424065
+Portugal,LASSO stability selection,potatoes,0.02857142857142857
+Portugal,LASSO stability selection,rye,0.5671641791044776
+Portugal,up genes only,alfalfa_lucerne,0.4
+Portugal,up genes only,apples,0.02040816326530612
+Portugal,up genes only,beans,0.015384615384615385
+Portugal,up genes only,fallow_land_not_crop,0.012195121951219513
+Portugal,up genes only,fresh_vegetables,0.0
+Portugal,up genes only,grain_maize_corn_popcorn,0.07167235494880546
+Portugal,up genes only,oats,0.006097560975609756
+Portugal,up genes only,pasture_meadow_grassland_grass,0.0039447731755424065
+Portugal,up genes only,potatoes,0.07857142857142857
+Portugal,up genes only,rye,0.04477611940298507
+Portugal,"minimum AUC, same size",alfalfa_lucerne,0.2
+Portugal,"minimum AUC, same size",apples,0.0
+Portugal,"minimum AUC, same size",beans,0.015384615384615385
+Portugal,"minimum AUC, same size",fallow_land_not_crop,0.14634146341463414
+Portugal,"minimum AUC, same size",fresh_vegetables,0.10508474576271186
+Portugal,"minimum AUC, same size",grain_maize_corn_popcorn,0.22866894197952217
+Portugal,"minimum AUC, same size",oats,0.0
+Portugal,"minimum AUC, same size",pasture_meadow_grassland_grass,0.009861932938856016
+Portugal,"minimum AUC, same size",potatoes,0.2571428571428571
+Portugal,"minimum AUC, same size",rye,0.1044776119402985
+Portugal,no certification,alfalfa_lucerne,0.2
+Portugal,no certification,apples,0.02040816326530612
+Portugal,no certification,beans,0.0
+Portugal,no certification,fallow_land_not_crop,0.12195121951219512
+Portugal,no certification,fresh_vegetables,0.07796610169491526
+Portugal,no certification,grain_maize_corn_popcorn,0.20136518771331058
+Portugal,no certification,oats,0.0
+Portugal,no certification,pasture_meadow_grassland_grass,0.007889546351084813
+Portugal,no certification,potatoes,0.05714285714285714
+Portugal,no certification,rye,0.3582089552238806
+Portugal,"our pipeline, others pooled",alfalfa_lucerne,0.2
+Portugal,"our pipeline, others pooled",apples,0.04081632653061224
+Portugal,"our pipeline, others pooled",beans,0.015384615384615385
+Portugal,"our pipeline, others pooled",fallow_land_not_crop,0.524390243902439
+Portugal,"our pipeline, others pooled",fresh_vegetables,0.08813559322033898
+Portugal,"our pipeline, others pooled",grain_maize_corn_popcorn,0.27303754266211605
+Portugal,"our pipeline, others pooled",oats,0.0
+Portugal,"our pipeline, others pooled",pasture_meadow_grassland_grass,0.01775147928994083
+Portugal,"our pipeline, others pooled",potatoes,0.06428571428571428
+Portugal,"our pipeline, others pooled",rye,0.05970149253731343

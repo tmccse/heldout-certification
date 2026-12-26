@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article and this repository."
+title: "Held-out certification of class-identifying features: code and results"
+type: software
+authors:
+  - family-names: Chowdhury
+    given-names: Tareque Mohmud
+    affiliation: "Department of Computer Science and Engineering, Islamic University of Technology, Gazipur 1704, Bangladesh"
+    email: tareque@iut-dhaka.edu
+  - family-names: Kamal
+    given-names: Abu Raihan Mostofa
+    affiliation: "Department of Computer Science and Engineering, Islamic University of Technology, Gazipur 1704, Bangladesh"
+license: MIT
+version: "1.0"
+keywords:
+  - feature selection
+  - sample splitting
+  - replication
+  - abstention
+  - RNA sequencing
+  - cancer classification

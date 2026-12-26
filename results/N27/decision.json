@@ -1,0 +1,8 @@
+{
+ "adopt": true,
+ "1. every RNA-seq type with a panel keeps one": true,
+ "2. RNA-seq replication at least 0.90": true,
+ "3. other datasets: replication at least 0.50": true,
+ "4. more classes with a panel, nowhere fewer": true,
+ "5. more validated classes, nowhere fewer": true
+}

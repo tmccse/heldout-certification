@@ -1,0 +1,19 @@
+# downloads and expression matrices (recreated by the notebooks)
+*.npy
+*.npz
+*.parquet
+*.zip
+data/**/raw/
+# fitted models and search caches; the frozen models are kept
+*.pkl
+!results/*/frozen/*.pkl
+results/**/progress.log
+results/simulation_rerun/
+log/
+# Python and Jupyter
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+.env
+.DS_Store

@@ -1,0 +1,9 @@
+{
+  "python": "3.10.12",
+  "platform": "Linux-6.17.2-1-pve-x86_64-with-glibc2.35",
+  "numpy": "2.2.6",
+  "scipy": "1.15.3",
+  "sklearn": "1.7.2",
+  "boruta": "0.4.3",
+  "R": "R version 4.5.3 (2026-03-11) | multiclassPairs 0.4.3 | switchBox 1.46.0"
+}

@@ -1,0 +1,13 @@
+# Versions of the original run (Python 3.10.12). The versions of each step are in results/N*/versions.json.
+numpy==2.2.6
+scipy==1.15.3
+pandas==2.3.3
+scikit-learn==1.7.2
+joblib
+matplotlib
+requests
+tqdm
+pyarrow
+boruta==0.4.3
+jupyterlab
+pytest

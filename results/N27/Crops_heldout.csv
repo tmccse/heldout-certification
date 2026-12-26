@@ -1,0 +1,390 @@
+version,class,fold,rank,conditions,prevalence,hardest,min_auc
+current,alfalfa_lucerne,0,0,,,,
+revised,alfalfa_lucerne,0,0,,,,
+"revised, contrasts only",alfalfa_lucerne,0,0,,,,
+current,apples,0,0,,,,
+revised,apples,0,0,,,,
+"revised, contrasts only",apples,0,0,,,,
+current,aromatic_medicinal_culinary_plants_spices_herbs,0,0,,,,
+revised,aromatic_medicinal_culinary_plants_spices_herbs,0,0,,,,
+"revised, contrasts only",aromatic_medicinal_culinary_plants_spices_herbs,0,0,,,,
+current,beans,0,0,,,,
+revised,beans,0,0,,,,
+"revised, contrasts only",beans,0,0,,,,
+current,blackcurrant_cassis,0,0,,,,
+revised,blackcurrant_cassis,0,0,,,,
+"revised, contrasts only",blackcurrant_cassis,0,0,,,,
+current,buckwheat,0,0,,,,
+revised,buckwheat,0,1,2.0,0.5267857142857143,grain_maize_corn_popcorn,0.7915451895043731
+"revised, contrasts only",buckwheat,0,1,2.0,0.5267857142857143,grain_maize_corn_popcorn,0.7915451895043731
+current,clover,0,0,,,,
+revised,clover,0,0,,,,
+"revised, contrasts only",clover,0,0,,,,
+current,fallow_land_not_crop,0,0,,,,
+revised,fallow_land_not_crop,0,0,,,,
+"revised, contrasts only",fallow_land_not_crop,0,0,,,,
+current,fresh_vegetables,0,0,,,,
+revised,fresh_vegetables,0,0,,,,
+"revised, contrasts only",fresh_vegetables,0,0,,,,
+current,grain_maize_corn_popcorn,0,1,1.0,0.5555555555555556,alfalfa_lucerne,0.8839488176222872
+current,grain_maize_corn_popcorn,0,2,1.0,0.5873015873015873,apples,0.8543733465608465
+revised,grain_maize_corn_popcorn,0,1,1.0,0.5555555555555556,alfalfa_lucerne,0.8839488176222872
+revised,grain_maize_corn_popcorn,0,2,1.0,0.5873015873015873,apples,0.8543733465608465
+"revised, contrasts only",grain_maize_corn_popcorn,0,1,1.0,0.5555555555555556,alfalfa_lucerne,0.8839488176222872
+"revised, contrasts only",grain_maize_corn_popcorn,0,2,1.0,0.5873015873015873,apples,0.8543733465608465
+current,hippophae_sea_buckthorns_seaberry,0,0,,,,
+revised,hippophae_sea_buckthorns_seaberry,0,0,,,,
+"revised, contrasts only",hippophae_sea_buckthorns_seaberry,0,0,,,,
+current,oats,0,0,,,,
+revised,oats,0,0,,,,
+"revised, contrasts only",oats,0,0,,,,
+current,pasture_meadow_grassland_grass,0,0,,,,
+revised,pasture_meadow_grassland_grass,0,0,,,,
+"revised, contrasts only",pasture_meadow_grassland_grass,0,0,,,,
+current,peas,0,0,,,,
+revised,peas,0,0,,,,
+"revised, contrasts only",peas,0,0,,,,
+current,potatoes,0,0,,,,
+revised,potatoes,0,0,,,,
+"revised, contrasts only",potatoes,0,0,,,,
+current,rye,0,0,,,,
+revised,rye,0,0,,,,
+"revised, contrasts only",rye,0,0,,,,
+current,spring_barley,0,0,,,,
+revised,spring_barley,0,0,,,,
+"revised, contrasts only",spring_barley,0,0,,,,
+current,spring_common_soft_wheat,0,0,,,,
+revised,spring_common_soft_wheat,0,0,,,,
+"revised, contrasts only",spring_common_soft_wheat,0,0,,,,
+current,strawberries,0,0,,,,
+revised,strawberries,0,0,,,,
+"revised, contrasts only",strawberries,0,0,,,,
+current,winter_barley,0,0,,,,
+revised,winter_barley,0,0,,,,
+"revised, contrasts only",winter_barley,0,0,,,,
+current,winter_common_soft_wheat,0,0,,,,
+revised,winter_common_soft_wheat,0,0,,,,
+"revised, contrasts only",winter_common_soft_wheat,0,0,,,,
+current,winter_rapeseed_rape,0,1,1.0,0.9301587301587302,peas,0.9741005291005292
+current,winter_rapeseed_rape,0,2,1.0,0.8126984126984127,beans,0.9654761904761905
+current,winter_rapeseed_rape,0,3,1.0,0.6634920634920635,peas,0.9263227513227512
+revised,winter_rapeseed_rape,0,1,1.0,0.9301587301587302,peas,0.9741005291005292
+revised,winter_rapeseed_rape,0,2,1.0,0.8126984126984127,beans,0.9654761904761905
+revised,winter_rapeseed_rape,0,3,1.0,0.6634920634920635,peas,0.9263227513227512
+"revised, contrasts only",winter_rapeseed_rape,0,1,1.0,0.9301587301587302,peas,0.9741005291005292
+"revised, contrasts only",winter_rapeseed_rape,0,2,1.0,0.8126984126984127,beans,0.9654761904761905
+"revised, contrasts only",winter_rapeseed_rape,0,3,1.0,0.6634920634920635,peas,0.9263227513227512
+current,winter_triticale,0,0,,,,
+revised,winter_triticale,0,0,,,,
+"revised, contrasts only",winter_triticale,0,0,,,,
+current,alfalfa_lucerne,1,0,,,,
+revised,alfalfa_lucerne,1,0,,,,
+"revised, contrasts only",alfalfa_lucerne,1,0,,,,
+current,apples,1,0,,,,
+revised,apples,1,0,,,,
+"revised, contrasts only",apples,1,0,,,,
+current,aromatic_medicinal_culinary_plants_spices_herbs,1,0,,,,
+revised,aromatic_medicinal_culinary_plants_spices_herbs,1,0,,,,
+"revised, contrasts only",aromatic_medicinal_culinary_plants_spices_herbs,1,0,,,,
+current,beans,1,0,,,,
+revised,beans,1,0,,,,
+"revised, contrasts only",beans,1,0,,,,
+current,blackcurrant_cassis,1,0,,,,
+revised,blackcurrant_cassis,1,0,,,,
+"revised, contrasts only",blackcurrant_cassis,1,0,,,,
+current,buckwheat,1,0,,,,
+revised,buckwheat,1,1,2.0,0.550561797752809,grain_maize_corn_popcorn,0.8356741573033708
+"revised, contrasts only",buckwheat,1,1,2.0,0.550561797752809,grain_maize_corn_popcorn,0.8356741573033708
+current,clover,1,0,,,,
+revised,clover,1,0,,,,
+"revised, contrasts only",clover,1,0,,,,
+current,fallow_land_not_crop,1,0,,,,
+revised,fallow_land_not_crop,1,0,,,,
+"revised, contrasts only",fallow_land_not_crop,1,0,,,,
+current,fresh_vegetables,1,0,,,,
+revised,fresh_vegetables,1,0,,,,
+"revised, contrasts only",fresh_vegetables,1,0,,,,
+current,grain_maize_corn_popcorn,1,1,1.0,0.5921052631578947,beans,0.8634633937185122
+current,grain_maize_corn_popcorn,1,2,1.0,0.32894736842105265,fresh_vegetables,0.7551487414187643
+revised,grain_maize_corn_popcorn,1,1,1.0,0.5921052631578947,beans,0.8634633937185122
+revised,grain_maize_corn_popcorn,1,2,1.0,0.32894736842105265,fresh_vegetables,0.7551487414187643
+"revised, contrasts only",grain_maize_corn_popcorn,1,1,1.0,0.5921052631578947,beans,0.8634633937185122
+"revised, contrasts only",grain_maize_corn_popcorn,1,2,1.0,0.32894736842105265,fresh_vegetables,0.7551487414187643
+current,hippophae_sea_buckthorns_seaberry,1,0,,,,
+revised,hippophae_sea_buckthorns_seaberry,1,0,,,,
+"revised, contrasts only",hippophae_sea_buckthorns_seaberry,1,0,,,,
+current,oats,1,0,,,,
+revised,oats,1,0,,,,
+"revised, contrasts only",oats,1,0,,,,
+current,pasture_meadow_grassland_grass,1,0,,,,
+revised,pasture_meadow_grassland_grass,1,0,,,,
+"revised, contrasts only",pasture_meadow_grassland_grass,1,0,,,,
+current,peas,1,0,,,,
+revised,peas,1,0,,,,
+"revised, contrasts only",peas,1,0,,,,
+current,potatoes,1,0,,,,
+revised,potatoes,1,0,,,,
+"revised, contrasts only",potatoes,1,0,,,,
+current,rye,1,0,,,,
+revised,rye,1,0,,,,
+"revised, contrasts only",rye,1,0,,,,
+current,spring_barley,1,0,,,,
+revised,spring_barley,1,0,,,,
+"revised, contrasts only",spring_barley,1,0,,,,
+current,spring_common_soft_wheat,1,0,,,,
+revised,spring_common_soft_wheat,1,0,,,,
+"revised, contrasts only",spring_common_soft_wheat,1,0,,,,
+current,strawberries,1,0,,,,
+revised,strawberries,1,0,,,,
+"revised, contrasts only",strawberries,1,0,,,,
+current,winter_barley,1,0,,,,
+revised,winter_barley,1,0,,,,
+"revised, contrasts only",winter_barley,1,0,,,,
+current,winter_common_soft_wheat,1,0,,,,
+revised,winter_common_soft_wheat,1,0,,,,
+"revised, contrasts only",winter_common_soft_wheat,1,0,,,,
+current,winter_rapeseed_rape,1,1,1.0,0.8819672131147541,winter_triticale,0.9640076930121806
+current,winter_rapeseed_rape,1,2,1.0,0.8557377049180328,hippophae_sea_buckthorns_seaberry,0.947702413092488
+current,winter_rapeseed_rape,1,3,1.0,0.8,clover,0.9268540202966433
+revised,winter_rapeseed_rape,1,1,1.0,0.8819672131147541,winter_triticale,0.9640076930121806
+revised,winter_rapeseed_rape,1,2,1.0,0.8557377049180328,hippophae_sea_buckthorns_seaberry,0.947702413092488
+revised,winter_rapeseed_rape,1,3,1.0,0.8,clover,0.9268540202966433
+"revised, contrasts only",winter_rapeseed_rape,1,1,1.0,0.8819672131147541,winter_triticale,0.9640076930121806
+"revised, contrasts only",winter_rapeseed_rape,1,2,1.0,0.8557377049180328,hippophae_sea_buckthorns_seaberry,0.947702413092488
+"revised, contrasts only",winter_rapeseed_rape,1,3,1.0,0.8,clover,0.9268540202966433
+current,winter_triticale,1,0,,,,
+revised,winter_triticale,1,0,,,,
+"revised, contrasts only",winter_triticale,1,0,,,,
+current,alfalfa_lucerne,2,0,,,,
+revised,alfalfa_lucerne,2,0,,,,
+"revised, contrasts only",alfalfa_lucerne,2,0,,,,
+current,apples,2,0,,,,
+revised,apples,2,0,,,,
+"revised, contrasts only",apples,2,0,,,,
+current,aromatic_medicinal_culinary_plants_spices_herbs,2,0,,,,
+revised,aromatic_medicinal_culinary_plants_spices_herbs,2,0,,,,
+"revised, contrasts only",aromatic_medicinal_culinary_plants_spices_herbs,2,0,,,,
+current,beans,2,0,,,,
+revised,beans,2,0,,,,
+"revised, contrasts only",beans,2,0,,,,
+current,blackcurrant_cassis,2,0,,,,
+revised,blackcurrant_cassis,2,0,,,,
+"revised, contrasts only",blackcurrant_cassis,2,0,,,,
+current,buckwheat,2,1,1.0,0.40397350993377484,peas,0.7608294430572142
+revised,buckwheat,2,1,1.0,0.40397350993377484,peas,0.7608294430572142
+"revised, contrasts only",buckwheat,2,1,1.0,0.40397350993377484,peas,0.7608294430572142
+current,clover,2,0,,,,
+revised,clover,2,0,,,,
+"revised, contrasts only",clover,2,0,,,,
+current,fallow_land_not_crop,2,0,,,,
+revised,fallow_land_not_crop,2,0,,,,
+"revised, contrasts only",fallow_land_not_crop,2,0,,,,
+current,fresh_vegetables,2,0,,,,
+revised,fresh_vegetables,2,0,,,,
+"revised, contrasts only",fresh_vegetables,2,0,,,,
+current,grain_maize_corn_popcorn,2,1,1.0,0.6721311475409836,potatoes,0.8978539493293591
+revised,grain_maize_corn_popcorn,2,1,1.0,0.6721311475409836,potatoes,0.8978539493293591
+"revised, contrasts only",grain_maize_corn_popcorn,2,1,1.0,0.6721311475409836,potatoes,0.8978539493293591
+current,hippophae_sea_buckthorns_seaberry,2,0,,,,
+revised,hippophae_sea_buckthorns_seaberry,2,0,,,,
+"revised, contrasts only",hippophae_sea_buckthorns_seaberry,2,0,,,,
+current,oats,2,0,,,,
+revised,oats,2,0,,,,
+"revised, contrasts only",oats,2,0,,,,
+current,pasture_meadow_grassland_grass,2,0,,,,
+revised,pasture_meadow_grassland_grass,2,0,,,,
+"revised, contrasts only",pasture_meadow_grassland_grass,2,0,,,,
+current,peas,2,0,,,,
+revised,peas,2,0,,,,
+"revised, contrasts only",peas,2,0,,,,
+current,potatoes,2,0,,,,
+revised,potatoes,2,0,,,,
+"revised, contrasts only",potatoes,2,0,,,,
+current,rye,2,0,,,,
+revised,rye,2,0,,,,
+"revised, contrasts only",rye,2,0,,,,
+current,spring_barley,2,0,,,,
+revised,spring_barley,2,0,,,,
+"revised, contrasts only",spring_barley,2,0,,,,
+current,spring_common_soft_wheat,2,0,,,,
+revised,spring_common_soft_wheat,2,0,,,,
+"revised, contrasts only",spring_common_soft_wheat,2,0,,,,
+current,strawberries,2,0,,,,
+revised,strawberries,2,0,,,,
+"revised, contrasts only",strawberries,2,0,,,,
+current,winter_barley,2,0,,,,
+revised,winter_barley,2,0,,,,
+"revised, contrasts only",winter_barley,2,0,,,,
+current,winter_common_soft_wheat,2,0,,,,
+revised,winter_common_soft_wheat,2,0,,,,
+"revised, contrasts only",winter_common_soft_wheat,2,0,,,,
+current,winter_rapeseed_rape,2,1,1.0,0.9425287356321839,rye,0.9846453036108208
+current,winter_rapeseed_rape,2,2,1.0,0.8448275862068966,winter_barley,0.9465225014611338
+current,winter_rapeseed_rape,2,3,1.0,0.8850574712643678,winter_barley,0.9560685758815507
+revised,winter_rapeseed_rape,2,1,1.0,0.9425287356321839,rye,0.9846453036108208
+revised,winter_rapeseed_rape,2,2,1.0,0.8448275862068966,winter_barley,0.9465225014611338
+revised,winter_rapeseed_rape,2,3,1.0,0.8850574712643678,winter_barley,0.9560685758815507
+"revised, contrasts only",winter_rapeseed_rape,2,1,1.0,0.9425287356321839,rye,0.9846453036108208
+"revised, contrasts only",winter_rapeseed_rape,2,2,1.0,0.8448275862068966,winter_barley,0.9465225014611338
+"revised, contrasts only",winter_rapeseed_rape,2,3,1.0,0.8850574712643678,winter_barley,0.9560685758815507
+current,winter_triticale,2,0,,,,
+revised,winter_triticale,2,0,,,,
+"revised, contrasts only",winter_triticale,2,0,,,,
+current,alfalfa_lucerne,3,0,,,,
+revised,alfalfa_lucerne,3,0,,,,
+"revised, contrasts only",alfalfa_lucerne,3,0,,,,
+current,apples,3,0,,,,
+revised,apples,3,0,,,,
+"revised, contrasts only",apples,3,0,,,,
+current,aromatic_medicinal_culinary_plants_spices_herbs,3,0,,,,
+revised,aromatic_medicinal_culinary_plants_spices_herbs,3,0,,,,
+"revised, contrasts only",aromatic_medicinal_culinary_plants_spices_herbs,3,0,,,,
+current,beans,3,0,,,,
+revised,beans,3,0,,,,
+"revised, contrasts only",beans,3,0,,,,
+current,blackcurrant_cassis,3,0,,,,
+revised,blackcurrant_cassis,3,0,,,,
+"revised, contrasts only",blackcurrant_cassis,3,0,,,,
+current,buckwheat,3,1,1.0,0.4337748344370861,blackcurrant_cassis,0.7216211174330753
+revised,buckwheat,3,1,1.0,0.4337748344370861,blackcurrant_cassis,0.7216211174330753
+"revised, contrasts only",buckwheat,3,1,1.0,0.4337748344370861,blackcurrant_cassis,0.7216211174330753
+current,clover,3,0,,,,
+revised,clover,3,0,,,,
+"revised, contrasts only",clover,3,0,,,,
+current,fallow_land_not_crop,3,0,,,,
+revised,fallow_land_not_crop,3,0,,,,
+"revised, contrasts only",fallow_land_not_crop,3,0,,,,
+current,fresh_vegetables,3,0,,,,
+revised,fresh_vegetables,3,0,,,,
+"revised, contrasts only",fresh_vegetables,3,0,,,,
+current,grain_maize_corn_popcorn,3,1,1.0,0.5638297872340425,buckwheat,0.8616248518881047
+current,grain_maize_corn_popcorn,3,2,1.0,0.5957446808510638,alfalfa_lucerne,0.8600112723686065
+revised,grain_maize_corn_popcorn,3,1,1.0,0.5638297872340425,buckwheat,0.8616248518881047
+revised,grain_maize_corn_popcorn,3,2,1.0,0.5957446808510638,alfalfa_lucerne,0.8600112723686065
+revised,grain_maize_corn_popcorn,3,3,1.0,0.574468085106383,apples,0.8077127659574468
+"revised, contrasts only",grain_maize_corn_popcorn,3,1,1.0,0.5638297872340425,buckwheat,0.8616248518881047
+"revised, contrasts only",grain_maize_corn_popcorn,3,2,1.0,0.5957446808510638,alfalfa_lucerne,0.8600112723686065
+"revised, contrasts only",grain_maize_corn_popcorn,3,3,1.0,0.574468085106383,apples,0.8077127659574468
+current,hippophae_sea_buckthorns_seaberry,3,0,,,,
+revised,hippophae_sea_buckthorns_seaberry,3,0,,,,
+"revised, contrasts only",hippophae_sea_buckthorns_seaberry,3,0,,,,
+current,oats,3,0,,,,
+revised,oats,3,0,,,,
+"revised, contrasts only",oats,3,0,,,,
+current,pasture_meadow_grassland_grass,3,0,,,,
+revised,pasture_meadow_grassland_grass,3,0,,,,
+"revised, contrasts only",pasture_meadow_grassland_grass,3,0,,,,
+current,peas,3,0,,,,
+revised,peas,3,0,,,,
+"revised, contrasts only",peas,3,0,,,,
+current,potatoes,3,0,,,,
+revised,potatoes,3,0,,,,
+"revised, contrasts only",potatoes,3,0,,,,
+current,rye,3,0,,,,
+revised,rye,3,0,,,,
+"revised, contrasts only",rye,3,0,,,,
+current,spring_barley,3,0,,,,
+revised,spring_barley,3,0,,,,
+"revised, contrasts only",spring_barley,3,0,,,,
+current,spring_common_soft_wheat,3,0,,,,
+revised,spring_common_soft_wheat,3,0,,,,
+"revised, contrasts only",spring_common_soft_wheat,3,0,,,,
+current,strawberries,3,0,,,,
+revised,strawberries,3,0,,,,
+"revised, contrasts only",strawberries,3,0,,,,
+current,winter_barley,3,0,,,,
+revised,winter_barley,3,0,,,,
+"revised, contrasts only",winter_barley,3,0,,,,
+current,winter_common_soft_wheat,3,0,,,,
+revised,winter_common_soft_wheat,3,0,,,,
+"revised, contrasts only",winter_common_soft_wheat,3,0,,,,
+current,winter_rapeseed_rape,3,1,1.0,0.8774703557312253,aromatic_medicinal_culinary_plants_spices_herbs,0.9577029666984691
+current,winter_rapeseed_rape,3,2,1.0,0.782608695652174,winter_common_soft_wheat,0.9230039525691699
+current,winter_rapeseed_rape,3,3,1.0,0.8537549407114624,winter_barley,0.9532279314888011
+revised,winter_rapeseed_rape,3,1,1.0,0.8774703557312253,aromatic_medicinal_culinary_plants_spices_herbs,0.9577029666984691
+revised,winter_rapeseed_rape,3,2,1.0,0.782608695652174,winter_common_soft_wheat,0.9230039525691699
+revised,winter_rapeseed_rape,3,3,1.0,0.8537549407114624,winter_barley,0.9532279314888011
+"revised, contrasts only",winter_rapeseed_rape,3,1,1.0,0.8774703557312253,aromatic_medicinal_culinary_plants_spices_herbs,0.9577029666984691
+"revised, contrasts only",winter_rapeseed_rape,3,2,1.0,0.782608695652174,winter_common_soft_wheat,0.9230039525691699
+"revised, contrasts only",winter_rapeseed_rape,3,3,1.0,0.8537549407114624,winter_barley,0.9532279314888011
+current,winter_triticale,3,0,,,,
+revised,winter_triticale,3,0,,,,
+"revised, contrasts only",winter_triticale,3,0,,,,
+current,alfalfa_lucerne,4,0,,,,
+revised,alfalfa_lucerne,4,0,,,,
+"revised, contrasts only",alfalfa_lucerne,4,0,,,,
+current,apples,4,0,,,,
+revised,apples,4,0,,,,
+"revised, contrasts only",apples,4,0,,,,
+current,aromatic_medicinal_culinary_plants_spices_herbs,4,0,,,,
+revised,aromatic_medicinal_culinary_plants_spices_herbs,4,0,,,,
+"revised, contrasts only",aromatic_medicinal_culinary_plants_spices_herbs,4,0,,,,
+current,beans,4,0,,,,
+revised,beans,4,0,,,,
+"revised, contrasts only",beans,4,0,,,,
+current,blackcurrant_cassis,4,0,,,,
+revised,blackcurrant_cassis,4,0,,,,
+"revised, contrasts only",blackcurrant_cassis,4,0,,,,
+current,buckwheat,4,0,,,,
+revised,buckwheat,4,1,1.0,0.5128205128205128,alfalfa_lucerne,0.8085571835571835
+"revised, contrasts only",buckwheat,4,1,1.0,0.5128205128205128,alfalfa_lucerne,0.8085571835571835
+current,clover,4,0,,,,
+revised,clover,4,0,,,,
+"revised, contrasts only",clover,4,0,,,,
+current,fallow_land_not_crop,4,0,,,,
+revised,fallow_land_not_crop,4,0,,,,
+"revised, contrasts only",fallow_land_not_crop,4,0,,,,
+current,fresh_vegetables,4,0,,,,
+revised,fresh_vegetables,4,0,,,,
+"revised, contrasts only",fresh_vegetables,4,0,,,,
+current,grain_maize_corn_popcorn,4,1,1.0,0.3968253968253968,potatoes,0.8198286722096246
+current,grain_maize_corn_popcorn,4,2,1.0,0.7142857142857143,alfalfa_lucerne,0.8946334089191231
+revised,grain_maize_corn_popcorn,4,1,1.0,0.3968253968253968,potatoes,0.8198286722096246
+revised,grain_maize_corn_popcorn,4,2,1.0,0.7142857142857143,alfalfa_lucerne,0.8946334089191231
+"revised, contrasts only",grain_maize_corn_popcorn,4,1,1.0,0.3968253968253968,potatoes,0.8198286722096246
+"revised, contrasts only",grain_maize_corn_popcorn,4,2,1.0,0.7142857142857143,alfalfa_lucerne,0.8946334089191231
+current,hippophae_sea_buckthorns_seaberry,4,0,,,,
+revised,hippophae_sea_buckthorns_seaberry,4,0,,,,
+"revised, contrasts only",hippophae_sea_buckthorns_seaberry,4,0,,,,
+current,oats,4,0,,,,
+revised,oats,4,0,,,,
+"revised, contrasts only",oats,4,0,,,,
+current,pasture_meadow_grassland_grass,4,0,,,,
+revised,pasture_meadow_grassland_grass,4,0,,,,
+"revised, contrasts only",pasture_meadow_grassland_grass,4,0,,,,
+current,peas,4,0,,,,
+revised,peas,4,0,,,,
+"revised, contrasts only",peas,4,0,,,,
+current,potatoes,4,0,,,,
+revised,potatoes,4,0,,,,
+"revised, contrasts only",potatoes,4,0,,,,
+current,rye,4,0,,,,
+revised,rye,4,0,,,,
+"revised, contrasts only",rye,4,0,,,,
+current,spring_barley,4,0,,,,
+revised,spring_barley,4,0,,,,
+"revised, contrasts only",spring_barley,4,0,,,,
+current,spring_common_soft_wheat,4,0,,,,
+revised,spring_common_soft_wheat,4,0,,,,
+"revised, contrasts only",spring_common_soft_wheat,4,0,,,,
+current,strawberries,4,0,,,,
+revised,strawberries,4,0,,,,
+"revised, contrasts only",strawberries,4,0,,,,
+current,winter_barley,4,0,,,,
+revised,winter_barley,4,0,,,,
+"revised, contrasts only",winter_barley,4,0,,,,
+current,winter_common_soft_wheat,4,0,,,,
+revised,winter_common_soft_wheat,4,0,,,,
+"revised, contrasts only",winter_common_soft_wheat,4,0,,,,
+current,winter_rapeseed_rape,4,1,1.0,0.9548387096774194,peas,0.9836332767402378
+current,winter_rapeseed_rape,4,2,1.0,0.9290322580645162,winter_barley,0.9794583079732199
+current,winter_rapeseed_rape,4,3,1.0,0.8903225806451613,clover,0.9597105045492142
+revised,winter_rapeseed_rape,4,1,1.0,0.9548387096774194,peas,0.9836332767402378
+revised,winter_rapeseed_rape,4,2,1.0,0.9290322580645162,winter_barley,0.9794583079732199
+revised,winter_rapeseed_rape,4,3,1.0,0.8903225806451613,clover,0.9597105045492142
+"revised, contrasts only",winter_rapeseed_rape,4,1,1.0,0.9548387096774194,peas,0.9836332767402378
+"revised, contrasts only",winter_rapeseed_rape,4,2,1.0,0.9290322580645162,winter_barley,0.9794583079732199
+"revised, contrasts only",winter_rapeseed_rape,4,3,1.0,0.8903225806451613,clover,0.9597105045492142
+current,winter_triticale,4,0,,,,
+revised,winter_triticale,4,0,,,,
+"revised, contrasts only",winter_triticale,4,0,,,,

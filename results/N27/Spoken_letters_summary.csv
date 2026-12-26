@@ -1,0 +1,4 @@
+version,classes with a panel,of,features,validated classes,held-out features,replication,auc80,of them AND rules,replication of AND rules,conditions per rule
+current,11,26,51,10,236,0.9915254237288136,0.9872881355932204,0,,
+revised,14,26,55,12,262,0.9885496183206107,0.9885496183206107,18,1.0,2.388888888888889
+"revised, contrasts only",14,26,55,12,261,0.9885057471264368,0.9846743295019157,17,1.0,2.3529411764705883

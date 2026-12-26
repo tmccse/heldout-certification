@@ -1,0 +1,1008 @@
+type,method,rank,up,down
+ACC,"multiclassPairs, one-vs-rest",1,SULT2A1,GPX2
+ACC,"multiclassPairs, one-vs-rest",2,GATA6,CDH1
+ACC,"multiclassPairs, one-vs-rest",3,KLK15,ELF3
+ACC,"multiclassPairs, one-vs-rest",4,GRIK4,PLEKHB1
+ACC,"multiclassPairs, one-vs-rest",5,KIAA1522,JUP
+ACC,"multiclassPairs, one-vs-rest",6,NR1H4,SERPINF2
+ACC,"multiclassPairs, one-vs-rest",7,BAIAP2L1,ST14
+ACC,"multiclassPairs, one-vs-rest",8,EPB41L4B,CD24
+ACC,"multiclassPairs, one-vs-one",1,SULT2A1,SMAGP
+ACC,"multiclassPairs, one-vs-one",2,NR1H4,TMEM125
+ACC,"multiclassPairs, one-vs-one",3,RGN,RBM47
+ACC,"multiclassPairs, one-vs-one",4,GRIK4,GRHL2
+ACC,"multiclassPairs, one-vs-one",5,GATA6,CHMP4C
+ACC,"multiclassPairs, one-vs-one",6,PDE8B,TRIM29
+ACC,"multiclassPairs, one-vs-one",7,ST3GAL5,EPB41L4B
+ACC,"multiclassPairs, one-vs-one",8,CHRM1,CFHR2
+ACC,LASSO stability selection,1,SULT2A1,
+ACC,LASSO stability selection,2,,CD24
+ACC,LASSO stability selection,3,,ERBB3
+ACC,LASSO stability selection,4,,ASPDH
+ACC,LASSO stability selection,5,,CDH1
+ACC,LASSO stability selection,6,,SERPIND1
+ACC,LASSO stability selection,7,,TF
+ACC,LASSO stability selection,8,MT3,
+ACC,Boruta,1,SULT2A1,
+ACC,Boruta,2,,CDH1
+ACC,Boruta,3,,ERBB3
+ACC,Boruta,4,,EPHA1
+ACC,Boruta,5,,TMEM125
+ACC,Boruta,6,,MST1R
+ACC,Boruta,7,,CD24
+ACC,Boruta,8,,WWC1
+BLCA,"multiclassPairs, one-vs-rest",1,TMEM40,ELAPOR1
+BLCA,"multiclassPairs, one-vs-rest",2,GATA3,B4GAT1
+BLCA,"multiclassPairs, one-vs-rest",3,CRYBG2,FGFR4
+BLCA,"multiclassPairs, one-vs-rest",4,KRT20,GJB1
+BLCA,"multiclassPairs, one-vs-rest",5,FAM83B,HGD
+BLCA,"multiclassPairs, one-vs-rest",6,ZNF750,HPN
+BLCA,"multiclassPairs, one-vs-rest",7,LYPD3,CPE
+BLCA,"multiclassPairs, one-vs-rest",8,S100P,XBP1
+BLCA,"multiclassPairs, one-vs-one",1,S100P,SDC1
+BLCA,"multiclassPairs, one-vs-one",2,NECTIN4,TMEM184A
+BLCA,"multiclassPairs, one-vs-one",3,CBLC,DCT
+BLCA,"multiclassPairs, one-vs-one",4,BICDL2,CTNNA2
+BLCA,"multiclassPairs, one-vs-one",5,TACSTD2,PTK6
+BLCA,"multiclassPairs, one-vs-one",6,EVPL,SORCS3
+BLCA,"multiclassPairs, one-vs-one",7,PROM2,RFX4
+BLCA,LASSO stability selection,1,S100P,
+BLCA,LASSO stability selection,2,KRT7,
+BLCA,LASSO stability selection,3,GATA3,
+BLCA,LASSO stability selection,4,KRT20,
+BLCA,LASSO stability selection,5,TMEM40,
+BLCA,LASSO stability selection,6,,ELAPOR1
+BLCA,LASSO stability selection,7,,SLC34A2
+BLCA,LASSO stability selection,8,,AZGP1
+BLCA,Boruta,1,GATA3,
+BLCA,Boruta,2,TMEM40,
+BLCA,Boruta,3,GNA15,
+BLCA,Boruta,4,S100P,
+BLCA,Boruta,5,KRT20,
+BLCA,Boruta,6,NECTIN4,
+BLCA,Boruta,7,CRYBG2,
+BLCA,Boruta,8,KRT7,
+BRCA,"multiclassPairs, one-vs-rest",1,LMX1B,FEZ1
+BRCA,"multiclassPairs, one-vs-rest",2,GATA3,B4GAT1
+BRCA,"multiclassPairs, one-vs-rest",3,PRLR,PLS1
+BRCA,"multiclassPairs, one-vs-rest",4,NECTIN4,KLF5
+BRCA,"multiclassPairs, one-vs-rest",5,TTC6,AMN
+BRCA,"multiclassPairs, one-vs-rest",6,LRRC4C,LRRC4B
+BRCA,"multiclassPairs, one-vs-rest",7,ZG16B,CYP2S1
+BRCA,"multiclassPairs, one-vs-rest",8,ELAPOR1,RDH11
+BRCA,"multiclassPairs, one-vs-one",1,LMX1B,APOH
+BRCA,"multiclassPairs, one-vs-one",2,AZGP1,ELAPOR1
+BRCA,"multiclassPairs, one-vs-one",3,ALDH3B2,F11
+BRCA,"multiclassPairs, one-vs-one",4,GATA3,PRLR
+BRCA,LASSO stability selection,1,GATA3,
+BRCA,LASSO stability selection,2,AZGP1,
+BRCA,LASSO stability selection,3,PRLR,
+BRCA,LASSO stability selection,4,EFHD1,
+BRCA,LASSO stability selection,5,LMX1B,
+BRCA,LASSO stability selection,6,KRT7,
+BRCA,LASSO stability selection,7,,HNF1B
+BRCA,LASSO stability selection,8,,ST6GALNAC1
+BRCA,Boruta,1,PRLR,
+BRCA,Boruta,2,LMX1B,
+BRCA,Boruta,3,GATA3,
+BRCA,Boruta,4,EFHD1,
+BRCA,Boruta,5,AZGP1,
+BRCA,Boruta,6,XBP1,
+BRCA,Boruta,7,ELAPOR1,
+BRCA,Boruta,8,,HNF1B
+CESC,"multiclassPairs, one-vs-rest",1,SERPINB13,DLG2
+CESC,"multiclassPairs, one-vs-rest",2,KRT17,PEA15
+CESC,"multiclassPairs, one-vs-rest",3,GJB5,B4GAT1
+CESC,"multiclassPairs, one-vs-rest",4,SPRR2A,EDNRB
+CESC,"multiclassPairs, one-vs-rest",5,TMEM40,TTYH2
+CESC,"multiclassPairs, one-vs-rest",6,KRT16,CRYAB
+CESC,"multiclassPairs, one-vs-rest",7,FOXN1,DTNA
+CESC,"multiclassPairs, one-vs-rest",8,GJB3,ELMO3
+CESC,"multiclassPairs, one-vs-one",1,PRSS22,AGT
+CESC,"multiclassPairs, one-vs-one",2,ADGRB3,CTNND2
+CESC,LASSO stability selection,1,SERPINB13,
+CESC,LASSO stability selection,2,PITX1,
+CESC,LASSO stability selection,3,STX19,
+CESC,LASSO stability selection,4,,TTYH2
+CESC,LASSO stability selection,5,S100A2,
+CESC,LASSO stability selection,6,,SCGB3A2
+CESC,LASSO stability selection,7,KRT17,
+CESC,LASSO stability selection,8,,RNF128
+CESC,Boruta,1,SFN,
+CESC,Boruta,2,SERPINB13,
+CESC,Boruta,3,KRT17,
+CESC,Boruta,4,GJB5,
+CESC,Boruta,5,S100A2,
+CESC,Boruta,6,PITX1,
+CESC,Boruta,7,GJB3,
+CESC,Boruta,8,KRT16,
+CHOL,"multiclassPairs, one-vs-rest",1,CRP,ANO7
+CHOL,"multiclassPairs, one-vs-rest",2,APCS,SCD5
+CHOL,"multiclassPairs, one-vs-rest",3,ITIH1,NACAD
+CHOL,"multiclassPairs, one-vs-rest",4,APOB,ENPEP
+CHOL,"multiclassPairs, one-vs-rest",5,G6PC,SLC6A12
+CHOL,"multiclassPairs, one-vs-rest",6,GC,SLC45A3
+CHOL,"multiclassPairs, one-vs-rest",7,SLC30A10,LRRC4B
+CHOL,"multiclassPairs, one-vs-rest",8,C8A,FAIM2
+CHOL,"multiclassPairs, one-vs-one",1,CRP,GPR162
+CHOL,"multiclassPairs, one-vs-one",2,GALNT8,EMX2
+CHOL,"multiclassPairs, one-vs-one",3,KCNC1,FMN2
+CHOL,"multiclassPairs, one-vs-one",4,MPO,FRMPD3
+CHOL,"multiclassPairs, one-vs-one",5,NPPA,CASKIN1
+CHOL,"multiclassPairs, one-vs-one",6,CEND1,FAM131B
+CHOL,"multiclassPairs, one-vs-one",7,ELAVL4,KCNA2
+CHOL,"multiclassPairs, one-vs-one",8,UNC79,FABP7
+CHOL,LASSO stability selection,1,CRP,
+CHOL,LASSO stability selection,2,,INS
+CHOL,LASSO stability selection,3,ASGR2,
+CHOL,LASSO stability selection,4,CA5A,
+CHOL,LASSO stability selection,5,PKHD1,
+CHOL,Boruta,1,CRP,
+CHOL,Boruta,2,APOB,
+CHOL,Boruta,3,APCS,
+CHOL,Boruta,4,ITIH1,
+CHOL,Boruta,5,GC,
+CHOL,Boruta,6,C8G,
+CHOL,Boruta,7,ALB,
+CHOL,Boruta,8,CPB2,
+COAD,"multiclassPairs, one-vs-rest",1,GPA33,PRICKLE3
+COAD,"multiclassPairs, one-vs-rest",2,CDX1,CDCA4
+COAD,"multiclassPairs, one-vs-rest",3,CDX2,RDH11
+COAD,"multiclassPairs, one-vs-rest",4,CDH17,RBM47
+COAD,"multiclassPairs, one-vs-rest",5,ANKRD40CL,RND2
+COAD,"multiclassPairs, one-vs-rest",6,GUCY2C,RBP5
+COAD,"multiclassPairs, one-vs-rest",7,NXPE1,ESR1
+COAD,"multiclassPairs, one-vs-rest",8,MEP1A,ST3GAL5
+COAD,"multiclassPairs, one-vs-one",1,LYPD8,RND2
+COAD,"multiclassPairs, one-vs-one",2,KRT20,GNMT
+COAD,"multiclassPairs, one-vs-one",3,GPA33,PDZD4
+COAD,"multiclassPairs, one-vs-one",4,ANKS4B,ATP1B2
+COAD,"multiclassPairs, one-vs-one",5,LGALS4,CLDN7
+COAD,"multiclassPairs, one-vs-one",6,TRIM15,SEC14L6
+COAD,"multiclassPairs, one-vs-one",7,ERN2,CERS1
+COAD,"multiclassPairs, one-vs-one",8,TSPAN8,PRR15L
+COAD,LASSO stability selection,1,CDX1,
+COAD,LASSO stability selection,2,GPA33,
+COAD,LASSO stability selection,3,NOX1,
+COAD,LASSO stability selection,4,LYPD8,
+COAD,LASSO stability selection,5,PCSK9,
+COAD,LASSO stability selection,6,NXPE1,
+COAD,LASSO stability selection,7,,KRT7
+COAD,LASSO stability selection,8,FUT3,
+COAD,Boruta,1,GPA33,
+COAD,Boruta,2,NOX1,
+COAD,Boruta,3,CDX1,
+COAD,Boruta,4,CDX2,
+COAD,Boruta,5,CDH17,
+COAD,Boruta,6,GUCY2C,
+COAD,Boruta,7,GPR35,
+COAD,Boruta,8,PHGR1,
+DLBC,"multiclassPairs, one-vs-rest",1,SH2D3A,KIAA1522
+DLBC,"multiclassPairs, one-vs-rest",2,KCNJ10,MAPK8IP1
+DLBC,"multiclassPairs, one-vs-rest",3,ANO9,PERP
+DLBC,"multiclassPairs, one-vs-rest",4,ZBED2,CDH1
+DLBC,"multiclassPairs, one-vs-rest",5,GPR35,ERBB3
+DLBC,"multiclassPairs, one-vs-rest",6,FXYD2,ARSL
+DLBC,"multiclassPairs, one-vs-rest",7,BIK,SERINC2
+DLBC,"multiclassPairs, one-vs-rest",8,MPZL3,DSP
+DLBC,"multiclassPairs, one-vs-one",1,ZBED2,MPZL3
+DLBC,"multiclassPairs, one-vs-one",2,MYBL2,SLC1A5
+DLBC,"multiclassPairs, one-vs-one",3,BIK,TES
+DLBC,"multiclassPairs, one-vs-one",4,RASL10A,ARSL
+DLBC,"multiclassPairs, one-vs-one",5,AGMAT,TNK1
+DLBC,"multiclassPairs, one-vs-one",6,FSD1,GJB5
+DLBC,"multiclassPairs, one-vs-one",7,PLK1,MAPK13
+DLBC,"multiclassPairs, one-vs-one",8,ANO9,SH2D3A
+DLBC,LASSO stability selection,1,,ERBB3
+DLBC,LASSO stability selection,2,,SDC1
+DLBC,LASSO stability selection,3,,KIAA1522
+DLBC,LASSO stability selection,4,BIK,
+DLBC,LASSO stability selection,5,,MAPK8IP1
+DLBC,LASSO stability selection,6,VAMP8,
+DLBC,LASSO stability selection,7,,RNASE3
+DLBC,LASSO stability selection,8,MYBL2,
+DLBC,Boruta,1,,KIAA1522
+DLBC,Boruta,2,,ERBB3
+DLBC,Boruta,3,,MAPK8IP1
+DLBC,Boruta,4,KCNJ10,
+DLBC,Boruta,5,,RIPK4
+DLBC,Boruta,6,,MARVELD3
+DLBC,Boruta,7,,ARHGEF16
+DLBC,Boruta,8,,PERP
+ESCA,"multiclassPairs, one-vs-rest",1,TMEM238,TSTD1
+ESCA,"multiclassPairs, one-vs-rest",2,FAM83B,SYNE4
+ESCA,"multiclassPairs, one-vs-rest",3,SERPINB5,TMEM159
+ESCA,"multiclassPairs, one-vs-rest",4,LRRTM2,JPH4
+ESCA,"multiclassPairs, one-vs-rest",5,SPRR2A,GPR162
+ESCA,"multiclassPairs, one-vs-rest",6,GUCY2C,ACSM5
+ESCA,"multiclassPairs, one-vs-rest",7,JUP,VAMP8
+ESCA,"multiclassPairs, one-vs-rest",8,FERMT1,B4GAT1
+ESCA,"multiclassPairs, one-vs-one",1,INAVA,NTRK3
+ESCA,"multiclassPairs, one-vs-one",2,JUP,ARPP21
+ESCA,LASSO stability selection,1,FAM83B,
+ESCA,LASSO stability selection,2,TMEM238,
+ESCA,LASSO stability selection,3,,VAMP8
+ESCA,LASSO stability selection,4,SPRR2A,
+ESCA,LASSO stability selection,5,,SYNE4
+ESCA,LASSO stability selection,6,,SCGB2A1
+ESCA,LASSO stability selection,7,PRICKLE3,
+ESCA,LASSO stability selection,8,BNIP5,
+ESCA,Boruta,1,TMEM238,
+ESCA,Boruta,2,FAM83B,
+ESCA,Boruta,3,MLANA,
+ESCA,Boruta,4,SERPINB5,
+ESCA,Boruta,5,JUP,
+ESCA,Boruta,6,,OMG
+ESCA,Boruta,7,SPRR2A,
+ESCA,Boruta,8,PITX1,
+GBM,"multiclassPairs, one-vs-rest",1,GFAP,PDLIM1
+GBM,"multiclassPairs, one-vs-rest",2,HEPACAM,LLGL2
+GBM,"multiclassPairs, one-vs-rest",3,FAM181A,EPCAM
+GBM,"multiclassPairs, one-vs-rest",4,RFX4,SH2D3A
+GBM,"multiclassPairs, one-vs-rest",5,GPR37L1,CORO2A
+GBM,"multiclassPairs, one-vs-rest",6,GPM6A,F11R
+GBM,"multiclassPairs, one-vs-rest",7,PMP2,ERBB3
+GBM,"multiclassPairs, one-vs-rest",8,AQP4,LSR
+GBM,"multiclassPairs, one-vs-one",1,RFX4,NOX1
+GBM,"multiclassPairs, one-vs-one",2,FAM181A,EPCAM
+GBM,"multiclassPairs, one-vs-one",3,HEPACAM,FAM83H
+GBM,"multiclassPairs, one-vs-one",4,SALL3,CRB3
+GBM,"multiclassPairs, one-vs-one",5,PMP2,IRF6
+GBM,"multiclassPairs, one-vs-one",6,C2orf80,TJP3
+GBM,"multiclassPairs, one-vs-one",7,DBX2,TMEM30B
+GBM,"multiclassPairs, one-vs-one",8,NR2E1,ARHGEF5
+GBM,LASSO stability selection,1,MT3,
+GBM,LASSO stability selection,2,C21orf62,
+GBM,LASSO stability selection,3,GABRG1,
+GBM,LASSO stability selection,4,CACNG2,
+GBM,LASSO stability selection,5,,PRLHR
+GBM,LASSO stability selection,6,GFAP,
+GBM,LASSO stability selection,7,HEPACAM,
+GBM,LASSO stability selection,8,GAP43,
+GBM,Boruta,1,RFX4,
+GBM,Boruta,2,GFAP,
+GBM,Boruta,3,HEPACAM,
+GBM,Boruta,4,PMP2,
+GBM,Boruta,5,GPR37L1,
+GBM,Boruta,6,GPM6A,
+GBM,Boruta,7,NCAN,
+GBM,Boruta,8,MLC1,
+HNSC,"multiclassPairs, one-vs-rest",1,DSG3,ERBB3
+HNSC,"multiclassPairs, one-vs-rest",2,GBP6,PLEKHB1
+HNSC,"multiclassPairs, one-vs-rest",3,PKP1,XBP1
+HNSC,"multiclassPairs, one-vs-rest",4,SPRR2A,HID1
+HNSC,"multiclassPairs, one-vs-rest",5,DSC3,TES
+HNSC,"multiclassPairs, one-vs-rest",6,SERPINB13,RAB17
+HNSC,"multiclassPairs, one-vs-rest",7,CERS3,ST3GAL5
+HNSC,"multiclassPairs, one-vs-rest",8,GJB5,CYB561
+HNSC,"multiclassPairs, one-vs-one",1,SERPINB13,KLHL32
+HNSC,"multiclassPairs, one-vs-one",2,KRT5,PERP
+HNSC,"multiclassPairs, one-vs-one",3,CERS3,ITIH2
+HNSC,"multiclassPairs, one-vs-one",4,KRT16,DSP
+HNSC,"multiclassPairs, one-vs-one",5,DSG3,CRYBG2
+HNSC,"multiclassPairs, one-vs-one",6,SPRR2A,RHOV
+HNSC,"multiclassPairs, one-vs-one",7,PKP1,CDH3
+HNSC,"multiclassPairs, one-vs-one",8,FGFBP1,PKP3
+HNSC,LASSO stability selection,1,KRT16,
+HNSC,LASSO stability selection,2,SPRR2A,
+HNSC,LASSO stability selection,3,BNC1,
+HNSC,LASSO stability selection,4,,SFTPB
+HNSC,LASSO stability selection,5,CERS3,
+HNSC,LASSO stability selection,6,,RAB17
+HNSC,LASSO stability selection,7,PLEK2,
+HNSC,LASSO stability selection,8,FOXE1,
+HNSC,Boruta,1,GJB5,
+HNSC,Boruta,2,KRT5,
+HNSC,Boruta,3,PKP1,
+HNSC,Boruta,4,DSG3,
+HNSC,Boruta,5,GBP6,
+HNSC,Boruta,6,CERS3,
+HNSC,Boruta,7,SFN,
+HNSC,Boruta,8,DSC3,
+KICH,"multiclassPairs, one-vs-rest",1,KLK15,ELAPOR1
+KICH,"multiclassPairs, one-vs-rest",2,INPP5J,PDLIM1
+KICH,"multiclassPairs, one-vs-rest",3,DNTT,TFR2
+KICH,"multiclassPairs, one-vs-rest",4,ARHGEF38,CORO2A
+KICH,"multiclassPairs, one-vs-rest",5,FXYD2,METTL7B
+KICH,"multiclassPairs, one-vs-rest",6,KLK4,HID1
+KICH,"multiclassPairs, one-vs-rest",7,SLC26A7,PLK1
+KICH,"multiclassPairs, one-vs-rest",8,NR0B2,ERBB3
+KICH,"multiclassPairs, one-vs-one",1,KLK15,ELAPOR1
+KICH,"multiclassPairs, one-vs-one",2,C9,FERMT1
+KICH,"multiclassPairs, one-vs-one",3,NR0B2,LLGL2
+KICH,"multiclassPairs, one-vs-one",4,SLC26A7,NRXN2
+KICH,"multiclassPairs, one-vs-one",5,FXYD2,PHYHIP
+KICH,"multiclassPairs, one-vs-one",6,CDH16,PRRG2
+KICH,"multiclassPairs, one-vs-one",7,INPP5J,CDS1
+KICH,"multiclassPairs, one-vs-one",8,SCNN1A,SPINT1
+KICH,LASSO stability selection,1,CDH16,
+KICH,LASSO stability selection,2,KLK15,
+KICH,LASSO stability selection,3,CEND1,
+KICH,LASSO stability selection,4,SLC26A7,
+KICH,LASSO stability selection,5,FXYD2,
+KICH,LASSO stability selection,6,NR0B2,
+KICH,LASSO stability selection,7,,KBTBD11
+KICH,LASSO stability selection,8,,PDLIM1
+KICH,Boruta,1,INPP5J,
+KICH,Boruta,2,KLK15,
+KICH,Boruta,3,,ELAPOR1
+KICH,Boruta,4,NR0B2,
+KICH,Boruta,5,KLK3,
+KICH,Boruta,6,KLK4,
+KICH,Boruta,7,DNTT,
+KICH,Boruta,8,,TFR2
+KIRC,"multiclassPairs, one-vs-rest",1,CDH16,IRF6
+KIRC,"multiclassPairs, one-vs-rest",2,CCDC198,MARVELD2
+KIRC,"multiclassPairs, one-vs-rest",3,POU3F3,S100B
+KIRC,"multiclassPairs, one-vs-rest",4,SLC17A3,GNMT
+KIRC,"multiclassPairs, one-vs-rest",5,SLC22A2,ARHGEF4
+KIRC,"multiclassPairs, one-vs-rest",6,FXYD2,IL17D
+KIRC,"multiclassPairs, one-vs-rest",7,UGT2A3,GPX2
+KIRC,"multiclassPairs, one-vs-rest",8,HNF1B,LLGL2
+KIRC,"multiclassPairs, one-vs-one",1,SLC22A2,LSAMP
+KIRC,"multiclassPairs, one-vs-one",2,SLC17A3,ARHGEF4
+KIRC,"multiclassPairs, one-vs-one",3,MYOCOS,CSPG5
+KIRC,"multiclassPairs, one-vs-one",4,AGXT2,ENHO
+KIRC,"multiclassPairs, one-vs-one",5,SLC6A3,DUOXA1
+KIRC,"multiclassPairs, one-vs-one",6,SLC17A4,CHRNA3
+KIRC,"multiclassPairs, one-vs-one",7,BHMT,DMGDH
+KIRC,"multiclassPairs, one-vs-one",8,UGT2A3,DLL3
+KIRC,LASSO stability selection,1,CDH16,
+KIRC,LASSO stability selection,2,SLC6A3,
+KIRC,LASSO stability selection,3,ENPEP,
+KIRC,LASSO stability selection,4,FXYD2,
+KIRC,LASSO stability selection,5,OR51E1,
+KIRC,LASSO stability selection,6,MYOCOS,
+KIRC,LASSO stability selection,7,,PRRG2
+KIRC,LASSO stability selection,8,,CAMSAP3
+KIRC,Boruta,1,CDH16,
+KIRC,Boruta,2,ENPEP,
+KIRC,Boruta,3,SLC28A1,
+KIRC,Boruta,4,CCDC198,
+KIRC,Boruta,5,FXYD2,
+KIRC,Boruta,6,SLC22A2,
+KIRC,Boruta,7,BHMT,
+KIRC,Boruta,8,SEC14L6,
+KIRP,"multiclassPairs, one-vs-rest",1,CCDC198,EMP2
+KIRP,"multiclassPairs, one-vs-rest",2,SLC17A1,ASGR1
+KIRP,"multiclassPairs, one-vs-rest",3,CDH16,IRF6
+KIRP,"multiclassPairs, one-vs-rest",4,SLC17A3,TFR2
+KIRP,"multiclassPairs, one-vs-rest",5,HNF1B,FAM83H
+KIRP,"multiclassPairs, one-vs-rest",6,HAVCR1,PLK1
+KIRP,"multiclassPairs, one-vs-rest",7,SLC3A1,ST6GALNAC1
+KIRP,"multiclassPairs, one-vs-rest",8,PKHD1,IGSF9
+KIRP,"multiclassPairs, one-vs-one",1,SLC17A1,IL17D
+KIRP,"multiclassPairs, one-vs-one",2,SLC13A1,JAKMIP2
+KIRP,"multiclassPairs, one-vs-one",3,TINAG,ST6GALNAC1
+KIRP,"multiclassPairs, one-vs-one",4,PKHD1,KCNN3
+KIRP,"multiclassPairs, one-vs-one",5,GLYAT,DRP2
+KIRP,"multiclassPairs, one-vs-one",6,SLC22A11,KLHDC8A
+KIRP,"multiclassPairs, one-vs-one",7,CCDC198,PRSS3
+KIRP,"multiclassPairs, one-vs-one",8,ACMSD,LMO3
+KIRP,LASSO stability selection,1,CDH16,
+KIRP,LASSO stability selection,2,HOGA1,
+KIRP,LASSO stability selection,3,,SLC6A3
+KIRP,LASSO stability selection,4,CCDC198,
+KIRP,LASSO stability selection,5,SLC17A1,
+KIRP,LASSO stability selection,6,A1CF,
+KIRP,LASSO stability selection,7,,C2orf72
+KIRP,LASSO stability selection,8,POU3F3,
+KIRP,Boruta,1,CCDC198,
+KIRP,Boruta,2,CDH16,
+KIRP,Boruta,3,HNF1B,
+KIRP,Boruta,4,HOGA1,
+KIRP,Boruta,5,SLC17A1,
+KIRP,Boruta,6,SLC3A1,
+KIRP,Boruta,7,FXYD2,
+KIRP,Boruta,8,PKHD1,
+LAML,"multiclassPairs, one-vs-rest",1,RAB44,CPE
+LAML,"multiclassPairs, one-vs-rest",2,PRSS57,STAP2
+LAML,"multiclassPairs, one-vs-rest",3,SUPT4H1,RHOD
+LAML,"multiclassPairs, one-vs-rest",4,CLEC1B,GPRC5B
+LAML,"multiclassPairs, one-vs-rest",5,MPO,SEMA3F
+LAML,"multiclassPairs, one-vs-rest",6,RNASE3,CRYAB
+LAML,"multiclassPairs, one-vs-rest",7,HEMGN,FAM107A
+LAML,"multiclassPairs, one-vs-rest",8,AC004687.2,DSP
+LAML,"multiclassPairs, one-vs-one",1,RNASE3,CPE
+LAML,"multiclassPairs, one-vs-one",2,CLEC1B,GPRC5B
+LAML,"multiclassPairs, one-vs-one",3,SUPT4H1,CRYAB
+LAML,"multiclassPairs, one-vs-one",4,RAB44,EFHD1
+LAML,"multiclassPairs, one-vs-one",5,AC004687.2,SOX17
+LAML,"multiclassPairs, one-vs-one",6,MS4A3,MAP2
+LAML,"multiclassPairs, one-vs-one",7,HEMGN,FAM107A
+LAML,"multiclassPairs, one-vs-one",8,PRSS57,F11R
+LAML,LASSO stability selection,1,PRSS57,
+LAML,LASSO stability selection,2,RAB44,
+LAML,LASSO stability selection,3,HEMGN,
+LAML,LASSO stability selection,4,CLEC1B,
+LAML,LASSO stability selection,5,SUPT4H1,
+LAML,LASSO stability selection,6,RNASE3,
+LAML,LASSO stability selection,7,S100Z,
+LAML,LASSO stability selection,8,AC004687.2,
+LAML,Boruta,1,CLEC1B,
+LAML,Boruta,2,RAB44,
+LAML,Boruta,3,SUPT4H1,
+LAML,Boruta,4,PRSS57,
+LAML,Boruta,5,MPO,
+LAML,Boruta,6,PADI4,
+LAML,Boruta,7,,SOX17
+LAML,Boruta,8,S100Z,
+LGG,"multiclassPairs, one-vs-rest",1,GPM6A,XBP1
+LGG,"multiclassPairs, one-vs-rest",2,KCNJ10,SLC1A5
+LGG,"multiclassPairs, one-vs-rest",3,KCNJ9,MAPK13
+LGG,"multiclassPairs, one-vs-rest",4,AMER2,PERP
+LGG,"multiclassPairs, one-vs-rest",5,SLCO1A2,BAIAP2L1
+LGG,"multiclassPairs, one-vs-rest",6,RFX4,SPINT1
+LGG,"multiclassPairs, one-vs-rest",7,CACNG7,JUP
+LGG,"multiclassPairs, one-vs-rest",8,C2orf80,SYTL1
+LGG,"multiclassPairs, one-vs-one",1,GPM6A,XBP1
+LGG,"multiclassPairs, one-vs-one",2,KCNJ10,SLC1A5
+LGG,"multiclassPairs, one-vs-one",3,KCNJ9,MAPK13
+LGG,"multiclassPairs, one-vs-one",4,SLCO1A2,BAIAP2L1
+LGG,"multiclassPairs, one-vs-one",5,AMER2,PERP
+LGG,"multiclassPairs, one-vs-one",6,NCAN,SEMA3F
+LGG,"multiclassPairs, one-vs-one",7,CTNND2,PDLIM1
+LGG,"multiclassPairs, one-vs-one",8,OLIG2,CDC20
+LGG,LASSO stability selection,1,SLCO1A2,
+LGG,LASSO stability selection,2,GABRG1,
+LGG,LASSO stability selection,3,GPR22,
+LGG,LASSO stability selection,4,KCNJ9,
+LGG,LASSO stability selection,5,RTP5,
+LGG,LASSO stability selection,6,PCDH15,
+LGG,LASSO stability selection,7,CACNG8,
+LGG,LASSO stability selection,8,CACNG7,
+LGG,Boruta,1,ATP1B2,
+LGG,Boruta,2,KCNJ10,
+LGG,Boruta,3,GPM6A,
+LGG,Boruta,4,CACNG7,
+LGG,Boruta,5,AMER2,
+LGG,Boruta,6,CTNND2,
+LGG,Boruta,7,APC2,
+LGG,Boruta,8,FEZ1,
+LIHC,"multiclassPairs, one-vs-rest",1,C8B,GALNT3
+LIHC,"multiclassPairs, one-vs-rest",2,CFHR2,DLG2
+LIHC,"multiclassPairs, one-vs-rest",3,APCS,MUC1
+LIHC,"multiclassPairs, one-vs-rest",4,ALB,LSR
+LIHC,"multiclassPairs, one-vs-rest",5,AMBP,XBP1
+LIHC,"multiclassPairs, one-vs-rest",6,ITIH1,TMEM159
+LIHC,"multiclassPairs, one-vs-rest",7,F13B,GRIK5
+LIHC,"multiclassPairs, one-vs-rest",8,UGT2B4,SLC44A4
+LIHC,"multiclassPairs, one-vs-one",1,F13B,NDRG4
+LIHC,"multiclassPairs, one-vs-one",2,CFHR2,RUNDC3A
+LIHC,"multiclassPairs, one-vs-one",3,C8A,MAPK8IP1
+LIHC,"multiclassPairs, one-vs-one",4,C8B,PROM2
+LIHC,"multiclassPairs, one-vs-one",5,ITIH1,PLEKHB1
+LIHC,"multiclassPairs, one-vs-one",6,F9,PIANP
+LIHC,"multiclassPairs, one-vs-one",7,APOC3,CRABP2
+LIHC,"multiclassPairs, one-vs-one",8,HAO1,FEZ1
+LIHC,LASSO stability selection,1,APOC3,
+LIHC,LASSO stability selection,2,CRP,
+LIHC,LASSO stability selection,3,ALB,
+LIHC,LASSO stability selection,4,UGT2B4,
+LIHC,LASSO stability selection,5,,PLEKHB1
+LIHC,Boruta,1,CFHR2,
+LIHC,Boruta,2,AMBP,
+LIHC,Boruta,3,ITIH1,
+LIHC,Boruta,4,ALB,
+LIHC,Boruta,5,C8G,
+LIHC,Boruta,6,VTN,
+LIHC,Boruta,7,F13B,
+LIHC,Boruta,8,ITIH3,
+LUAD,"multiclassPairs, one-vs-rest",1,NAPSA,CRYAB
+LUAD,"multiclassPairs, one-vs-rest",2,SFTPB,SCD5
+LUAD,"multiclassPairs, one-vs-rest",3,NKX2-1,INPP5J
+LUAD,"multiclassPairs, one-vs-rest",4,SCGB3A2,ATP1B2
+LUAD,"multiclassPairs, one-vs-rest",5,C4BPA,GPRC5B
+LUAD,"multiclassPairs, one-vs-rest",6,SPP2,EMX2
+LUAD,"multiclassPairs, one-vs-rest",7,FGG,PDZK1
+LUAD,"multiclassPairs, one-vs-rest",8,SLC34A2,SEMA3F
+LUAD,"multiclassPairs, one-vs-one",1,SFTPB,MUC1
+LUAD,"multiclassPairs, one-vs-one",2,SCGB3A2,ABCG5
+LUAD,"multiclassPairs, one-vs-one",3,NAPSA,TMEM125
+LUAD,"multiclassPairs, one-vs-one",4,SLC34A2,FAM83E
+LUAD,"multiclassPairs, one-vs-one",5,CNTN2,STMN4
+LUAD,"multiclassPairs, one-vs-one",6,ELAVL3,SLC22A2
+LUAD,LASSO stability selection,1,SFTPB,
+LUAD,LASSO stability selection,2,NAPSA,
+LUAD,LASSO stability selection,3,NKX2-1,
+LUAD,LASSO stability selection,4,,NTRK2
+LUAD,LASSO stability selection,5,CEACAM6,
+LUAD,LASSO stability selection,6,FGA,
+LUAD,LASSO stability selection,7,,PAX8
+LUAD,LASSO stability selection,8,,DSC3
+LUAD,Boruta,1,SFTPB,
+LUAD,Boruta,2,NAPSA,
+LUAD,Boruta,3,SCGB3A2,
+LUAD,Boruta,4,NKX2-1,
+LUAD,Boruta,5,C4BPA,
+LUAD,Boruta,6,SLC34A2,
+LUAD,Boruta,7,FGG,
+LUAD,Boruta,8,CEACAM6,
+LUSC,"multiclassPairs, one-vs-rest",1,SFTPB,FAM107A
+LUSC,"multiclassPairs, one-vs-rest",2,SCGB3A2,WSCD1
+LUSC,"multiclassPairs, one-vs-rest",3,TP63,B4GAT1
+LUSC,"multiclassPairs, one-vs-rest",4,GBP6,APOM
+LUSC,"multiclassPairs, one-vs-rest",5,SERPINB13,TTYH1
+LUSC,"multiclassPairs, one-vs-rest",6,DSG3,TMEM238
+LUSC,"multiclassPairs, one-vs-rest",7,CERS3,PDZK1
+LUSC,"multiclassPairs, one-vs-rest",8,NKX2-1,B3GAT1
+LUSC,"multiclassPairs, one-vs-one",1,KRT15,IQANK1
+LUSC,"multiclassPairs, one-vs-one",2,TMPRSS4,KLKB1
+LUSC,"multiclassPairs, one-vs-one",3,KCNB1,MOGAT3
+LUSC,LASSO stability selection,1,SFTPB,
+LUSC,LASSO stability selection,2,TP63,
+LUSC,LASSO stability selection,3,SOX2,
+LUSC,LASSO stability selection,4,,ST3GAL5
+LUSC,LASSO stability selection,5,TESMIN,
+LUSC,LASSO stability selection,6,,RORC
+LUSC,LASSO stability selection,7,GBP6,
+LUSC,LASSO stability selection,8,DSG3,
+LUSC,Boruta,1,SFTPB,
+LUSC,Boruta,2,SCGB3A2,
+LUSC,Boruta,3,NKX2-1,
+LUSC,Boruta,4,TP63,
+LUSC,Boruta,5,GBP6,
+LUSC,Boruta,6,SERPINB13,
+LUSC,Boruta,7,DSG3,
+LUSC,Boruta,8,PERP,
+MESO,"multiclassPairs, one-vs-rest",1,BNC1,IRF6
+MESO,"multiclassPairs, one-vs-rest",2,WT1,BSPRY
+MESO,"multiclassPairs, one-vs-rest",3,GATA6,ERBB3
+MESO,"multiclassPairs, one-vs-rest",4,ANO9,CLDN4
+MESO,"multiclassPairs, one-vs-rest",5,VTN,CDS1
+MESO,"multiclassPairs, one-vs-rest",6,PRSS16,CHMP4C
+MESO,"multiclassPairs, one-vs-rest",7,C4BPB,EHF
+MESO,"multiclassPairs, one-vs-rest",8,CRB2,HID1
+MESO,"multiclassPairs, one-vs-one",1,BNC1,ARHGEF5
+MESO,"multiclassPairs, one-vs-one",2,CRB2,MST1R
+MESO,"multiclassPairs, one-vs-one",3,KLB,TTR
+MESO,"multiclassPairs, one-vs-one",4,CARNS1,WWC1
+MESO,"multiclassPairs, one-vs-one",5,SERPINA4,F9
+MESO,"multiclassPairs, one-vs-one",6,GPRC5A,NAT8
+MESO,"multiclassPairs, one-vs-one",7,MEP1A,SULT2A1
+MESO,"multiclassPairs, one-vs-one",8,RHOD,AFM
+MESO,LASSO stability selection,1,BNC1,
+MESO,LASSO stability selection,2,GATA6,
+MESO,LASSO stability selection,3,,ERBB3
+MESO,LASSO stability selection,4,VTN,
+MESO,LASSO stability selection,5,WWC1,
+MESO,LASSO stability selection,6,CRB2,
+MESO,LASSO stability selection,7,,IRF6
+MESO,LASSO stability selection,8,WT1,
+MESO,Boruta,1,VTN,
+MESO,Boruta,2,BNC1,
+MESO,Boruta,3,WT1,
+MESO,Boruta,4,,BSPRY
+MESO,Boruta,5,CRB2,
+MESO,Boruta,6,GATA6,
+MESO,Boruta,7,,GJB1
+MESO,Boruta,8,,FAM83F
+OV,"multiclassPairs, one-vs-rest",1,WT1,GNA15
+OV,"multiclassPairs, one-vs-rest",2,SOX17,RDH11
+OV,"multiclassPairs, one-vs-rest",3,KLHL14,MPZL3
+OV,"multiclassPairs, one-vs-rest",4,PHOX2A,SOX8
+OV,"multiclassPairs, one-vs-rest",5,FAM181A,NTRK2
+OV,"multiclassPairs, one-vs-rest",6,CRB2,KBTBD11
+OV,"multiclassPairs, one-vs-rest",7,APOA1,APOM
+OV,"multiclassPairs, one-vs-rest",8,SCGB2A1,PLEK2
+OV,"multiclassPairs, one-vs-one",1,WT1,CNKSR1
+OV,"multiclassPairs, one-vs-one",2,KLHL14,SOX8
+OV,"multiclassPairs, one-vs-one",3,CLDN3,LSR
+OV,"multiclassPairs, one-vs-one",4,SOX17,KRTCAP3
+OV,"multiclassPairs, one-vs-one",5,EMX2,C6orf132
+OV,"multiclassPairs, one-vs-one",6,LPAR3,RAB3C
+OV,"multiclassPairs, one-vs-one",7,TMEM238,EPS8L1
+OV,"multiclassPairs, one-vs-one",8,OVOL2,UPB1
+OV,LASSO stability selection,1,WT1,
+OV,LASSO stability selection,2,KLHL14,
+OV,LASSO stability selection,3,TMEM238,
+OV,LASSO stability selection,4,PHOX2A,
+OV,LASSO stability selection,5,GAL3ST3,
+OV,LASSO stability selection,6,,IHH
+OV,LASSO stability selection,7,APOA1,
+OV,LASSO stability selection,8,EMX2,
+OV,Boruta,1,WT1,
+OV,Boruta,2,SOX17,
+OV,Boruta,3,APOA1,
+OV,Boruta,4,KLHL14,
+OV,Boruta,5,PHOX2A,
+OV,Boruta,6,TMEM238,
+OV,Boruta,7,SCGB2A1,
+OV,Boruta,8,PAX8,
+PAAD,"multiclassPairs, one-vs-rest",1,INS,TG
+PAAD,"multiclassPairs, one-vs-rest",2,TM4SF4,B4GAT1
+PAAD,"multiclassPairs, one-vs-rest",3,PDX1,AGMAT
+PAAD,"multiclassPairs, one-vs-rest",4,ST8SIA3,KLHL32
+PAAD,"multiclassPairs, one-vs-rest",5,GC,DMGDH
+PAAD,"multiclassPairs, one-vs-rest",6,SERPINA4,APOM
+PAAD,"multiclassPairs, one-vs-rest",7,TTR,ASTN2
+PAAD,"multiclassPairs, one-vs-rest",8,APCS,SEMA5B
+PAAD,"multiclassPairs, one-vs-one",1,PDX1,APOM
+PAAD,"multiclassPairs, one-vs-one",2,TM4SF4,ASTN2
+PAAD,"multiclassPairs, one-vs-one",3,FOXA3,PIPOX
+PAAD,"multiclassPairs, one-vs-one",4,ITGB6,SNX22
+PAAD,"multiclassPairs, one-vs-one",5,LIPH,LRRC4B
+PAAD,"multiclassPairs, one-vs-one",6,DBH,CRB2
+PAAD,"multiclassPairs, one-vs-one",7,TLCD3B,POU3F3
+PAAD,"multiclassPairs, one-vs-one",8,TTC9B,LINC00634
+PAAD,LASSO stability selection,1,INS,
+PAAD,LASSO stability selection,2,TM4SF4,
+PAAD,LASSO stability selection,3,PTPRN,
+PAAD,LASSO stability selection,4,,ABCC6
+PAAD,LASSO stability selection,5,PDX1,
+PAAD,LASSO stability selection,6,,TTPA
+PAAD,LASSO stability selection,7,,SLC18A1
+PAAD,LASSO stability selection,8,ERN2,
+PAAD,Boruta,1,INS,
+PAAD,Boruta,2,TM4SF4,
+PAAD,Boruta,3,PDX1,
+PAAD,Boruta,4,GC,
+PAAD,Boruta,5,TTR,
+PAAD,Boruta,6,SERPINA4,
+PAAD,Boruta,7,ST8SIA3,
+PAAD,Boruta,8,CRP,
+PCPG,"multiclassPairs, one-vs-rest",1,PHOX2B,SFN
+PCPG,"multiclassPairs, one-vs-rest",2,TH,CDC20
+PCPG,"multiclassPairs, one-vs-rest",3,SLC18A1,PLK1
+PCPG,"multiclassPairs, one-vs-rest",4,PHOX2A,SPINT1
+PCPG,"multiclassPairs, one-vs-rest",5,AKAIN1,CHDH
+PCPG,"multiclassPairs, one-vs-rest",6,ST8SIA3,SLC1A3
+PCPG,"multiclassPairs, one-vs-rest",7,NEUROD4,INAVA
+PCPG,"multiclassPairs, one-vs-rest",8,CHRNA3,SDC1
+PCPG,"multiclassPairs, one-vs-one",1,TH,MYBL2
+PCPG,"multiclassPairs, one-vs-one",2,PHOX2B,SFN
+PCPG,"multiclassPairs, one-vs-one",3,NEUROD4,CHDH
+PCPG,"multiclassPairs, one-vs-one",4,SLC18A1,SLC45A3
+PCPG,"multiclassPairs, one-vs-one",5,ST8SIA3,WWC1
+PCPG,"multiclassPairs, one-vs-one",6,PHOX2A,MUC1
+PCPG,"multiclassPairs, one-vs-one",7,AKAIN1,CDH1
+PCPG,"multiclassPairs, one-vs-one",8,KCNG4,INAVA
+PCPG,LASSO stability selection,1,TH,
+PCPG,LASSO stability selection,2,SLC18A1,
+PCPG,LASSO stability selection,3,DBH,
+PCPG,LASSO stability selection,4,PHOX2B,
+PCPG,LASSO stability selection,5,CHGA,
+PCPG,LASSO stability selection,6,NEUROD4,
+PCPG,LASSO stability selection,7,PHOX2A,
+PCPG,LASSO stability selection,8,CHRNA3,
+PCPG,Boruta,1,CHGA,
+PCPG,Boruta,2,PHOX2B,
+PCPG,Boruta,3,CHRNA3,
+PCPG,Boruta,4,SLC18A1,
+PCPG,Boruta,5,DBH,
+PCPG,Boruta,6,PHOX2A,
+PCPG,Boruta,7,SCG2,
+PCPG,Boruta,8,TH,
+PRAD,"multiclassPairs, one-vs-rest",1,KLK3,PEA15
+PRAD,"multiclassPairs, one-vs-rest",2,KLK2,PDLIM1
+PRAD,"multiclassPairs, one-vs-rest",3,NKX3-1,JUP
+PRAD,"multiclassPairs, one-vs-rest",4,KLK4,F11R
+PRAD,"multiclassPairs, one-vs-rest",5,ACP3,TES
+PRAD,"multiclassPairs, one-vs-rest",6,CHRNA2,ST3GAL5
+PRAD,"multiclassPairs, one-vs-rest",7,HOXB13,SDC1
+PRAD,"multiclassPairs, one-vs-rest",8,TRPM8,METTL7B
+PRAD,"multiclassPairs, one-vs-one",1,KLK3,RDH11
+PRAD,"multiclassPairs, one-vs-one",2,KLK2,TRPM4
+PRAD,"multiclassPairs, one-vs-one",3,TRPM8,METTL7B
+PRAD,"multiclassPairs, one-vs-one",4,CHRNA2,ASGR1
+PRAD,"multiclassPairs, one-vs-one",5,OR51E2,SEPTIN4
+PRAD,"multiclassPairs, one-vs-one",6,LMAN1L,ATP13A4
+PRAD,"multiclassPairs, one-vs-one",7,KLK4,HID1
+PRAD,"multiclassPairs, one-vs-one",8,TTC6,TFR2
+PRAD,LASSO stability selection,1,KLK3,
+PRAD,LASSO stability selection,2,KLK2,
+PRAD,LASSO stability selection,3,KLK4,
+PRAD,LASSO stability selection,4,PRAC1,
+PRAD,LASSO stability selection,5,NKX3-1,
+PRAD,LASSO stability selection,6,TRPM8,
+PRAD,LASSO stability selection,7,CHRNA2,
+PRAD,LASSO stability selection,8,CPNE4,
+PRAD,Boruta,1,KLK2,
+PRAD,Boruta,2,KLK3,
+PRAD,Boruta,3,SLC45A3,
+PRAD,Boruta,4,NKX3-1,
+PRAD,Boruta,5,HOXB13,
+PRAD,Boruta,6,KLK4,
+PRAD,Boruta,7,ACP3,
+PRAD,Boruta,8,CHRNA2,
+READ,"multiclassPairs, one-vs-rest",1,CDX2,MAPK13
+READ,"multiclassPairs, one-vs-rest",2,CDX1,RDH11
+READ,"multiclassPairs, one-vs-rest",3,GPA33,GNA15
+READ,"multiclassPairs, one-vs-rest",4,CDH17,CYB561
+READ,"multiclassPairs, one-vs-rest",5,GUCY2C,SLC1A3
+READ,"multiclassPairs, one-vs-rest",6,NXPE1,CYP46A1
+READ,"multiclassPairs, one-vs-rest",7,MEP1A,APOM
+READ,"multiclassPairs, one-vs-rest",8,ANKRD40CL,PDE8B
+READ,"multiclassPairs, one-vs-one",1,CDX2,B4GAT1
+READ,"multiclassPairs, one-vs-one",2,CDX1,RDH11
+READ,"multiclassPairs, one-vs-one",3,NXPE1,CYP46A1
+READ,"multiclassPairs, one-vs-one",4,MEP1A,ST3GAL5
+READ,"multiclassPairs, one-vs-one",5,GUCY2C,SLC1A3
+READ,"multiclassPairs, one-vs-one",6,APOBEC1,APLP1
+READ,"multiclassPairs, one-vs-one",7,ANKRD40CL,BAALC
+READ,"multiclassPairs, one-vs-one",8,BNIP5,GNG7
+READ,LASSO stability selection,1,CDX2,
+READ,LASSO stability selection,2,PRAC1,
+READ,LASSO stability selection,3,,TRPV6
+READ,LASSO stability selection,4,TTPA,
+READ,LASSO stability selection,5,NOX1,
+READ,LASSO stability selection,6,LYPD8,
+READ,LASSO stability selection,7,CDX1,
+READ,LASSO stability selection,8,CADPS,
+READ,Boruta,1,CDX1,
+READ,Boruta,2,CDX2,
+READ,Boruta,3,CDH17,
+READ,Boruta,4,GPA33,
+READ,Boruta,5,GPR35,
+READ,Boruta,6,MEP1A,
+READ,Boruta,7,VIL1,
+READ,Boruta,8,NOX1,
+SARC,"multiclassPairs, one-vs-rest",1,GATA6,ERBB3
+SARC,"multiclassPairs, one-vs-rest",2,CYP46A1,CAMSAP3
+SARC,"multiclassPairs, one-vs-rest",3,RNF112,CRB3
+SARC,"multiclassPairs, one-vs-rest",4,DPF1,IQANK1
+SARC,"multiclassPairs, one-vs-rest",5,ADCYAP1R1,KDF1
+SARC,"multiclassPairs, one-vs-rest",6,IL17D,ESRP2
+SARC,"multiclassPairs, one-vs-rest",7,PRICKLE3,MAL2
+SARC,"multiclassPairs, one-vs-rest",8,TCEAL7,PRSS8
+SARC,"multiclassPairs, one-vs-one",1,ROM1,CAMSAP3
+SARC,"multiclassPairs, one-vs-one",2,EMP2,PAH
+SARC,"multiclassPairs, one-vs-one",3,PEA15,APOC2
+SARC,LASSO stability selection,1,,ERBB3
+SARC,LASSO stability selection,2,,CAMSAP3
+SARC,LASSO stability selection,3,TCEAL7,
+SARC,LASSO stability selection,4,GATA6,
+SARC,LASSO stability selection,5,EMP2,
+SARC,LASSO stability selection,6,,S100B
+SARC,LASSO stability selection,7,TES,
+SARC,LASSO stability selection,8,,FAM83H
+SARC,Boruta,1,,CAMSAP3
+SARC,Boruta,2,,ERBB3
+SARC,Boruta,3,,ESRP2
+SARC,Boruta,4,,MARVELD3
+SARC,Boruta,5,,KDF1
+SARC,Boruta,6,,ELMO3
+SARC,Boruta,7,,CRB3
+SARC,Boruta,8,,TMEM125
+SKCM,"multiclassPairs, one-vs-rest",1,TYR,MARVELD3
+SKCM,"multiclassPairs, one-vs-rest",2,PAX3,CDS1
+SKCM,"multiclassPairs, one-vs-rest",3,SOX10,B4GAT1
+SKCM,"multiclassPairs, one-vs-rest",4,TRIM51,ARHGEF38
+SKCM,"multiclassPairs, one-vs-rest",5,MLANA,CAMSAP3
+SKCM,"multiclassPairs, one-vs-rest",6,PMEL,LLGL2
+SKCM,"multiclassPairs, one-vs-rest",7,SLC24A5,GPR37L1
+SKCM,"multiclassPairs, one-vs-rest",8,PLP1,SCD5
+SKCM,"multiclassPairs, one-vs-one",1,DCT,RGN
+SKCM,"multiclassPairs, one-vs-one",2,TRIM51,PRLHR
+SKCM,"multiclassPairs, one-vs-one",3,S100B,ERBB3
+SKCM,"multiclassPairs, one-vs-one",4,GJB1,NLGN1
+SKCM,"multiclassPairs, one-vs-one",5,SLITRK2,NKX6-2
+SKCM,LASSO stability selection,1,DCT,
+SKCM,LASSO stability selection,2,PAX3,
+SKCM,LASSO stability selection,3,,CAMSAP3
+SKCM,LASSO stability selection,4,TRIM51,
+SKCM,LASSO stability selection,5,CITED1,
+SKCM,LASSO stability selection,6,,EFHD1
+SKCM,LASSO stability selection,7,TYR,
+SKCM,LASSO stability selection,8,,CDS1
+SKCM,Boruta,1,PAX3,
+SKCM,Boruta,2,SOX10,
+SKCM,Boruta,3,TYR,
+SKCM,Boruta,4,TRIM51,
+SKCM,Boruta,5,SLC24A5,
+SKCM,Boruta,6,MLANA,
+SKCM,Boruta,7,PMEL,
+SKCM,Boruta,8,PLP1,
+STAD,"multiclassPairs, one-vs-rest",1,HNF4A,SERPINF2
+STAD,"multiclassPairs, one-vs-rest",2,TMEM238,TSTD1
+STAD,"multiclassPairs, one-vs-rest",3,EPS8L3,APOM
+STAD,"multiclassPairs, one-vs-rest",4,ANKRD40CL,TG
+STAD,"multiclassPairs, one-vs-rest",5,BNIP5,SLC25A18
+STAD,"multiclassPairs, one-vs-rest",6,PDX1,DAPK2
+STAD,"multiclassPairs, one-vs-rest",7,ANKS4B,DMGDH
+STAD,"multiclassPairs, one-vs-rest",8,MUC13,F11R
+STAD,"multiclassPairs, one-vs-one",1,AGR2,KLF5
+STAD,"multiclassPairs, one-vs-one",2,TMC5,RNF112
+STAD,"multiclassPairs, one-vs-one",3,FUT2,BRINP2
+STAD,LASSO stability selection,1,MUC13,
+STAD,LASSO stability selection,2,GATA6,
+STAD,LASSO stability selection,3,TMEM238,
+STAD,LASSO stability selection,4,,SYNE4
+STAD,LASSO stability selection,5,NOX1,
+STAD,LASSO stability selection,6,,F11R
+STAD,LASSO stability selection,7,NXPE1,
+STAD,LASSO stability selection,8,BNIP5,
+STAD,Boruta,1,TMEM238,
+STAD,Boruta,2,EPS8L3,
+STAD,Boruta,3,ANKRD40CL,
+STAD,Boruta,4,BNIP5,
+STAD,Boruta,5,MUC13,
+STAD,Boruta,6,LGALS4,
+STAD,Boruta,7,PDX1,
+STAD,Boruta,8,PRSS3,
+TGCT,"multiclassPairs, one-vs-rest",1,VRTN,TFR2
+TGCT,"multiclassPairs, one-vs-rest",2,DPPA5,ESR1
+TGCT,"multiclassPairs, one-vs-rest",3,KHDC3L,NIM1K
+TGCT,"multiclassPairs, one-vs-rest",4,DPPA4,SNX22
+TGCT,"multiclassPairs, one-vs-rest",5,GDF3,LEAP2
+TGCT,"multiclassPairs, one-vs-rest",6,PRDM14,GPR37L1
+TGCT,"multiclassPairs, one-vs-rest",7,C19orf85,MLANA
+TGCT,"multiclassPairs, one-vs-rest",8,NKAIN4,CRYAB
+TGCT,"multiclassPairs, one-vs-one",1,KHDC3L,NIM1K
+TGCT,"multiclassPairs, one-vs-one",2,VRTN,CARNS1
+TGCT,"multiclassPairs, one-vs-one",3,DPPA5,ALDH8A1
+TGCT,"multiclassPairs, one-vs-one",4,DPPA4,TMPRSS5
+TGCT,"multiclassPairs, one-vs-one",5,PRDM14,GPR37L1
+TGCT,"multiclassPairs, one-vs-one",6,GDF3,GALNT15
+TGCT,"multiclassPairs, one-vs-one",7,HDGFL1,GRID1
+TGCT,"multiclassPairs, one-vs-one",8,GALNT8,SYP
+TGCT,LASSO stability selection,1,GDF3,
+TGCT,LASSO stability selection,2,VRTN,
+TGCT,LASSO stability selection,3,KHDC3L,
+TGCT,LASSO stability selection,4,DCX,
+TGCT,LASSO stability selection,5,PRAC1,
+TGCT,LASSO stability selection,6,,KRT15
+TGCT,LASSO stability selection,7,,PLEKHB1
+TGCT,LASSO stability selection,8,ITIH2,
+TGCT,Boruta,1,GDF3,
+TGCT,Boruta,2,VRTN,
+TGCT,Boruta,3,KHDC3L,
+TGCT,Boruta,4,DPPA4,
+TGCT,Boruta,5,DPPA5,
+TGCT,Boruta,6,PRDM14,
+TGCT,Boruta,7,C19orf85,
+TGCT,Boruta,8,RBMXL2,
+THCA,"multiclassPairs, one-vs-rest",1,TG,B4GAT1
+THCA,"multiclassPairs, one-vs-rest",2,TSHR,RDH11
+THCA,"multiclassPairs, one-vs-rest",3,ZBED2,CDC20
+THCA,"multiclassPairs, one-vs-rest",4,FOXE1,SLC1A5
+THCA,"multiclassPairs, one-vs-rest",5,CRYGN,PLK1
+THCA,"multiclassPairs, one-vs-rest",6,TPO,PTK6
+THCA,"multiclassPairs, one-vs-rest",7,OTOS,NDRG4
+THCA,"multiclassPairs, one-vs-rest",8,MGAT4C,APC2
+THCA,"multiclassPairs, one-vs-one",1,MGAT4C,FSD1
+THCA,"multiclassPairs, one-vs-one",2,NKX2-1,MARVELD2
+THCA,"multiclassPairs, one-vs-one",3,TG,MPZL2
+THCA,"multiclassPairs, one-vs-one",4,IYD,AZGP1
+THCA,"multiclassPairs, one-vs-one",5,TPO,PITX1
+THCA,"multiclassPairs, one-vs-one",6,OTOS,TTYH1
+THCA,"multiclassPairs, one-vs-one",7,GAL3ST3,GAL3ST1
+THCA,"multiclassPairs, one-vs-one",8,FOXE1,TMEM30B
+THCA,LASSO stability selection,1,TG,
+THCA,LASSO stability selection,2,TSHR,
+THCA,LASSO stability selection,3,FOXE1,
+THCA,LASSO stability selection,4,TPO,
+THCA,LASSO stability selection,5,DAPK2,
+THCA,LASSO stability selection,6,IYD,
+THCA,LASSO stability selection,7,OTOS,
+THCA,LASSO stability selection,8,KCNJ15,
+THCA,Boruta,1,TSHR,
+THCA,Boruta,2,TG,
+THCA,Boruta,3,NKX2-1,
+THCA,Boruta,4,CRYGN,
+THCA,Boruta,5,OTOS,
+THCA,Boruta,6,FOXE1,
+THCA,Boruta,7,TPO,
+THCA,Boruta,8,IYD,
+THYM,"multiclassPairs, one-vs-rest",1,TBATA,ANO7
+THYM,"multiclassPairs, one-vs-rest",2,FOXN1,FAM83H
+THYM,"multiclassPairs, one-vs-rest",3,PAX1,HID1
+THYM,"multiclassPairs, one-vs-rest",4,PSMB11,DPF1
+THYM,"multiclassPairs, one-vs-rest",5,DNTT,HPN
+THYM,"multiclassPairs, one-vs-rest",6,CALML3,S100P
+THYM,"multiclassPairs, one-vs-rest",7,FAM163A,METTL7B
+THYM,"multiclassPairs, one-vs-rest",8,ZNF750,CD24
+THYM,"multiclassPairs, one-vs-one",1,PSMB11,BCAN
+THYM,"multiclassPairs, one-vs-one",2,PAX1,EPHA1
+THYM,"multiclassPairs, one-vs-one",3,FOXN1,LARGE2
+THYM,"multiclassPairs, one-vs-one",4,TBATA,C2orf72
+THYM,"multiclassPairs, one-vs-one",5,DNTT,SLC38A3
+THYM,"multiclassPairs, one-vs-one",6,CALML3,TTC22
+THYM,"multiclassPairs, one-vs-one",7,PRSS16,SEMA3F
+THYM,"multiclassPairs, one-vs-one",8,ARPP21,UNC13A
+THYM,LASSO stability selection,1,TBATA,
+THYM,LASSO stability selection,2,PAX1,
+THYM,LASSO stability selection,3,FOXN1,
+THYM,LASSO stability selection,4,ANO9,
+THYM,LASSO stability selection,5,,SPRR2A
+THYM,LASSO stability selection,6,,CAMSAP3
+THYM,LASSO stability selection,7,,TMEM151B
+THYM,Boruta,1,PSMB11,
+THYM,Boruta,2,TBATA,
+THYM,Boruta,3,PAX1,
+THYM,Boruta,4,FOXN1,
+THYM,Boruta,5,DNTT,
+THYM,Boruta,6,FAM163A,
+THYM,Boruta,7,CALML3,
+THYM,Boruta,8,PRSS16,
+UCEC,"multiclassPairs, one-vs-rest",1,SOX17,CPE
+UCEC,"multiclassPairs, one-vs-rest",2,KLHL14,ST3GAL5
+UCEC,"multiclassPairs, one-vs-rest",3,EMX2,EDNRB
+UCEC,"multiclassPairs, one-vs-rest",4,SCGB2A1,RBM47
+UCEC,"multiclassPairs, one-vs-rest",5,PAX8,B4GAT1
+UCEC,"multiclassPairs, one-vs-rest",6,MYOCOS,ASPA
+UCEC,"multiclassPairs, one-vs-rest",7,FAM181A,ATP13A4
+UCEC,"multiclassPairs, one-vs-rest",8,FOXA2,RNF128
+UCEC,"multiclassPairs, one-vs-one",1,SCGB2A1,KDF1
+UCEC,"multiclassPairs, one-vs-one",2,ESR1,VTN
+UCEC,"multiclassPairs, one-vs-one",3,RBBP8NL,ASPDH
+UCEC,"multiclassPairs, one-vs-one",4,RAB25,SMPDL3B
+UCEC,"multiclassPairs, one-vs-one",5,AP1M2,CHRNA2
+UCEC,"multiclassPairs, one-vs-one",6,PRSS8,APOB
+UCEC,"multiclassPairs, one-vs-one",7,SERINC2,AKAIN1
+UCEC,LASSO stability selection,1,SCGB2A1,
+UCEC,LASSO stability selection,2,SOX17,
+UCEC,LASSO stability selection,3,EMX2,
+UCEC,LASSO stability selection,4,SALL1,
+UCEC,LASSO stability selection,5,,EDNRB
+UCEC,LASSO stability selection,6,CDC20,
+UCEC,LASSO stability selection,7,,GATA6
+UCEC,LASSO stability selection,8,FOXG1,
+UCEC,Boruta,1,SOX17,
+UCEC,Boruta,2,PAX8,
+UCEC,Boruta,3,SCGB2A1,
+UCEC,Boruta,4,EMX2,
+UCEC,Boruta,5,KLHL14,
+UCEC,Boruta,6,ESR1,
+UCEC,Boruta,7,SALL1,
+UCEC,Boruta,8,SLC34A2,
+UCS,"multiclassPairs, one-vs-rest",1,DPYSL5,APC2
+UCS,"multiclassPairs, one-vs-rest",2,TCEAL5,PTPRN2
+UCS,"multiclassPairs, one-vs-rest",3,FSD1,GNG7
+UCS,"multiclassPairs, one-vs-rest",4,HOXB13,VDR
+UCS,"multiclassPairs, one-vs-rest",5,TMEFF2,P2RY12
+UCS,"multiclassPairs, one-vs-rest",6,IGSF9,RBM47
+UCS,"multiclassPairs, one-vs-rest",7,EMX2,EDNRB
+UCS,"multiclassPairs, one-vs-rest",8,PURG,GRID1
+UCS,"multiclassPairs, one-vs-one",1,IGSF9,ACSM5
+UCS,"multiclassPairs, one-vs-one",2,ASPA,SOX10
+UCS,"multiclassPairs, one-vs-one",3,MYO1A,P2RY12
+UCS,"multiclassPairs, one-vs-one",4,CRABP2,ACSL6
+UCS,LASSO stability selection,1,CRABP2,
+UCS,LASSO stability selection,2,HOXB13,
+UCS,LASSO stability selection,3,KLHL14,
+UCS,LASSO stability selection,4,FGFR4,
+UCS,LASSO stability selection,5,FSD1,
+UCS,LASSO stability selection,6,TCEAL5,
+UCS,LASSO stability selection,7,EMX2,
+UCS,LASSO stability selection,8,CDC20,
+UCS,Boruta,1,REEP2,
+UCS,Boruta,2,DPYSL5,
+UCS,Boruta,3,FSD1,
+UCS,Boruta,4,ZCCHC12,
+UCS,Boruta,5,HOXB13,
+UCS,Boruta,6,MYBL2,
+UCS,Boruta,7,GPR162,
+UCS,Boruta,8,CDC20,
+UVM,"multiclassPairs, one-vs-rest",1,GAPDHS,CDC20
+UVM,"multiclassPairs, one-vs-rest",2,CITED1,SEMA3F
+UVM,"multiclassPairs, one-vs-rest",3,OVOL1,CD24
+UVM,"multiclassPairs, one-vs-rest",4,PAX3,RDH11
+UVM,"multiclassPairs, one-vs-rest",5,TRPM1,ST3GAL5
+UVM,"multiclassPairs, one-vs-rest",6,SLC24A5,BAALC
+UVM,"multiclassPairs, one-vs-rest",7,MLANA,PEA15
+UVM,"multiclassPairs, one-vs-rest",8,PMEL,XBP1
+UVM,"multiclassPairs, one-vs-one",1,OVOL1,CD24
+UVM,"multiclassPairs, one-vs-one",2,TYR,STAP2
+UVM,"multiclassPairs, one-vs-one",3,GAPDHS,BAIAP2L1
+UVM,"multiclassPairs, one-vs-one",4,PAX3,TTYH2
+UVM,"multiclassPairs, one-vs-one",5,TRPM1,TMPRSS5
+UVM,"multiclassPairs, one-vs-one",6,MLANA,GPRC5B
+UVM,"multiclassPairs, one-vs-one",7,SLC24A5,GJB3
+UVM,"multiclassPairs, one-vs-one",8,SOX10,GNG7
+UVM,LASSO stability selection,1,GAPDHS,
+UVM,LASSO stability selection,2,CITED1,
+UVM,LASSO stability selection,3,F7,
+UVM,LASSO stability selection,4,TRIM51,
+UVM,LASSO stability selection,5,DCT,
+UVM,LASSO stability selection,6,,TSTD1
+UVM,LASSO stability selection,7,OVOL1,
+UVM,LASSO stability selection,8,,XBP1
+UVM,Boruta,1,MLANA,
+UVM,Boruta,2,GAPDHS,
+UVM,Boruta,3,PAX3,
+UVM,Boruta,4,TRPM1,
+UVM,Boruta,5,PMEL,
+UVM,Boruta,6,CITED1,
+UVM,Boruta,7,SOX10,
+UVM,Boruta,8,TYR,

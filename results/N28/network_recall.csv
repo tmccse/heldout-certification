@@ -1,0 +1,1561 @@
+cohort,method,type,recall
+later days,revised,3dsecure,0.6696428571428571
+later days,revised,accuweather,0.525
+later days,revised,adobe-ads,0.0
+later days,revised,adobe-analytics,0.918918918918919
+later days,revised,adobe-authentication,0.8040540540540541
+later days,revised,adobe-cloud,0.5088495575221239
+later days,revised,adobe-notifications,0.57847533632287
+later days,revised,adobe-updater,0.769
+later days,revised,airbank-ib,0.0
+later days,revised,alza-bnr,0.042105263157894736
+later days,revised,alza-cdn,0.012121212121212121
+later days,revised,alza-logapi,0.2078559738134206
+later days,revised,alza-webapi,0.4559386973180077
+later days,revised,amazon-advertising,0.002
+later days,revised,amazon-prime,0.020833333333333332
+later days,revised,apple-icloud,0.4648956356736243
+later days,revised,apple-itunes,0.482
+later days,revised,apple-location,0.309
+later days,revised,apple-ocsp,0.384
+later days,revised,apple-pancake,0.654
+later days,revised,apple-siri,0.631578947368421
+later days,revised,apple-updates,0.255
+later days,revised,apple-weather,0.0
+later days,revised,appnexus,0.08
+later days,revised,aukro-backend,0.27058823529411763
+later days,revised,autodesk,0.6434108527131783
+later days,revised,avast,0.031
+later days,revised,bing,0.022
+later days,revised,bitdefender-nimbus,0.7074468085106383
+later days,revised,booking-com,0.09574468085106383
+later days,revised,chmi,0.19298245614035087
+later days,revised,chrome-remotedesktop,0.5263157894736842
+later days,revised,ctu-felmail,0.2512254901960784
+later days,revised,ctu-idp2,0.134
+later days,revised,ctu-kos,0.379
+later days,revised,ctu-matrix,0.8085106382978723
+later days,revised,datova-schranka,0.05309734513274336
+later days,revised,discord,0.04
+later days,revised,doh,0.004
+later days,revised,dopravni-info,0.008928571428571428
+later days,revised,dropbox,0.411
+later days,revised,duckduckgo,0.15172413793103448
+later days,revised,ea-games,0.22284122562674094
+later days,revised,edge-ntp,0.033807829181494664
+later days,revised,eset-edf,0.918918918918919
+later days,revised,eset-edtd,0.625
+later days,revised,eset-ts,0.6396761133603239
+later days,revised,facebook-graph,0.069
+later days,revised,facebook-media,0.323
+later days,revised,facebook-messenger,0.548
+later days,revised,facebook-web,0.039
+later days,revised,fio-ib,0.10526315789473684
+later days,revised,firefox-accounts,0.31266149870801035
+later days,revised,firefox-settings,0.061991869918699184
+later days,revised,font-awesome,0.24581005586592178
+later days,revised,github,0.20040485829959515
+later days,revised,gitlab,0.0
+later days,revised,gmail,0.2578268876611418
+later days,revised,google-ads,0.152
+later days,revised,google-authentication,0.271
+later days,revised,google-conncheck,0.632
+later days,revised,google-drive,0.11238293444328824
+later days,revised,google-fonts,0.315
+later days,revised,google-hangouts,0.46750524109014674
+later days,revised,google-play,0.152
+later days,revised,google-safebrowsing,0.324
+later days,revised,google-services,0.29
+later days,revised,google-translate,0.33035714285714285
+later days,revised,google-userlocation,0.735
+later days,revised,google-www,0.269
+later days,revised,grammarly,0.128
+later days,revised,hicloud-conncheck,0.39344262295081966
+later days,revised,hicloud-logservice,0.08163265306122448
+later days,revised,instagram,0.279
+later days,revised,kaspersky,0.670995670995671
+later days,revised,kb-ib,0.4594594594594595
+later days,revised,king-games,0.7607843137254902
+later days,revised,loggly,0.49056603773584906
+later days,revised,malwarebytes-telemetry,0.7258064516129032
+later days,revised,maps-cz,0.008
+later days,revised,mcafee-ccs,0.11242603550295859
+later days,revised,mcafee-gti,0.8095238095238095
+later days,revised,microsoft-authentication,0.153
+later days,revised,microsoft-defender,0.082
+later days,revised,microsoft-diagnostic,0.951
+later days,revised,microsoft-onedrive,0.0
+later days,revised,microsoft-push,0.833
+later days,revised,microsoft-settings,0.806
+later days,revised,microsoft-update,0.752
+later days,revised,microsoft-weather,0.8884892086330936
+later days,revised,mlp-search,0.0
+later days,revised,moodle,0.001
+later days,revised,mozilla-location,0.42780748663101603
+later days,revised,mozilla-push,0.7567114093959731
+later days,revised,mozilla-telemetry,0.276
+later days,revised,mozilla-token,0.27639751552795033
+later days,revised,ndk,0.275
+later days,revised,netflix,0.061
+later days,revised,npm-registry,0.2636363636363636
+later days,revised,nvidiagfe-events,0.908
+later days,revised,nvidiagfe-services,0.9735099337748344
+later days,revised,o2tv,0.465
+later days,revised,obalky-knih,0.157
+later days,revised,office365,0.003
+later days,revised,opera-autoupdate,0.6709558823529411
+later days,revised,opera-sitecheck,0.5043103448275862
+later days,revised,opera-speeddial,0.32421052631578945
+later days,revised,opera-weather,0.19428571428571428
+later days,revised,outlook,0.075
+later days,revised,owncloud,0.184
+later days,revised,pubmatic,0.063
+later days,revised,r2d2,0.37254901960784315
+later days,revised,rb-ib,0.10880829015544041
+later days,revised,riot-games,0.0
+later days,revised,rubiconproject,0.289
+later days,revised,salesforce,0.08683473389355742
+later days,revised,seznam-authentication,0.422
+later days,revised,seznam-email,0.659
+later days,revised,seznam-media,0.335
+later days,revised,seznam-notifications,0.694
+later days,revised,seznam-search,0.20612813370473537
+later days,revised,seznam-ssp,0.041
+later days,revised,skype,0.017
+later days,revised,slack,0.04983388704318937
+later days,revised,snapchat,0.323
+later days,revised,soundcloud,0.14427860696517414
+later days,revised,spotify,0.029
+later days,revised,steam,0.014
+later days,revised,sukl-api,0.5989010989010989
+later days,revised,sukl-erecept,0.554
+later days,revised,super-media,0.148
+later days,revised,teams,0.029
+later days,revised,teamviewer-client,0.8709677419354839
+later days,revised,the-weather-channel,0.136
+later days,revised,thunderbird-telemetry,0.8017241379310345
+later days,revised,tiktok,0.08
+later days,revised,tinder,0.03619909502262444
+later days,revised,twitch,0.025
+later days,revised,twitter,0.097
+later days,revised,ulozto,0.34579439252336447
+later days,revised,unity-games,0.196
+later days,revised,unpkg,0.11557788944723618
+later days,revised,uschovna,0.08962264150943396
+later days,revised,uzis-ocko,0.0
+later days,revised,vimeo,0.07142857142857142
+later days,revised,visualstudio-insights,0.6216931216931217
+later days,revised,vsb-sso,0.047
+later days,revised,vse-insis,0.205
+later days,revised,webex,0.32903225806451614
+later days,revised,whatsapp,0.003
+later days,revised,xbox-live,0.0
+later days,revised,xiaomi-accounts,0.7906976744186046
+later days,revised,xiaomi-tracking,0.0
+later days,revised,youtube,0.078
+later days,revised,zoom,0.19302949061662197
+later days,revised,zotero,0.8723404255319149
+later days,current version,3dsecure,0.2857142857142857
+later days,current version,accuweather,0.369
+later days,current version,adobe-ads,0.0
+later days,current version,adobe-analytics,0.7837837837837838
+later days,current version,adobe-authentication,0.6283783783783784
+later days,current version,adobe-cloud,0.24336283185840707
+later days,current version,adobe-notifications,0.5605381165919282
+later days,current version,adobe-updater,0.708
+later days,current version,airbank-ib,0.0
+later days,current version,alza-bnr,0.014035087719298246
+later days,current version,alza-cdn,0.031818181818181815
+later days,current version,alza-logapi,0.016366612111292964
+later days,current version,alza-webapi,0.3448275862068966
+later days,current version,amazon-advertising,0.0
+later days,current version,amazon-prime,0.04861111111111111
+later days,current version,apple-icloud,0.40417457305502846
+later days,current version,apple-itunes,0.426
+later days,current version,apple-location,0.087
+later days,current version,apple-ocsp,0.374
+later days,current version,apple-pancake,0.514
+later days,current version,apple-siri,0.5350877192982456
+later days,current version,apple-updates,0.152
+later days,current version,apple-weather,0.0
+later days,current version,appnexus,0.006
+later days,current version,aukro-backend,0.11764705882352941
+later days,current version,autodesk,0.6434108527131783
+later days,current version,avast,0.016
+later days,current version,bing,0.02
+later days,current version,bitdefender-nimbus,0.5957446808510638
+later days,current version,booking-com,0.05319148936170213
+later days,current version,chmi,0.0
+later days,current version,chrome-remotedesktop,0.5368421052631579
+later days,current version,ctu-felmail,0.04411764705882353
+later days,current version,ctu-idp2,0.009
+later days,current version,ctu-kos,0.044
+later days,current version,ctu-matrix,0.8085106382978723
+later days,current version,datova-schranka,0.04424778761061947
+later days,current version,discord,0.0
+later days,current version,doh,0.016
+later days,current version,dopravni-info,0.002551020408163265
+later days,current version,dropbox,0.082
+later days,current version,duckduckgo,0.03793103448275862
+later days,current version,ea-games,0.002785515320334262
+later days,current version,edge-ntp,0.008896797153024912
+later days,current version,eset-edf,0.918918918918919
+later days,current version,eset-edtd,0.0
+later days,current version,eset-ts,0.6396761133603239
+later days,current version,facebook-graph,0.0
+later days,current version,facebook-media,0.084
+later days,current version,facebook-messenger,0.373
+later days,current version,facebook-web,0.001
+later days,current version,fio-ib,0.10047846889952153
+later days,current version,firefox-accounts,0.7881136950904393
+later days,current version,firefox-settings,0.049796747967479675
+later days,current version,font-awesome,0.23649906890130354
+later days,current version,github,0.20040485829959515
+later days,current version,gitlab,0.001
+later days,current version,gmail,0.13627992633517497
+later days,current version,google-ads,0.146
+later days,current version,google-authentication,0.285
+later days,current version,google-conncheck,0.586
+later days,current version,google-drive,0.022892819979188347
+later days,current version,google-fonts,0.123
+later days,current version,google-hangouts,0.3752620545073375
+later days,current version,google-play,0.079
+later days,current version,google-safebrowsing,0.264
+later days,current version,google-services,0.269
+later days,current version,google-translate,0.21651785714285715
+later days,current version,google-userlocation,0.608
+later days,current version,google-www,0.015
+later days,current version,grammarly,0.069
+later days,current version,hicloud-conncheck,0.2786885245901639
+later days,current version,hicloud-logservice,0.08163265306122448
+later days,current version,instagram,0.192
+later days,current version,kaspersky,0.5454545454545454
+later days,current version,kb-ib,0.32432432432432434
+later days,current version,king-games,0.6549019607843137
+later days,current version,loggly,0.3081761006289308
+later days,current version,malwarebytes-telemetry,0.7016129032258065
+later days,current version,maps-cz,0.0
+later days,current version,mcafee-ccs,0.0
+later days,current version,mcafee-gti,0.503968253968254
+later days,current version,microsoft-authentication,0.133
+later days,current version,microsoft-defender,0.352
+later days,current version,microsoft-diagnostic,0.892
+later days,current version,microsoft-onedrive,0.014040561622464899
+later days,current version,microsoft-push,0.004
+later days,current version,microsoft-settings,0.876
+later days,current version,microsoft-update,0.438
+later days,current version,microsoft-weather,0.8201438848920863
+later days,current version,mlp-search,0.001
+later days,current version,moodle,0.0
+later days,current version,mozilla-location,0.43315508021390375
+later days,current version,mozilla-push,0.610738255033557
+later days,current version,mozilla-telemetry,0.148
+later days,current version,mozilla-token,0.20186335403726707
+later days,current version,ndk,0.008
+later days,current version,netflix,0.0
+later days,current version,npm-registry,0.21818181818181817
+later days,current version,nvidiagfe-events,0.764
+later days,current version,nvidiagfe-services,0.9668874172185431
+later days,current version,o2tv,0.016
+later days,current version,obalky-knih,0.082
+later days,current version,office365,0.001
+later days,current version,opera-autoupdate,0.30330882352941174
+later days,current version,opera-sitecheck,0.07543103448275862
+later days,current version,opera-speeddial,0.39789473684210525
+later days,current version,opera-weather,0.17142857142857143
+later days,current version,outlook,0.014
+later days,current version,owncloud,0.099
+later days,current version,pubmatic,0.005
+later days,current version,r2d2,0.33578431372549017
+later days,current version,rb-ib,0.0051813471502590676
+later days,current version,riot-games,0.0
+later days,current version,rubiconproject,0.105
+later days,current version,salesforce,0.0
+later days,current version,seznam-authentication,0.195
+later days,current version,seznam-email,0.409
+later days,current version,seznam-media,0.198
+later days,current version,seznam-notifications,0.531
+later days,current version,seznam-search,0.008356545961002786
+later days,current version,seznam-ssp,0.005
+later days,current version,skype,0.0
+later days,current version,slack,0.0033222591362126247
+later days,current version,snapchat,0.001
+later days,current version,soundcloud,0.1890547263681592
+later days,current version,spotify,0.007
+later days,current version,steam,0.0
+later days,current version,sukl-api,0.45604395604395603
+later days,current version,sukl-erecept,0.183
+later days,current version,super-media,0.059
+later days,current version,teams,0.012
+later days,current version,teamviewer-client,0.8306451612903226
+later days,current version,the-weather-channel,0.0
+later days,current version,thunderbird-telemetry,0.6982758620689655
+later days,current version,tiktok,0.0
+later days,current version,tinder,0.006787330316742082
+later days,current version,twitch,0.001
+later days,current version,twitter,0.035
+later days,current version,ulozto,0.1059190031152648
+later days,current version,unity-games,0.017
+later days,current version,unpkg,0.05778894472361809
+later days,current version,uschovna,0.009433962264150943
+later days,current version,uzis-ocko,0.0
+later days,current version,vimeo,0.013392857142857142
+later days,current version,visualstudio-insights,0.015873015873015872
+later days,current version,vsb-sso,0.024
+later days,current version,vse-insis,0.336
+later days,current version,webex,0.2064516129032258
+later days,current version,whatsapp,0.0
+later days,current version,xbox-live,0.0
+later days,current version,xiaomi-accounts,0.4263565891472868
+later days,current version,xiaomi-tracking,0.0
+later days,current version,youtube,0.001
+later days,current version,zoom,0.021447721179624665
+later days,current version,zotero,0.010638297872340425
+later days,"DE, against every type",3dsecure,0.3601190476190476
+later days,"DE, against every type",accuweather,0.49
+later days,"DE, against every type",adobe-ads,0.0
+later days,"DE, against every type",adobe-analytics,0.8828828828828829
+later days,"DE, against every type",adobe-authentication,0.8040540540540541
+later days,"DE, against every type",adobe-cloud,0.43805309734513276
+later days,"DE, against every type",adobe-notifications,0.5695067264573991
+later days,"DE, against every type",adobe-updater,0.719
+later days,"DE, against every type",airbank-ib,0.0
+later days,"DE, against every type",alza-bnr,0.05263157894736842
+later days,"DE, against every type",alza-cdn,0.05909090909090909
+later days,"DE, against every type",alza-logapi,0.20458265139116202
+later days,"DE, against every type",alza-webapi,0.0
+later days,"DE, against every type",amazon-advertising,0.002
+later days,"DE, against every type",amazon-prime,0.034722222222222224
+later days,"DE, against every type",apple-icloud,0.4667931688804554
+later days,"DE, against every type",apple-itunes,0.426
+later days,"DE, against every type",apple-location,0.409
+later days,"DE, against every type",apple-ocsp,0.614
+later days,"DE, against every type",apple-pancake,0.692
+later days,"DE, against every type",apple-siri,0.543859649122807
+later days,"DE, against every type",apple-updates,0.208
+later days,"DE, against every type",apple-weather,0.002
+later days,"DE, against every type",appnexus,0.035
+later days,"DE, against every type",aukro-backend,0.2235294117647059
+later days,"DE, against every type",autodesk,0.6434108527131783
+later days,"DE, against every type",avast,0.106
+later days,"DE, against every type",bing,0.034
+later days,"DE, against every type",bitdefender-nimbus,0.6063829787234043
+later days,"DE, against every type",booking-com,0.0851063829787234
+later days,"DE, against every type",chmi,0.15789473684210525
+later days,"DE, against every type",chrome-remotedesktop,0.5684210526315789
+later days,"DE, against every type",ctu-felmail,0.1875
+later days,"DE, against every type",ctu-idp2,0.198
+later days,"DE, against every type",ctu-kos,0.339
+later days,"DE, against every type",ctu-matrix,0.7925531914893617
+later days,"DE, against every type",datova-schranka,0.09144542772861357
+later days,"DE, against every type",discord,0.013
+later days,"DE, against every type",doh,0.018
+later days,"DE, against every type",dopravni-info,0.04591836734693878
+later days,"DE, against every type",dropbox,0.397
+later days,"DE, against every type",duckduckgo,0.12758620689655173
+later days,"DE, against every type",ea-games,0.18384401114206128
+later days,"DE, against every type",edge-ntp,0.1797153024911032
+later days,"DE, against every type",eset-edf,0.8624078624078624
+later days,"DE, against every type",eset-edtd,0.5
+later days,"DE, against every type",eset-ts,0.6396761133603239
+later days,"DE, against every type",facebook-graph,0.008
+later days,"DE, against every type",facebook-media,0.186
+later days,"DE, against every type",facebook-messenger,0.551
+later days,"DE, against every type",facebook-web,0.033
+later days,"DE, against every type",fio-ib,0.11483253588516747
+later days,"DE, against every type",firefox-accounts,0.6795865633074936
+later days,"DE, against every type",firefox-settings,0.09044715447154472
+later days,"DE, against every type",font-awesome,0.5623836126629422
+later days,"DE, against every type",github,0.1659919028340081
+later days,"DE, against every type",gitlab,0.0
+later days,"DE, against every type",gmail,0.2430939226519337
+later days,"DE, against every type",google-ads,0.131
+later days,"DE, against every type",google-authentication,0.234
+later days,"DE, against every type",google-conncheck,0.753
+later days,"DE, against every type",google-drive,0.09365244536940687
+later days,"DE, against every type",google-fonts,0.252
+later days,"DE, against every type",google-hangouts,0.5293501048218029
+later days,"DE, against every type",google-play,0.036
+later days,"DE, against every type",google-safebrowsing,0.326
+later days,"DE, against every type",google-services,0.114
+later days,"DE, against every type",google-translate,0.4732142857142857
+later days,"DE, against every type",google-userlocation,0.715
+later days,"DE, against every type",google-www,0.089
+later days,"DE, against every type",grammarly,0.06
+later days,"DE, against every type",hicloud-conncheck,0.2786885245901639
+later days,"DE, against every type",hicloud-logservice,0.20408163265306123
+later days,"DE, against every type",instagram,0.251
+later days,"DE, against every type",kaspersky,0.6666666666666666
+later days,"DE, against every type",kb-ib,0.6486486486486487
+later days,"DE, against every type",king-games,0.4392156862745098
+later days,"DE, against every type",loggly,0.46855345911949686
+later days,"DE, against every type",malwarebytes-telemetry,0.8064516129032258
+later days,"DE, against every type",maps-cz,0.002
+later days,"DE, against every type",mcafee-ccs,0.01775147928994083
+later days,"DE, against every type",mcafee-gti,0.5026455026455027
+later days,"DE, against every type",microsoft-authentication,0.228
+later days,"DE, against every type",microsoft-defender,0.06
+later days,"DE, against every type",microsoft-diagnostic,0.915
+later days,"DE, against every type",microsoft-onedrive,0.0
+later days,"DE, against every type",microsoft-push,0.846
+later days,"DE, against every type",microsoft-settings,0.821
+later days,"DE, against every type",microsoft-update,0.75
+later days,"DE, against every type",microsoft-weather,0.920863309352518
+later days,"DE, against every type",mlp-search,0.0
+later days,"DE, against every type",moodle,0.001
+later days,"DE, against every type",mozilla-location,0.39037433155080214
+later days,"DE, against every type",mozilla-push,0.6879194630872483
+later days,"DE, against every type",mozilla-telemetry,0.249
+later days,"DE, against every type",mozilla-token,0.38198757763975155
+later days,"DE, against every type",ndk,0.324
+later days,"DE, against every type",netflix,0.005
+later days,"DE, against every type",npm-registry,0.2
+later days,"DE, against every type",nvidiagfe-events,0.749
+later days,"DE, against every type",nvidiagfe-services,0.9933774834437086
+later days,"DE, against every type",o2tv,0.039
+later days,"DE, against every type",obalky-knih,0.146
+later days,"DE, against every type",office365,0.012
+later days,"DE, against every type",opera-autoupdate,0.6507352941176471
+later days,"DE, against every type",opera-sitecheck,0.35344827586206895
+later days,"DE, against every type",opera-speeddial,0.22105263157894736
+later days,"DE, against every type",opera-weather,0.18285714285714286
+later days,"DE, against every type",outlook,0.074
+later days,"DE, against every type",owncloud,0.141
+later days,"DE, against every type",pubmatic,0.043
+later days,"DE, against every type",r2d2,0.31862745098039214
+later days,"DE, against every type",rb-ib,0.025906735751295335
+later days,"DE, against every type",riot-games,0.008310249307479225
+later days,"DE, against every type",rubiconproject,0.211
+later days,"DE, against every type",salesforce,0.008403361344537815
+later days,"DE, against every type",seznam-authentication,0.374
+later days,"DE, against every type",seznam-email,0.611
+later days,"DE, against every type",seznam-media,0.218
+later days,"DE, against every type",seznam-notifications,0.576
+later days,"DE, against every type",seznam-search,0.07799442896935933
+later days,"DE, against every type",seznam-ssp,0.01
+later days,"DE, against every type",skype,0.019
+later days,"DE, against every type",slack,0.036544850498338874
+later days,"DE, against every type",snapchat,0.087
+later days,"DE, against every type",soundcloud,0.24875621890547264
+later days,"DE, against every type",spotify,0.021
+later days,"DE, against every type",steam,0.041
+later days,"DE, against every type",sukl-api,0.6703296703296703
+later days,"DE, against every type",sukl-erecept,0.547
+later days,"DE, against every type",super-media,0.11
+later days,"DE, against every type",teams,0.017
+later days,"DE, against every type",teamviewer-client,0.6209677419354839
+later days,"DE, against every type",the-weather-channel,0.015
+later days,"DE, against every type",thunderbird-telemetry,0.7327586206896551
+later days,"DE, against every type",tiktok,0.008
+later days,"DE, against every type",tinder,0.038461538461538464
+later days,"DE, against every type",twitch,0.015
+later days,"DE, against every type",twitter,0.035
+later days,"DE, against every type",ulozto,0.19314641744548286
+later days,"DE, against every type",unity-games,0.103
+later days,"DE, against every type",unpkg,0.05527638190954774
+later days,"DE, against every type",uschovna,0.07547169811320754
+later days,"DE, against every type",uzis-ocko,0.0
+later days,"DE, against every type",vimeo,0.07142857142857142
+later days,"DE, against every type",visualstudio-insights,0.3201058201058201
+later days,"DE, against every type",vsb-sso,0.032
+later days,"DE, against every type",vse-insis,0.334
+later days,"DE, against every type",webex,0.3225806451612903
+later days,"DE, against every type",whatsapp,0.001
+later days,"DE, against every type",xbox-live,0.0
+later days,"DE, against every type",xiaomi-accounts,0.6124031007751938
+later days,"DE, against every type",xiaomi-tracking,0.0
+later days,"DE, against every type",youtube,0.009
+later days,"DE, against every type",zoom,0.064343163538874
+later days,"DE, against every type",zotero,0.6702127659574468
+later days,k-TSP (own search),3dsecure,0.6636904761904762
+later days,k-TSP (own search),accuweather,0.56
+later days,k-TSP (own search),adobe-ads,0.005
+later days,k-TSP (own search),adobe-analytics,0.963963963963964
+later days,k-TSP (own search),adobe-authentication,0.8108108108108109
+later days,k-TSP (own search),adobe-cloud,0.20353982300884957
+later days,k-TSP (own search),adobe-notifications,0.5560538116591929
+later days,k-TSP (own search),adobe-updater,0.793
+later days,k-TSP (own search),airbank-ib,0.0
+later days,k-TSP (own search),alza-bnr,0.056140350877192984
+later days,k-TSP (own search),alza-cdn,0.0803030303030303
+later days,k-TSP (own search),alza-logapi,0.23240589198036007
+later days,k-TSP (own search),alza-webapi,0.24521072796934865
+later days,k-TSP (own search),amazon-advertising,0.012
+later days,k-TSP (own search),amazon-prime,0.0625
+later days,k-TSP (own search),apple-icloud,0.47438330170777987
+later days,k-TSP (own search),apple-itunes,0.501
+later days,k-TSP (own search),apple-location,0.346
+later days,k-TSP (own search),apple-ocsp,0.646
+later days,k-TSP (own search),apple-pancake,0.729
+later days,k-TSP (own search),apple-siri,0.6666666666666666
+later days,k-TSP (own search),apple-updates,0.304
+later days,k-TSP (own search),apple-weather,0.0
+later days,k-TSP (own search),appnexus,0.109
+later days,k-TSP (own search),aukro-backend,0.2235294117647059
+later days,k-TSP (own search),autodesk,0.661498708010336
+later days,k-TSP (own search),avast,0.045
+later days,k-TSP (own search),bing,0.076
+later days,k-TSP (own search),bitdefender-nimbus,0.6329787234042553
+later days,k-TSP (own search),booking-com,0.0851063829787234
+later days,k-TSP (own search),chmi,0.40350877192982454
+later days,k-TSP (own search),chrome-remotedesktop,0.7473684210526316
+later days,k-TSP (own search),ctu-felmail,0.33088235294117646
+later days,k-TSP (own search),ctu-idp2,0.162
+later days,k-TSP (own search),ctu-kos,0.294
+later days,k-TSP (own search),ctu-matrix,0.8581560283687943
+later days,k-TSP (own search),datova-schranka,0.10324483775811209
+later days,k-TSP (own search),discord,0.071
+later days,k-TSP (own search),doh,0.103
+later days,k-TSP (own search),dopravni-info,0.015306122448979591
+later days,k-TSP (own search),dropbox,0.475
+later days,k-TSP (own search),duckduckgo,0.22413793103448276
+later days,k-TSP (own search),ea-games,0.32590529247910865
+later days,k-TSP (own search),edge-ntp,0.07473309608540925
+later days,k-TSP (own search),eset-edf,0.9066339066339066
+later days,k-TSP (own search),eset-edtd,0.5625
+later days,k-TSP (own search),eset-ts,0.6396761133603239
+later days,k-TSP (own search),facebook-graph,0.011
+later days,k-TSP (own search),facebook-media,0.229
+later days,k-TSP (own search),facebook-messenger,0.474
+later days,k-TSP (own search),facebook-web,0.092
+later days,k-TSP (own search),fio-ib,0.12440191387559808
+later days,k-TSP (own search),firefox-accounts,0.8294573643410853
+later days,k-TSP (own search),firefox-settings,0.0741869918699187
+later days,k-TSP (own search),font-awesome,0.521415270018622
+later days,k-TSP (own search),github,0.1862348178137652
+later days,k-TSP (own search),gitlab,0.001
+later days,k-TSP (own search),gmail,0.281767955801105
+later days,k-TSP (own search),google-ads,0.162
+later days,k-TSP (own search),google-authentication,0.316
+later days,k-TSP (own search),google-conncheck,0.856
+later days,k-TSP (own search),google-drive,0.1113423517169615
+later days,k-TSP (own search),google-fonts,0.292
+later days,k-TSP (own search),google-hangouts,0.5775681341719078
+later days,k-TSP (own search),google-play,0.23
+later days,k-TSP (own search),google-safebrowsing,0.358
+later days,k-TSP (own search),google-services,0.344
+later days,k-TSP (own search),google-translate,0.2857142857142857
+later days,k-TSP (own search),google-userlocation,0.88
+later days,k-TSP (own search),google-www,0.284
+later days,k-TSP (own search),grammarly,0.329
+later days,k-TSP (own search),hicloud-conncheck,0.4098360655737705
+later days,k-TSP (own search),hicloud-logservice,0.336734693877551
+later days,k-TSP (own search),instagram,0.314
+later days,k-TSP (own search),kaspersky,0.683982683982684
+later days,k-TSP (own search),kb-ib,0.5405405405405406
+later days,k-TSP (own search),king-games,0.7803921568627451
+later days,k-TSP (own search),loggly,0.46855345911949686
+later days,k-TSP (own search),malwarebytes-telemetry,0.8306451612903226
+later days,k-TSP (own search),maps-cz,0.007
+later days,k-TSP (own search),mcafee-ccs,0.20710059171597633
+later days,k-TSP (own search),mcafee-gti,0.7857142857142857
+later days,k-TSP (own search),microsoft-authentication,0.215
+later days,k-TSP (own search),microsoft-defender,0.241
+later days,k-TSP (own search),microsoft-diagnostic,0.952
+later days,k-TSP (own search),microsoft-onedrive,0.0109204368174727
+later days,k-TSP (own search),microsoft-push,0.871
+later days,k-TSP (own search),microsoft-settings,0.808
+later days,k-TSP (own search),microsoft-update,0.796
+later days,k-TSP (own search),microsoft-weather,0.8597122302158273
+later days,k-TSP (own search),mlp-search,0.0
+later days,k-TSP (own search),moodle,0.01
+later days,k-TSP (own search),mozilla-location,0.45454545454545453
+later days,k-TSP (own search),mozilla-push,0.7013422818791947
+later days,k-TSP (own search),mozilla-telemetry,0.365
+later days,k-TSP (own search),mozilla-token,0.4782608695652174
+later days,k-TSP (own search),ndk,0.436
+later days,k-TSP (own search),netflix,0.081
+later days,k-TSP (own search),npm-registry,0.20909090909090908
+later days,k-TSP (own search),nvidiagfe-events,0.901
+later days,k-TSP (own search),nvidiagfe-services,0.9735099337748344
+later days,k-TSP (own search),o2tv,0.561
+later days,k-TSP (own search),obalky-knih,0.198
+later days,k-TSP (own search),office365,0.014
+later days,k-TSP (own search),opera-autoupdate,0.7003676470588235
+later days,k-TSP (own search),opera-sitecheck,0.5754310344827587
+later days,k-TSP (own search),opera-speeddial,0.36210526315789476
+later days,k-TSP (own search),opera-weather,0.17142857142857143
+later days,k-TSP (own search),outlook,0.195
+later days,k-TSP (own search),owncloud,0.226
+later days,k-TSP (own search),pubmatic,0.073
+later days,k-TSP (own search),r2d2,0.4632352941176471
+later days,k-TSP (own search),rb-ib,0.16580310880829016
+later days,k-TSP (own search),riot-games,0.0013850415512465374
+later days,k-TSP (own search),rubiconproject,0.298
+later days,k-TSP (own search),salesforce,0.19887955182072828
+later days,k-TSP (own search),seznam-authentication,0.47
+later days,k-TSP (own search),seznam-email,0.658
+later days,k-TSP (own search),seznam-media,0.773
+later days,k-TSP (own search),seznam-notifications,0.677
+later days,k-TSP (own search),seznam-search,0.116991643454039
+later days,k-TSP (own search),seznam-ssp,0.027
+later days,k-TSP (own search),skype,0.042
+later days,k-TSP (own search),slack,0.036544850498338874
+later days,k-TSP (own search),snapchat,0.367
+later days,k-TSP (own search),soundcloud,0.23383084577114427
+later days,k-TSP (own search),spotify,0.081
+later days,k-TSP (own search),steam,0.04
+later days,k-TSP (own search),sukl-api,0.6868131868131868
+later days,k-TSP (own search),sukl-erecept,0.54
+later days,k-TSP (own search),super-media,0.281
+later days,k-TSP (own search),teams,0.023
+later days,k-TSP (own search),teamviewer-client,0.7258064516129032
+later days,k-TSP (own search),the-weather-channel,0.222
+later days,k-TSP (own search),thunderbird-telemetry,0.7931034482758621
+later days,k-TSP (own search),tiktok,0.058
+later days,k-TSP (own search),tinder,0.09049773755656108
+later days,k-TSP (own search),twitch,0.025
+later days,k-TSP (own search),twitter,0.182
+later days,k-TSP (own search),ulozto,0.3987538940809969
+later days,k-TSP (own search),unity-games,0.123
+later days,k-TSP (own search),unpkg,0.12814070351758794
+later days,k-TSP (own search),uschovna,0.08490566037735849
+later days,k-TSP (own search),uzis-ocko,0.0
+later days,k-TSP (own search),vimeo,0.15178571428571427
+later days,k-TSP (own search),visualstudio-insights,0.5502645502645502
+later days,k-TSP (own search),vsb-sso,0.054
+later days,k-TSP (own search),vse-insis,0.225
+later days,k-TSP (own search),webex,0.3032258064516129
+later days,k-TSP (own search),whatsapp,0.003
+later days,k-TSP (own search),xbox-live,0.002
+later days,k-TSP (own search),xiaomi-accounts,0.627906976744186
+later days,k-TSP (own search),xiaomi-tracking,0.0
+later days,k-TSP (own search),youtube,0.056
+later days,k-TSP (own search),zoom,0.21447721179624665
+later days,k-TSP (own search),zotero,0.6914893617021277
+later days,"DE, one-vs-rest",3dsecure,0.6488095238095238
+later days,"DE, one-vs-rest",accuweather,0.518
+later days,"DE, one-vs-rest",adobe-ads,0.007
+later days,"DE, one-vs-rest",adobe-analytics,0.9369369369369369
+later days,"DE, one-vs-rest",adobe-authentication,0.8243243243243243
+later days,"DE, one-vs-rest",adobe-cloud,0.415929203539823
+later days,"DE, one-vs-rest",adobe-notifications,0.5560538116591929
+later days,"DE, one-vs-rest",adobe-updater,0.791
+later days,"DE, one-vs-rest",airbank-ib,0.00980392156862745
+later days,"DE, one-vs-rest",alza-bnr,0.06315789473684211
+later days,"DE, one-vs-rest",alza-cdn,0.05757575757575758
+later days,"DE, one-vs-rest",alza-logapi,0.24877250409165302
+later days,"DE, one-vs-rest",alza-webapi,0.20689655172413793
+later days,"DE, one-vs-rest",amazon-advertising,0.012
+later days,"DE, one-vs-rest",amazon-prime,0.05555555555555555
+later days,"DE, one-vs-rest",apple-icloud,0.4667931688804554
+later days,"DE, one-vs-rest",apple-itunes,0.489
+later days,"DE, one-vs-rest",apple-location,0.361
+later days,"DE, one-vs-rest",apple-ocsp,0.622
+later days,"DE, one-vs-rest",apple-pancake,0.622
+later days,"DE, one-vs-rest",apple-siri,0.5877192982456141
+later days,"DE, one-vs-rest",apple-updates,0.331
+later days,"DE, one-vs-rest",apple-weather,0.0
+later days,"DE, one-vs-rest",appnexus,0.068
+later days,"DE, one-vs-rest",aukro-backend,0.27058823529411763
+later days,"DE, one-vs-rest",autodesk,0.6511627906976745
+later days,"DE, one-vs-rest",avast,0.029
+later days,"DE, one-vs-rest",bing,0.078
+later days,"DE, one-vs-rest",bitdefender-nimbus,0.601063829787234
+later days,"DE, one-vs-rest",booking-com,0.0797872340425532
+later days,"DE, one-vs-rest",chmi,0.3684210526315789
+later days,"DE, one-vs-rest",chrome-remotedesktop,0.5789473684210527
+later days,"DE, one-vs-rest",ctu-felmail,0.3553921568627451
+later days,"DE, one-vs-rest",ctu-idp2,0.16
+later days,"DE, one-vs-rest",ctu-kos,0.38
+later days,"DE, one-vs-rest",ctu-matrix,0.8014184397163121
+later days,"DE, one-vs-rest",datova-schranka,0.11504424778761062
+later days,"DE, one-vs-rest",discord,0.028
+later days,"DE, one-vs-rest",doh,0.094
+later days,"DE, one-vs-rest",dopravni-info,0.05229591836734694
+later days,"DE, one-vs-rest",dropbox,0.481
+later days,"DE, one-vs-rest",duckduckgo,0.22758620689655173
+later days,"DE, one-vs-rest",ea-games,0.31197771587743733
+later days,"DE, one-vs-rest",edge-ntp,0.19217081850533807
+later days,"DE, one-vs-rest",eset-edf,0.9090909090909091
+later days,"DE, one-vs-rest",eset-edtd,0.75
+later days,"DE, one-vs-rest",eset-ts,0.6410256410256411
+later days,"DE, one-vs-rest",facebook-graph,0.01
+later days,"DE, one-vs-rest",facebook-media,0.237
+later days,"DE, one-vs-rest",facebook-messenger,0.565
+later days,"DE, one-vs-rest",facebook-web,0.084
+later days,"DE, one-vs-rest",fio-ib,0.1339712918660287
+later days,"DE, one-vs-rest",firefox-accounts,0.8062015503875969
+later days,"DE, one-vs-rest",firefox-settings,0.12601626016260162
+later days,"DE, one-vs-rest",font-awesome,0.5512104283054003
+later days,"DE, one-vs-rest",github,0.22064777327935223
+later days,"DE, one-vs-rest",gitlab,0.0
+later days,"DE, one-vs-rest",gmail,0.24125230202578268
+later days,"DE, one-vs-rest",google-ads,0.159
+later days,"DE, one-vs-rest",google-authentication,0.306
+later days,"DE, one-vs-rest",google-conncheck,0.773
+later days,"DE, one-vs-rest",google-drive,0.0967741935483871
+later days,"DE, one-vs-rest",google-fonts,0.292
+later days,"DE, one-vs-rest",google-hangouts,0.5555555555555556
+later days,"DE, one-vs-rest",google-play,0.196
+later days,"DE, one-vs-rest",google-safebrowsing,0.371
+later days,"DE, one-vs-rest",google-services,0.344
+later days,"DE, one-vs-rest",google-translate,0.28794642857142855
+later days,"DE, one-vs-rest",google-userlocation,0.763
+later days,"DE, one-vs-rest",google-www,0.283
+later days,"DE, one-vs-rest",grammarly,0.252
+later days,"DE, one-vs-rest",hicloud-conncheck,0.4262295081967213
+later days,"DE, one-vs-rest",hicloud-logservice,0.32653061224489793
+later days,"DE, one-vs-rest",instagram,0.304
+later days,"DE, one-vs-rest",kaspersky,0.6796536796536796
+later days,"DE, one-vs-rest",kb-ib,0.4594594594594595
+later days,"DE, one-vs-rest",king-games,0.7294117647058823
+later days,"DE, one-vs-rest",loggly,0.44025157232704404
+later days,"DE, one-vs-rest",malwarebytes-telemetry,0.8225806451612904
+later days,"DE, one-vs-rest",maps-cz,0.002
+later days,"DE, one-vs-rest",mcafee-ccs,0.17751479289940827
+later days,"DE, one-vs-rest",mcafee-gti,0.5251322751322751
+later days,"DE, one-vs-rest",microsoft-authentication,0.226
+later days,"DE, one-vs-rest",microsoft-defender,0.077
+later days,"DE, one-vs-rest",microsoft-diagnostic,0.944
+later days,"DE, one-vs-rest",microsoft-onedrive,0.0
+later days,"DE, one-vs-rest",microsoft-push,0.876
+later days,"DE, one-vs-rest",microsoft-settings,0.838
+later days,"DE, one-vs-rest",microsoft-update,0.764
+later days,"DE, one-vs-rest",microsoft-weather,0.8848920863309353
+later days,"DE, one-vs-rest",mlp-search,0.0
+later days,"DE, one-vs-rest",moodle,0.001
+later days,"DE, one-vs-rest",mozilla-location,0.45454545454545453
+later days,"DE, one-vs-rest",mozilla-push,0.7013422818791947
+later days,"DE, one-vs-rest",mozilla-telemetry,0.244
+later days,"DE, one-vs-rest",mozilla-token,0.4192546583850932
+later days,"DE, one-vs-rest",ndk,0.376
+later days,"DE, one-vs-rest",netflix,0.028
+later days,"DE, one-vs-rest",npm-registry,0.22727272727272727
+later days,"DE, one-vs-rest",nvidiagfe-events,0.881
+later days,"DE, one-vs-rest",nvidiagfe-services,0.9801324503311258
+later days,"DE, one-vs-rest",o2tv,0.555
+later days,"DE, one-vs-rest",obalky-knih,0.169
+later days,"DE, one-vs-rest",office365,0.009
+later days,"DE, one-vs-rest",opera-autoupdate,0.6727941176470589
+later days,"DE, one-vs-rest",opera-sitecheck,0.5452586206896551
+later days,"DE, one-vs-rest",opera-speeddial,0.28210526315789475
+later days,"DE, one-vs-rest",opera-weather,0.18857142857142858
+later days,"DE, one-vs-rest",outlook,0.145
+later days,"DE, one-vs-rest",owncloud,0.224
+later days,"DE, one-vs-rest",pubmatic,0.088
+later days,"DE, one-vs-rest",r2d2,0.40441176470588236
+later days,"DE, one-vs-rest",rb-ib,0.12953367875647667
+later days,"DE, one-vs-rest",riot-games,0.002770083102493075
+later days,"DE, one-vs-rest",rubiconproject,0.294
+later days,"DE, one-vs-rest",salesforce,0.05322128851540616
+later days,"DE, one-vs-rest",seznam-authentication,0.455
+later days,"DE, one-vs-rest",seznam-email,0.607
+later days,"DE, one-vs-rest",seznam-media,0.589
+later days,"DE, one-vs-rest",seznam-notifications,0.596
+later days,"DE, one-vs-rest",seznam-search,0.11977715877437325
+later days,"DE, one-vs-rest",seznam-ssp,0.024
+later days,"DE, one-vs-rest",skype,0.04
+later days,"DE, one-vs-rest",slack,0.046511627906976744
+later days,"DE, one-vs-rest",snapchat,0.345
+later days,"DE, one-vs-rest",soundcloud,0.208955223880597
+later days,"DE, one-vs-rest",spotify,0.051
+later days,"DE, one-vs-rest",steam,0.041
+later days,"DE, one-vs-rest",sukl-api,0.6703296703296703
+later days,"DE, one-vs-rest",sukl-erecept,0.544
+later days,"DE, one-vs-rest",super-media,0.235
+later days,"DE, one-vs-rest",teams,0.01
+later days,"DE, one-vs-rest",teamviewer-client,0.782258064516129
+later days,"DE, one-vs-rest",the-weather-channel,0.151
+later days,"DE, one-vs-rest",thunderbird-telemetry,0.7672413793103449
+later days,"DE, one-vs-rest",tiktok,0.034
+later days,"DE, one-vs-rest",tinder,0.038461538461538464
+later days,"DE, one-vs-rest",twitch,0.028
+later days,"DE, one-vs-rest",twitter,0.138
+later days,"DE, one-vs-rest",ulozto,0.37694704049844235
+later days,"DE, one-vs-rest",unity-games,0.13
+later days,"DE, one-vs-rest",unpkg,0.09045226130653267
+later days,"DE, one-vs-rest",uschovna,0.08018867924528301
+later days,"DE, one-vs-rest",uzis-ocko,0.0
+later days,"DE, one-vs-rest",vimeo,0.10714285714285714
+later days,"DE, one-vs-rest",visualstudio-insights,0.4894179894179894
+later days,"DE, one-vs-rest",vsb-sso,0.052
+later days,"DE, one-vs-rest",vse-insis,0.278
+later days,"DE, one-vs-rest",webex,0.32903225806451614
+later days,"DE, one-vs-rest",whatsapp,0.001
+later days,"DE, one-vs-rest",xbox-live,0.001
+later days,"DE, one-vs-rest",xiaomi-accounts,0.6201550387596899
+later days,"DE, one-vs-rest",xiaomi-tracking,0.0
+later days,"DE, one-vs-rest",youtube,0.051
+later days,"DE, one-vs-rest",zoom,0.12064343163538874
+later days,"DE, one-vs-rest",zotero,0.8617021276595744
+later days,LASSO stability selection,3dsecure,0.6398809523809523
+later days,LASSO stability selection,accuweather,0.505
+later days,LASSO stability selection,adobe-ads,0.003
+later days,LASSO stability selection,adobe-analytics,0.9279279279279279
+later days,LASSO stability selection,adobe-authentication,0.831081081081081
+later days,LASSO stability selection,adobe-cloud,0.39823008849557523
+later days,LASSO stability selection,adobe-notifications,0.5560538116591929
+later days,LASSO stability selection,adobe-updater,0.783
+later days,LASSO stability selection,airbank-ib,0.0
+later days,LASSO stability selection,alza-bnr,0.06315789473684211
+later days,LASSO stability selection,alza-cdn,0.05606060606060606
+later days,LASSO stability selection,alza-logapi,0.24386252045826515
+later days,LASSO stability selection,alza-webapi,0.20306513409961685
+later days,LASSO stability selection,amazon-advertising,0.014
+later days,LASSO stability selection,amazon-prime,0.05555555555555555
+later days,LASSO stability selection,apple-icloud,0.4667931688804554
+later days,LASSO stability selection,apple-itunes,0.485
+later days,LASSO stability selection,apple-location,0.321
+later days,LASSO stability selection,apple-ocsp,0.609
+later days,LASSO stability selection,apple-pancake,0.584
+later days,LASSO stability selection,apple-siri,0.5701754385964912
+later days,LASSO stability selection,apple-updates,0.285
+later days,LASSO stability selection,apple-weather,0.0
+later days,LASSO stability selection,appnexus,0.064
+later days,LASSO stability selection,aukro-backend,0.29411764705882354
+later days,LASSO stability selection,autodesk,0.6511627906976745
+later days,LASSO stability selection,avast,0.029
+later days,LASSO stability selection,bing,0.082
+later days,LASSO stability selection,bitdefender-nimbus,0.6117021276595744
+later days,LASSO stability selection,booking-com,0.09042553191489362
+later days,LASSO stability selection,chmi,0.3684210526315789
+later days,LASSO stability selection,chrome-remotedesktop,0.5684210526315789
+later days,LASSO stability selection,ctu-felmail,0.3284313725490196
+later days,LASSO stability selection,ctu-idp2,0.146
+later days,LASSO stability selection,ctu-kos,0.412
+later days,LASSO stability selection,ctu-matrix,0.8049645390070922
+later days,LASSO stability selection,datova-schranka,0.10324483775811209
+later days,LASSO stability selection,discord,0.046
+later days,LASSO stability selection,doh,0.099
+later days,LASSO stability selection,dopravni-info,0.04846938775510204
+later days,LASSO stability selection,dropbox,0.469
+later days,LASSO stability selection,duckduckgo,0.2482758620689655
+later days,LASSO stability selection,ea-games,0.3064066852367688
+later days,LASSO stability selection,edge-ntp,0.20284697508896798
+later days,LASSO stability selection,eset-edf,0.9090909090909091
+later days,LASSO stability selection,eset-edtd,0.625
+later days,LASSO stability selection,eset-ts,0.6410256410256411
+later days,LASSO stability selection,facebook-graph,0.012
+later days,LASSO stability selection,facebook-media,0.23
+later days,LASSO stability selection,facebook-messenger,0.572
+later days,LASSO stability selection,facebook-web,0.081
+later days,LASSO stability selection,fio-ib,0.13875598086124402
+later days,LASSO stability selection,firefox-accounts,0.8036175710594315
+later days,LASSO stability selection,firefox-settings,0.08841463414634146
+later days,LASSO stability selection,font-awesome,0.5307262569832403
+later days,LASSO stability selection,github,0.2125506072874494
+later days,LASSO stability selection,gitlab,0.0
+later days,LASSO stability selection,gmail,0.2541436464088398
+later days,LASSO stability selection,google-ads,0.15
+later days,LASSO stability selection,google-authentication,0.326
+later days,LASSO stability selection,google-conncheck,0.773
+later days,LASSO stability selection,google-drive,0.10301768990634755
+later days,LASSO stability selection,google-fonts,0.291
+later days,LASSO stability selection,google-hangouts,0.5419287211740041
+later days,LASSO stability selection,google-play,0.201
+later days,LASSO stability selection,google-safebrowsing,0.359
+later days,LASSO stability selection,google-services,0.343
+later days,LASSO stability selection,google-translate,0.29910714285714285
+later days,LASSO stability selection,google-userlocation,0.745
+later days,LASSO stability selection,google-www,0.28
+later days,LASSO stability selection,grammarly,0.248
+later days,LASSO stability selection,hicloud-conncheck,0.4262295081967213
+later days,LASSO stability selection,hicloud-logservice,0.32653061224489793
+later days,LASSO stability selection,instagram,0.308
+later days,LASSO stability selection,kaspersky,0.6753246753246753
+later days,LASSO stability selection,kb-ib,0.4864864864864865
+later days,LASSO stability selection,king-games,0.7254901960784313
+later days,LASSO stability selection,loggly,0.4371069182389937
+later days,LASSO stability selection,malwarebytes-telemetry,0.7983870967741935
+later days,LASSO stability selection,maps-cz,0.001
+later days,LASSO stability selection,mcafee-ccs,0.15976331360946747
+later days,LASSO stability selection,mcafee-gti,0.5277777777777778
+later days,LASSO stability selection,microsoft-authentication,0.219
+later days,LASSO stability selection,microsoft-defender,0.08
+later days,LASSO stability selection,microsoft-diagnostic,0.941
+later days,LASSO stability selection,microsoft-onedrive,0.0
+later days,LASSO stability selection,microsoft-push,0.877
+later days,LASSO stability selection,microsoft-settings,0.836
+later days,LASSO stability selection,microsoft-update,0.76
+later days,LASSO stability selection,microsoft-weather,0.8633093525179856
+later days,LASSO stability selection,mlp-search,0.0
+later days,LASSO stability selection,moodle,0.0
+later days,LASSO stability selection,mozilla-location,0.45989304812834225
+later days,LASSO stability selection,mozilla-push,0.7013422818791947
+later days,LASSO stability selection,mozilla-telemetry,0.258
+later days,LASSO stability selection,mozilla-token,0.4192546583850932
+later days,LASSO stability selection,ndk,0.374
+later days,LASSO stability selection,netflix,0.02
+later days,LASSO stability selection,npm-registry,0.21818181818181817
+later days,LASSO stability selection,nvidiagfe-events,0.88
+later days,LASSO stability selection,nvidiagfe-services,0.9801324503311258
+later days,LASSO stability selection,o2tv,0.544
+later days,LASSO stability selection,obalky-knih,0.174
+later days,LASSO stability selection,office365,0.01
+later days,LASSO stability selection,opera-autoupdate,0.6709558823529411
+later days,LASSO stability selection,opera-sitecheck,0.5431034482758621
+later days,LASSO stability selection,opera-speeddial,0.27789473684210525
+later days,LASSO stability selection,opera-weather,0.18285714285714286
+later days,LASSO stability selection,outlook,0.146
+later days,LASSO stability selection,owncloud,0.215
+later days,LASSO stability selection,pubmatic,0.086
+later days,LASSO stability selection,r2d2,0.4264705882352941
+later days,LASSO stability selection,rb-ib,0.11917098445595854
+later days,LASSO stability selection,riot-games,0.002770083102493075
+later days,LASSO stability selection,rubiconproject,0.308
+later days,LASSO stability selection,salesforce,0.05322128851540616
+later days,LASSO stability selection,seznam-authentication,0.46
+later days,LASSO stability selection,seznam-email,0.604
+later days,LASSO stability selection,seznam-media,0.579
+later days,LASSO stability selection,seznam-notifications,0.592
+later days,LASSO stability selection,seznam-search,0.10027855153203342
+later days,LASSO stability selection,seznam-ssp,0.028
+later days,LASSO stability selection,skype,0.04
+later days,LASSO stability selection,slack,0.046511627906976744
+later days,LASSO stability selection,snapchat,0.343
+later days,LASSO stability selection,soundcloud,0.22885572139303484
+later days,LASSO stability selection,spotify,0.043
+later days,LASSO stability selection,steam,0.038
+later days,LASSO stability selection,sukl-api,0.6703296703296703
+later days,LASSO stability selection,sukl-erecept,0.538
+later days,LASSO stability selection,super-media,0.189
+later days,LASSO stability selection,teams,0.013
+later days,LASSO stability selection,teamviewer-client,0.7661290322580645
+later days,LASSO stability selection,the-weather-channel,0.11
+later days,LASSO stability selection,thunderbird-telemetry,0.8017241379310345
+later days,LASSO stability selection,tiktok,0.072
+later days,LASSO stability selection,tinder,0.04072398190045249
+later days,LASSO stability selection,twitch,0.037
+later days,LASSO stability selection,twitter,0.144
+later days,LASSO stability selection,ulozto,0.37383177570093457
+later days,LASSO stability selection,unity-games,0.126
+later days,LASSO stability selection,unpkg,0.0728643216080402
+later days,LASSO stability selection,uschovna,0.08962264150943396
+later days,LASSO stability selection,uzis-ocko,0.0
+later days,LASSO stability selection,vimeo,0.09375
+later days,LASSO stability selection,visualstudio-insights,0.4894179894179894
+later days,LASSO stability selection,vsb-sso,0.048
+later days,LASSO stability selection,vse-insis,0.273
+later days,LASSO stability selection,webex,0.33548387096774196
+later days,LASSO stability selection,whatsapp,0.001
+later days,LASSO stability selection,xbox-live,0.0
+later days,LASSO stability selection,xiaomi-accounts,0.6666666666666666
+later days,LASSO stability selection,xiaomi-tracking,0.0
+later days,LASSO stability selection,youtube,0.054
+later days,LASSO stability selection,zoom,0.11528150134048257
+later days,LASSO stability selection,zotero,0.8723404255319149
+later days,up genes only,3dsecure,0.0
+later days,up genes only,accuweather,0.413
+later days,up genes only,adobe-ads,0.0
+later days,up genes only,adobe-analytics,0.43243243243243246
+later days,up genes only,adobe-authentication,0.0
+later days,up genes only,adobe-cloud,0.10176991150442478
+later days,up genes only,adobe-notifications,0.5336322869955157
+later days,up genes only,adobe-updater,0.01
+later days,up genes only,airbank-ib,0.0
+later days,up genes only,alza-bnr,0.0
+later days,up genes only,alza-cdn,0.025757575757575757
+later days,up genes only,alza-logapi,0.0
+later days,up genes only,alza-webapi,0.0
+later days,up genes only,amazon-advertising,0.0
+later days,up genes only,amazon-prime,0.0
+later days,up genes only,apple-icloud,0.0
+later days,up genes only,apple-itunes,0.395
+later days,up genes only,apple-location,0.007
+later days,up genes only,apple-ocsp,0.0
+later days,up genes only,apple-pancake,0.0
+later days,up genes only,apple-siri,0.49122807017543857
+later days,up genes only,apple-updates,0.001
+later days,up genes only,apple-weather,0.0
+later days,up genes only,appnexus,0.0
+later days,up genes only,aukro-backend,0.011764705882352941
+later days,up genes only,autodesk,0.01808785529715762
+later days,up genes only,avast,0.001
+later days,up genes only,bing,0.0
+later days,up genes only,bitdefender-nimbus,0.0
+later days,up genes only,booking-com,0.0
+later days,up genes only,chmi,0.0
+later days,up genes only,chrome-remotedesktop,0.0
+later days,up genes only,ctu-felmail,0.0
+later days,up genes only,ctu-idp2,0.018
+later days,up genes only,ctu-kos,0.0
+later days,up genes only,ctu-matrix,0.7783687943262412
+later days,up genes only,datova-schranka,0.0
+later days,up genes only,discord,0.0
+later days,up genes only,doh,0.0
+later days,up genes only,dopravni-info,0.0
+later days,up genes only,dropbox,0.004
+later days,up genes only,duckduckgo,0.0
+later days,up genes only,ea-games,0.0
+later days,up genes only,edge-ntp,0.0
+later days,up genes only,eset-edf,0.9361179361179361
+later days,up genes only,eset-edtd,0.0
+later days,up genes only,eset-ts,0.6329284750337382
+later days,up genes only,facebook-graph,0.0
+later days,up genes only,facebook-media,0.0
+later days,up genes only,facebook-messenger,0.271
+later days,up genes only,facebook-web,0.0
+later days,up genes only,fio-ib,0.12440191387559808
+later days,up genes only,firefox-accounts,0.0
+later days,up genes only,firefox-settings,0.0
+later days,up genes only,font-awesome,0.0260707635009311
+later days,up genes only,github,0.0
+later days,up genes only,gitlab,0.0
+later days,up genes only,gmail,0.0
+later days,up genes only,google-ads,0.0
+later days,up genes only,google-authentication,0.0
+later days,up genes only,google-conncheck,0.0
+later days,up genes only,google-drive,0.0
+later days,up genes only,google-fonts,0.0
+later days,up genes only,google-hangouts,0.0
+later days,up genes only,google-play,0.001
+later days,up genes only,google-safebrowsing,0.275
+later days,up genes only,google-services,0.0
+later days,up genes only,google-translate,0.008928571428571428
+later days,up genes only,google-userlocation,0.0
+later days,up genes only,google-www,0.0
+later days,up genes only,grammarly,0.0
+later days,up genes only,hicloud-conncheck,0.26229508196721313
+later days,up genes only,hicloud-logservice,0.061224489795918366
+later days,up genes only,instagram,0.032
+later days,up genes only,kaspersky,0.0
+later days,up genes only,kb-ib,0.2972972972972973
+later days,up genes only,king-games,0.0
+later days,up genes only,loggly,0.4371069182389937
+later days,up genes only,malwarebytes-telemetry,0.04032258064516129
+later days,up genes only,maps-cz,0.0
+later days,up genes only,mcafee-ccs,0.0
+later days,up genes only,mcafee-gti,0.08068783068783068
+later days,up genes only,microsoft-authentication,0.021
+later days,up genes only,microsoft-defender,0.03
+later days,up genes only,microsoft-diagnostic,0.426
+later days,up genes only,microsoft-onedrive,0.0015600624024961
+later days,up genes only,microsoft-push,0.0
+later days,up genes only,microsoft-settings,0.34
+later days,up genes only,microsoft-update,0.48
+later days,up genes only,microsoft-weather,0.8129496402877698
+later days,up genes only,mlp-search,0.0
+later days,up genes only,moodle,0.0
+later days,up genes only,mozilla-location,0.2994652406417112
+later days,up genes only,mozilla-push,0.7013422818791947
+later days,up genes only,mozilla-telemetry,0.027
+later days,up genes only,mozilla-token,0.003105590062111801
+later days,up genes only,ndk,0.032
+later days,up genes only,netflix,0.0
+later days,up genes only,npm-registry,0.19090909090909092
+later days,up genes only,nvidiagfe-events,0.038
+later days,up genes only,nvidiagfe-services,0.0
+later days,up genes only,o2tv,0.0
+later days,up genes only,obalky-knih,0.0
+later days,up genes only,office365,0.0
+later days,up genes only,opera-autoupdate,0.0
+later days,up genes only,opera-sitecheck,0.0
+later days,up genes only,opera-speeddial,0.010526315789473684
+later days,up genes only,opera-weather,0.18285714285714286
+later days,up genes only,outlook,0.0
+later days,up genes only,owncloud,0.0
+later days,up genes only,pubmatic,0.0
+later days,up genes only,r2d2,0.01715686274509804
+later days,up genes only,rb-ib,0.0
+later days,up genes only,riot-games,0.0
+later days,up genes only,rubiconproject,0.247
+later days,up genes only,salesforce,0.0
+later days,up genes only,seznam-authentication,0.067
+later days,up genes only,seznam-email,0.365
+later days,up genes only,seznam-media,0.061
+later days,up genes only,seznam-notifications,0.276
+later days,up genes only,seznam-search,0.0
+later days,up genes only,seznam-ssp,0.0
+later days,up genes only,skype,0.0
+later days,up genes only,slack,0.0
+later days,up genes only,snapchat,0.0
+later days,up genes only,soundcloud,0.0
+later days,up genes only,spotify,0.0
+later days,up genes only,steam,0.0
+later days,up genes only,sukl-api,0.6703296703296703
+later days,up genes only,sukl-erecept,0.533
+later days,up genes only,super-media,0.014
+later days,up genes only,teams,0.0
+later days,up genes only,teamviewer-client,0.1774193548387097
+later days,up genes only,the-weather-channel,0.0
+later days,up genes only,thunderbird-telemetry,0.7758620689655172
+later days,up genes only,tiktok,0.002
+later days,up genes only,tinder,0.0
+later days,up genes only,twitch,0.0
+later days,up genes only,twitter,0.0
+later days,up genes only,ulozto,0.0
+later days,up genes only,unity-games,0.003
+later days,up genes only,unpkg,0.0
+later days,up genes only,uschovna,0.0
+later days,up genes only,uzis-ocko,0.0
+later days,up genes only,vimeo,0.0
+later days,up genes only,visualstudio-insights,0.0
+later days,up genes only,vsb-sso,0.0
+later days,up genes only,vse-insis,0.198
+later days,up genes only,webex,0.0
+later days,up genes only,whatsapp,0.001
+later days,up genes only,xbox-live,0.0
+later days,up genes only,xiaomi-accounts,0.007751937984496124
+later days,up genes only,xiaomi-tracking,0.0
+later days,up genes only,youtube,0.0
+later days,up genes only,zoom,0.005361930294906166
+later days,up genes only,zotero,0.13829787234042554
+later days,"minimum AUC, same size",3dsecure,0.24107142857142858
+later days,"minimum AUC, same size",accuweather,0.411
+later days,"minimum AUC, same size",adobe-ads,0.0
+later days,"minimum AUC, same size",adobe-analytics,0.8108108108108109
+later days,"minimum AUC, same size",adobe-authentication,0.7027027027027027
+later days,"minimum AUC, same size",adobe-cloud,0.20353982300884957
+later days,"minimum AUC, same size",adobe-notifications,0.5515695067264574
+later days,"minimum AUC, same size",adobe-updater,0.747
+later days,"minimum AUC, same size",airbank-ib,0.00980392156862745
+later days,"minimum AUC, same size",alza-bnr,0.007017543859649123
+later days,"minimum AUC, same size",alza-cdn,0.05909090909090909
+later days,"minimum AUC, same size",alza-logapi,0.024549918166939442
+later days,"minimum AUC, same size",alza-webapi,0.3486590038314176
+later days,"minimum AUC, same size",amazon-advertising,0.0
+later days,"minimum AUC, same size",amazon-prime,0.027777777777777776
+later days,"minimum AUC, same size",apple-icloud,0.21062618595825428
+later days,"minimum AUC, same size",apple-itunes,0.252
+later days,"minimum AUC, same size",apple-location,0.087
+later days,"minimum AUC, same size",apple-ocsp,0.445
+later days,"minimum AUC, same size",apple-pancake,0.278
+later days,"minimum AUC, same size",apple-siri,0.49122807017543857
+later days,"minimum AUC, same size",apple-updates,0.178
+later days,"minimum AUC, same size",apple-weather,0.0
+later days,"minimum AUC, same size",appnexus,0.0
+later days,"minimum AUC, same size",aukro-backend,0.11764705882352941
+later days,"minimum AUC, same size",autodesk,0.627906976744186
+later days,"minimum AUC, same size",avast,0.02
+later days,"minimum AUC, same size",bing,0.007
+later days,"minimum AUC, same size",bitdefender-nimbus,0.5957446808510638
+later days,"minimum AUC, same size",booking-com,0.031914893617021274
+later days,"minimum AUC, same size",chmi,0.0
+later days,"minimum AUC, same size",chrome-remotedesktop,0.5052631578947369
+later days,"minimum AUC, same size",ctu-felmail,0.007352941176470588
+later days,"minimum AUC, same size",ctu-idp2,0.138
+later days,"minimum AUC, same size",ctu-kos,0.003
+later days,"minimum AUC, same size",ctu-matrix,0.8102836879432624
+later days,"minimum AUC, same size",datova-schranka,0.02064896755162242
+later days,"minimum AUC, same size",discord,0.007
+later days,"minimum AUC, same size",doh,0.0
+later days,"minimum AUC, same size",dopravni-info,0.0
+later days,"minimum AUC, same size",dropbox,0.031
+later days,"minimum AUC, same size",duckduckgo,0.041379310344827586
+later days,"minimum AUC, same size",ea-games,0.008356545961002786
+later days,"minimum AUC, same size",edge-ntp,0.008896797153024912
+later days,"minimum AUC, same size",eset-edf,0.9287469287469288
+later days,"minimum AUC, same size",eset-edtd,0.0
+later days,"minimum AUC, same size",eset-ts,0.6396761133603239
+later days,"minimum AUC, same size",facebook-graph,0.0
+later days,"minimum AUC, same size",facebook-media,0.116
+later days,"minimum AUC, same size",facebook-messenger,0.332
+later days,"minimum AUC, same size",facebook-web,0.0
+later days,"minimum AUC, same size",fio-ib,0.0861244019138756
+later days,"minimum AUC, same size",firefox-accounts,0.7881136950904393
+later days,"minimum AUC, same size",firefox-settings,0.01016260162601626
+later days,"minimum AUC, same size",font-awesome,0.20670391061452514
+later days,"minimum AUC, same size",github,0.18421052631578946
+later days,"minimum AUC, same size",gitlab,0.0
+later days,"minimum AUC, same size",gmail,0.20257826887661143
+later days,"minimum AUC, same size",google-ads,0.046
+later days,"minimum AUC, same size",google-authentication,0.423
+later days,"minimum AUC, same size",google-conncheck,0.587
+later days,"minimum AUC, same size",google-drive,0.027055150884495317
+later days,"minimum AUC, same size",google-fonts,0.131
+later days,"minimum AUC, same size",google-hangouts,0.2610062893081761
+later days,"minimum AUC, same size",google-play,0.032
+later days,"minimum AUC, same size",google-safebrowsing,0.262
+later days,"minimum AUC, same size",google-services,0.051
+later days,"minimum AUC, same size",google-translate,0.17633928571428573
+later days,"minimum AUC, same size",google-userlocation,0.621
+later days,"minimum AUC, same size",google-www,0.04
+later days,"minimum AUC, same size",grammarly,0.051
+later days,"minimum AUC, same size",hicloud-conncheck,0.2786885245901639
+later days,"minimum AUC, same size",hicloud-logservice,0.08163265306122448
+later days,"minimum AUC, same size",instagram,0.001
+later days,"minimum AUC, same size",kaspersky,0.5584415584415584
+later days,"minimum AUC, same size",kb-ib,0.24324324324324326
+later days,"minimum AUC, same size",king-games,0.7058823529411765
+later days,"minimum AUC, same size",loggly,0.4371069182389937
+later days,"minimum AUC, same size",malwarebytes-telemetry,0.4032258064516129
+later days,"minimum AUC, same size",maps-cz,0.0
+later days,"minimum AUC, same size",mcafee-ccs,0.0
+later days,"minimum AUC, same size",mcafee-gti,0.44047619047619047
+later days,"minimum AUC, same size",microsoft-authentication,0.13
+later days,"minimum AUC, same size",microsoft-defender,0.575
+later days,"minimum AUC, same size",microsoft-diagnostic,0.871
+later days,"minimum AUC, same size",microsoft-onedrive,0.0093603744149766
+later days,"minimum AUC, same size",microsoft-push,0.192
+later days,"minimum AUC, same size",microsoft-settings,0.832
+later days,"minimum AUC, same size",microsoft-update,0.439
+later days,"minimum AUC, same size",microsoft-weather,0.6942446043165468
+later days,"minimum AUC, same size",mlp-search,0.001
+later days,"minimum AUC, same size",moodle,0.0
+later days,"minimum AUC, same size",mozilla-location,0.3689839572192513
+later days,"minimum AUC, same size",mozilla-push,0.6090604026845637
+later days,"minimum AUC, same size",mozilla-telemetry,0.124
+later days,"minimum AUC, same size",mozilla-token,0.17080745341614906
+later days,"minimum AUC, same size",ndk,0.03
+later days,"minimum AUC, same size",netflix,0.0
+later days,"minimum AUC, same size",npm-registry,0.2636363636363636
+later days,"minimum AUC, same size",nvidiagfe-events,0.713
+later days,"minimum AUC, same size",nvidiagfe-services,0.9602649006622517
+later days,"minimum AUC, same size",o2tv,0.009
+later days,"minimum AUC, same size",obalky-knih,0.033
+later days,"minimum AUC, same size",office365,0.0
+later days,"minimum AUC, same size",opera-autoupdate,0.08088235294117647
+later days,"minimum AUC, same size",opera-sitecheck,0.33836206896551724
+later days,"minimum AUC, same size",opera-speeddial,0.32
+later days,"minimum AUC, same size",opera-weather,0.15428571428571428
+later days,"minimum AUC, same size",outlook,0.01
+later days,"minimum AUC, same size",owncloud,0.057
+later days,"minimum AUC, same size",pubmatic,0.003
+later days,"minimum AUC, same size",r2d2,0.28921568627450983
+later days,"minimum AUC, same size",rb-ib,0.0
+later days,"minimum AUC, same size",riot-games,0.0
+later days,"minimum AUC, same size",rubiconproject,0.063
+later days,"minimum AUC, same size",salesforce,0.0028011204481792717
+later days,"minimum AUC, same size",seznam-authentication,0.272
+later days,"minimum AUC, same size",seznam-email,0.322
+later days,"minimum AUC, same size",seznam-media,0.145
+later days,"minimum AUC, same size",seznam-notifications,0.462
+later days,"minimum AUC, same size",seznam-search,0.0
+later days,"minimum AUC, same size",seznam-ssp,0.0
+later days,"minimum AUC, same size",skype,0.0
+later days,"minimum AUC, same size",slack,0.026578073089700997
+later days,"minimum AUC, same size",snapchat,0.0
+later days,"minimum AUC, same size",soundcloud,0.12437810945273632
+later days,"minimum AUC, same size",spotify,0.008
+later days,"minimum AUC, same size",steam,0.0
+later days,"minimum AUC, same size",sukl-api,0.46153846153846156
+later days,"minimum AUC, same size",sukl-erecept,0.493
+later days,"minimum AUC, same size",super-media,0.047
+later days,"minimum AUC, same size",teams,0.004
+later days,"minimum AUC, same size",teamviewer-client,0.47580645161290325
+later days,"minimum AUC, same size",the-weather-channel,0.0
+later days,"minimum AUC, same size",thunderbird-telemetry,0.8017241379310345
+later days,"minimum AUC, same size",tiktok,0.013
+later days,"minimum AUC, same size",tinder,0.006787330316742082
+later days,"minimum AUC, same size",twitch,0.001
+later days,"minimum AUC, same size",twitter,0.018
+later days,"minimum AUC, same size",ulozto,0.13395638629283488
+later days,"minimum AUC, same size",unity-games,0.084
+later days,"minimum AUC, same size",unpkg,0.05025125628140704
+later days,"minimum AUC, same size",uschovna,0.009433962264150943
+later days,"minimum AUC, same size",uzis-ocko,0.0
+later days,"minimum AUC, same size",vimeo,0.004464285714285714
+later days,"minimum AUC, same size",visualstudio-insights,0.0
+later days,"minimum AUC, same size",vsb-sso,0.016
+later days,"minimum AUC, same size",vse-insis,0.3
+later days,"minimum AUC, same size",webex,0.0967741935483871
+later days,"minimum AUC, same size",whatsapp,0.001
+later days,"minimum AUC, same size",xbox-live,0.0
+later days,"minimum AUC, same size",xiaomi-accounts,0.37209302325581395
+later days,"minimum AUC, same size",xiaomi-tracking,0.0
+later days,"minimum AUC, same size",youtube,0.0
+later days,"minimum AUC, same size",zoom,0.0
+later days,"minimum AUC, same size",zotero,0.2978723404255319
+later days,no certification,3dsecure,0.5952380952380952
+later days,no certification,accuweather,0.563
+later days,no certification,adobe-ads,0.018
+later days,no certification,adobe-analytics,0.9369369369369369
+later days,no certification,adobe-authentication,0.831081081081081
+later days,no certification,adobe-cloud,0.4646017699115044
+later days,no certification,adobe-notifications,0.5515695067264574
+later days,no certification,adobe-updater,0.786
+later days,no certification,airbank-ib,0.0
+later days,no certification,alza-bnr,0.05263157894736842
+later days,no certification,alza-cdn,0.07121212121212121
+later days,no certification,alza-logapi,0.23076923076923078
+later days,no certification,alza-webapi,0.23754789272030652
+later days,no certification,amazon-advertising,0.012
+later days,no certification,amazon-prime,0.08333333333333333
+later days,no certification,apple-icloud,0.47058823529411764
+later days,no certification,apple-itunes,0.496
+later days,no certification,apple-location,0.308
+later days,no certification,apple-ocsp,0.623
+later days,no certification,apple-pancake,0.679
+later days,no certification,apple-siri,0.5877192982456141
+later days,no certification,apple-updates,0.351
+later days,no certification,apple-weather,0.0
+later days,no certification,appnexus,0.11
+later days,no certification,aukro-backend,0.2823529411764706
+later days,no certification,autodesk,0.6511627906976745
+later days,no certification,avast,0.035
+later days,no certification,bing,0.069
+later days,no certification,bitdefender-nimbus,0.6223404255319149
+later days,no certification,booking-com,0.07446808510638298
+later days,no certification,chmi,0.40350877192982454
+later days,no certification,chrome-remotedesktop,0.7157894736842105
+later days,no certification,ctu-felmail,0.3737745098039216
+later days,no certification,ctu-idp2,0.143
+later days,no certification,ctu-kos,0.34
+later days,no certification,ctu-matrix,0.851063829787234
+later days,no certification,datova-schranka,0.09734513274336283
+later days,no certification,discord,0.062
+later days,no certification,doh,0.102
+later days,no certification,dopravni-info,0.05229591836734694
+later days,no certification,dropbox,0.506
+later days,no certification,duckduckgo,0.3103448275862069
+later days,no certification,ea-games,0.33147632311977715
+later days,no certification,edge-ntp,0.12455516014234876
+later days,no certification,eset-edf,0.10319410319410319
+later days,no certification,eset-edtd,0.625
+later days,no certification,eset-ts,0.6396761133603239
+later days,no certification,facebook-graph,0.018
+later days,no certification,facebook-media,0.248
+later days,no certification,facebook-messenger,0.491
+later days,no certification,facebook-web,0.086
+later days,no certification,fio-ib,0.14832535885167464
+later days,no certification,firefox-accounts,0.8320413436692506
+later days,no certification,firefox-settings,0.09044715447154472
+later days,no certification,font-awesome,0.5027932960893855
+later days,no certification,github,0.17408906882591094
+later days,no certification,gitlab,0.0
+later days,no certification,gmail,0.21915285451197053
+later days,no certification,google-ads,0.152
+later days,no certification,google-authentication,0.314
+later days,no certification,google-conncheck,0.855
+later days,no certification,google-drive,0.09261186264308012
+later days,no certification,google-fonts,0.284
+later days,no certification,google-hangouts,0.5649895178197065
+later days,no certification,google-play,0.247
+later days,no certification,google-safebrowsing,0.386
+later days,no certification,google-services,0.367
+later days,no certification,google-translate,0.2857142857142857
+later days,no certification,google-userlocation,0.875
+later days,no certification,google-www,0.275
+later days,no certification,grammarly,0.323
+later days,no certification,hicloud-conncheck,0.4262295081967213
+later days,no certification,hicloud-logservice,0.32653061224489793
+later days,no certification,instagram,0.299
+later days,no certification,kaspersky,0.670995670995671
+later days,no certification,kb-ib,0.3783783783783784
+later days,no certification,king-games,0.7333333333333333
+later days,no certification,loggly,0.610062893081761
+later days,no certification,malwarebytes-telemetry,0.8225806451612904
+later days,no certification,maps-cz,0.003
+later days,no certification,mcafee-ccs,0.22485207100591717
+later days,no certification,mcafee-gti,0.7645502645502645
+later days,no certification,microsoft-authentication,0.222
+later days,no certification,microsoft-defender,0.089
+later days,no certification,microsoft-diagnostic,0.928
+later days,no certification,microsoft-onedrive,0.0046801872074883
+later days,no certification,microsoft-push,0.875
+later days,no certification,microsoft-settings,0.823
+later days,no certification,microsoft-update,0.766
+later days,no certification,microsoft-weather,0.8597122302158273
+later days,no certification,mlp-search,0.0
+later days,no certification,moodle,0.005
+later days,no certification,mozilla-location,0.47058823529411764
+later days,no certification,mozilla-push,0.7013422818791947
+later days,no certification,mozilla-telemetry,0.284
+later days,no certification,mozilla-token,0.46273291925465837
+later days,no certification,ndk,0.445
+later days,no certification,netflix,0.082
+later days,no certification,npm-registry,0.21818181818181817
+later days,no certification,nvidiagfe-events,0.892
+later days,no certification,nvidiagfe-services,0.9735099337748344
+later days,no certification,o2tv,0.577
+later days,no certification,obalky-knih,0.203
+later days,no certification,office365,0.011
+later days,no certification,opera-autoupdate,0.6948529411764706
+later days,no certification,opera-sitecheck,0.5581896551724138
+later days,no certification,opera-speeddial,0.32842105263157895
+later days,no certification,opera-weather,0.18285714285714286
+later days,no certification,outlook,0.152
+later days,no certification,owncloud,0.263
+later days,no certification,pubmatic,0.094
+later days,no certification,r2d2,0.39705882352941174
+later days,no certification,rb-ib,0.18134715025906736
+later days,no certification,riot-games,0.00554016620498615
+later days,no certification,rubiconproject,0.287
+later days,no certification,salesforce,0.12324929971988796
+later days,no certification,seznam-authentication,0.473
+later days,no certification,seznam-email,0.602
+later days,no certification,seznam-media,0.679
+later days,no certification,seznam-notifications,0.622
+later days,no certification,seznam-search,0.10584958217270195
+later days,no certification,seznam-ssp,0.027
+later days,no certification,skype,0.041
+later days,no certification,slack,0.04983388704318937
+later days,no certification,snapchat,0.353
+later days,no certification,soundcloud,0.24875621890547264
+later days,no certification,spotify,0.095
+later days,no certification,steam,0.062
+later days,no certification,sukl-api,0.6868131868131868
+later days,no certification,sukl-erecept,0.502
+later days,no certification,super-media,0.262
+later days,no certification,teams,0.014
+later days,no certification,teamviewer-client,0.7258064516129032
+later days,no certification,the-weather-channel,0.194
+later days,no certification,thunderbird-telemetry,0.6982758620689655
+later days,no certification,tiktok,0.09
+later days,no certification,tinder,0.08597285067873303
+later days,no certification,twitch,0.034
+later days,no certification,twitter,0.201
+later days,no certification,ulozto,0.38006230529595014
+later days,no certification,unity-games,0.135
+later days,no certification,unpkg,0.07537688442211055
+later days,no certification,uschovna,0.07075471698113207
+later days,no certification,uzis-ocko,0.0
+later days,no certification,vimeo,0.10267857142857142
+later days,no certification,visualstudio-insights,0.5343915343915344
+later days,no certification,vsb-sso,0.058
+later days,no certification,vse-insis,0.249
+later days,no certification,webex,0.2903225806451613
+later days,no certification,whatsapp,0.012
+later days,no certification,xbox-live,0.001
+later days,no certification,xiaomi-accounts,0.6589147286821705
+later days,no certification,xiaomi-tracking,0.0
+later days,no certification,youtube,0.076
+later days,no certification,zoom,0.2064343163538874
+later days,no certification,zotero,0.851063829787234
+later days,"our pipeline, others pooled",3dsecure,0.6696428571428571
+later days,"our pipeline, others pooled",accuweather,0.55
+later days,"our pipeline, others pooled",adobe-ads,0.001
+later days,"our pipeline, others pooled",adobe-analytics,0.963963963963964
+later days,"our pipeline, others pooled",adobe-authentication,0.8378378378378378
+later days,"our pipeline, others pooled",adobe-cloud,0.42035398230088494
+later days,"our pipeline, others pooled",adobe-notifications,0.5560538116591929
+later days,"our pipeline, others pooled",adobe-updater,0.796
+later days,"our pipeline, others pooled",airbank-ib,0.0
+later days,"our pipeline, others pooled",alza-bnr,0.05263157894736842
+later days,"our pipeline, others pooled",alza-cdn,0.0803030303030303
+later days,"our pipeline, others pooled",alza-logapi,0.24386252045826515
+later days,"our pipeline, others pooled",alza-webapi,0.22988505747126436
+later days,"our pipeline, others pooled",amazon-advertising,0.011
+later days,"our pipeline, others pooled",amazon-prime,0.08333333333333333
+later days,"our pipeline, others pooled",apple-icloud,0.4686907020872865
+later days,"our pipeline, others pooled",apple-itunes,0.493
+later days,"our pipeline, others pooled",apple-location,0.328
+later days,"our pipeline, others pooled",apple-ocsp,0.643
+later days,"our pipeline, others pooled",apple-pancake,0.703
+later days,"our pipeline, others pooled",apple-siri,0.5964912280701754
+later days,"our pipeline, others pooled",apple-updates,0.326
+later days,"our pipeline, others pooled",apple-weather,0.0
+later days,"our pipeline, others pooled",appnexus,0.115
+later days,"our pipeline, others pooled",aukro-backend,0.2823529411764706
+later days,"our pipeline, others pooled",autodesk,0.6511627906976745
+later days,"our pipeline, others pooled",avast,0.047
+later days,"our pipeline, others pooled",bing,0.086
+later days,"our pipeline, others pooled",bitdefender-nimbus,0.6276595744680851
+later days,"our pipeline, others pooled",booking-com,0.09574468085106383
+later days,"our pipeline, others pooled",chmi,0.40350877192982454
+later days,"our pipeline, others pooled",chrome-remotedesktop,0.7368421052631579
+later days,"our pipeline, others pooled",ctu-felmail,0.375
+later days,"our pipeline, others pooled",ctu-idp2,0.128
+later days,"our pipeline, others pooled",ctu-kos,0.396
+later days,"our pipeline, others pooled",ctu-matrix,0.8599290780141844
+later days,"our pipeline, others pooled",datova-schranka,0.12979351032448377
+later days,"our pipeline, others pooled",discord,0.068
+later days,"our pipeline, others pooled",doh,0.102
+later days,"our pipeline, others pooled",dopravni-info,0.047193877551020405
+later days,"our pipeline, others pooled",dropbox,0.522
+later days,"our pipeline, others pooled",duckduckgo,0.32068965517241377
+later days,"our pipeline, others pooled",ea-games,0.3342618384401114
+later days,"our pipeline, others pooled",edge-ntp,0.1387900355871886
+later days,"our pipeline, others pooled",eset-edf,0.10319410319410319
+later days,"our pipeline, others pooled",eset-edtd,0.625
+later days,"our pipeline, others pooled",eset-ts,0.6396761133603239
+later days,"our pipeline, others pooled",facebook-graph,0.015
+later days,"our pipeline, others pooled",facebook-media,0.259
+later days,"our pipeline, others pooled",facebook-messenger,0.564
+later days,"our pipeline, others pooled",facebook-web,0.104
+later days,"our pipeline, others pooled",fio-ib,0.1291866028708134
+later days,"our pipeline, others pooled",firefox-accounts,0.8294573643410853
+later days,"our pipeline, others pooled",firefox-settings,0.08841463414634146
+later days,"our pipeline, others pooled",font-awesome,0.5176908752327747
+later days,"our pipeline, others pooled",github,0.20242914979757085
+later days,"our pipeline, others pooled",gitlab,0.0
+later days,"our pipeline, others pooled",gmail,0.22099447513812154
+later days,"our pipeline, others pooled",google-ads,0.158
+later days,"our pipeline, others pooled",google-authentication,0.301
+later days,"our pipeline, others pooled",google-conncheck,0.856
+later days,"our pipeline, others pooled",google-drive,0.10613943808532779
+later days,"our pipeline, others pooled",google-fonts,0.312
+later days,"our pipeline, others pooled",google-hangouts,0.5681341719077568
+later days,"our pipeline, others pooled",google-play,0.246
+later days,"our pipeline, others pooled",google-safebrowsing,0.383
+later days,"our pipeline, others pooled",google-services,0.331
+later days,"our pipeline, others pooled",google-translate,0.296875
+later days,"our pipeline, others pooled",google-userlocation,0.883
+later days,"our pipeline, others pooled",google-www,0.285
+later days,"our pipeline, others pooled",grammarly,0.3
+later days,"our pipeline, others pooled",hicloud-conncheck,0.4262295081967213
+later days,"our pipeline, others pooled",hicloud-logservice,0.336734693877551
+later days,"our pipeline, others pooled",instagram,0.326
+later days,"our pipeline, others pooled",kaspersky,0.6883116883116883
+later days,"our pipeline, others pooled",kb-ib,0.4864864864864865
+later days,"our pipeline, others pooled",king-games,0.7333333333333333
+later days,"our pipeline, others pooled",loggly,0.6320754716981132
+later days,"our pipeline, others pooled",malwarebytes-telemetry,0.8306451612903226
+later days,"our pipeline, others pooled",maps-cz,0.001
+later days,"our pipeline, others pooled",mcafee-ccs,0.1893491124260355
+later days,"our pipeline, others pooled",mcafee-gti,0.798941798941799
+later days,"our pipeline, others pooled",microsoft-authentication,0.232
+later days,"our pipeline, others pooled",microsoft-defender,0.088
+later days,"our pipeline, others pooled",microsoft-diagnostic,0.944
+later days,"our pipeline, others pooled",microsoft-onedrive,0.0
+later days,"our pipeline, others pooled",microsoft-push,0.876
+later days,"our pipeline, others pooled",microsoft-settings,0.818
+later days,"our pipeline, others pooled",microsoft-update,0.76
+later days,"our pipeline, others pooled",microsoft-weather,0.8669064748201439
+later days,"our pipeline, others pooled",mlp-search,0.0
+later days,"our pipeline, others pooled",moodle,0.008
+later days,"our pipeline, others pooled",mozilla-location,0.47058823529411764
+later days,"our pipeline, others pooled",mozilla-push,0.7013422818791947
+later days,"our pipeline, others pooled",mozilla-telemetry,0.322
+later days,"our pipeline, others pooled",mozilla-token,0.4658385093167702
+later days,"our pipeline, others pooled",ndk,0.447
+later days,"our pipeline, others pooled",netflix,0.083
+later days,"our pipeline, others pooled",npm-registry,0.21818181818181817
+later days,"our pipeline, others pooled",nvidiagfe-events,0.894
+later days,"our pipeline, others pooled",nvidiagfe-services,0.9735099337748344
+later days,"our pipeline, others pooled",o2tv,0.58
+later days,"our pipeline, others pooled",obalky-knih,0.226
+later days,"our pipeline, others pooled",office365,0.016
+later days,"our pipeline, others pooled",opera-autoupdate,0.7040441176470589
+later days,"our pipeline, others pooled",opera-sitecheck,0.584051724137931
+later days,"our pipeline, others pooled",opera-speeddial,0.3136842105263158
+later days,"our pipeline, others pooled",opera-weather,0.18285714285714286
+later days,"our pipeline, others pooled",outlook,0.193
+later days,"our pipeline, others pooled",owncloud,0.262
+later days,"our pipeline, others pooled",pubmatic,0.106
+later days,"our pipeline, others pooled",r2d2,0.46568627450980393
+later days,"our pipeline, others pooled",rb-ib,0.17098445595854922
+later days,"our pipeline, others pooled",riot-games,0.002770083102493075
+later days,"our pipeline, others pooled",rubiconproject,0.309
+later days,"our pipeline, others pooled",salesforce,0.12044817927170869
+later days,"our pipeline, others pooled",seznam-authentication,0.481
+later days,"our pipeline, others pooled",seznam-email,0.633
+later days,"our pipeline, others pooled",seznam-media,0.791
+later days,"our pipeline, others pooled",seznam-notifications,0.618
+later days,"our pipeline, others pooled",seznam-search,0.12813370473537605
+later days,"our pipeline, others pooled",seznam-ssp,0.046
+later days,"our pipeline, others pooled",skype,0.042
+later days,"our pipeline, others pooled",slack,0.053156146179401995
+later days,"our pipeline, others pooled",snapchat,0.378
+later days,"our pipeline, others pooled",soundcloud,0.25870646766169153
+later days,"our pipeline, others pooled",spotify,0.113
+later days,"our pipeline, others pooled",steam,0.056
+later days,"our pipeline, others pooled",sukl-api,0.6813186813186813
+later days,"our pipeline, others pooled",sukl-erecept,0.543
+later days,"our pipeline, others pooled",super-media,0.24
+later days,"our pipeline, others pooled",teams,0.019
+later days,"our pipeline, others pooled",teamviewer-client,0.7419354838709677
+later days,"our pipeline, others pooled",the-weather-channel,0.209
+later days,"our pipeline, others pooled",thunderbird-telemetry,0.7931034482758621
+later days,"our pipeline, others pooled",tiktok,0.061
+later days,"our pipeline, others pooled",tinder,0.07013574660633484
+later days,"our pipeline, others pooled",twitch,0.047
+later days,"our pipeline, others pooled",twitter,0.204
+later days,"our pipeline, others pooled",ulozto,0.411214953271028
+later days,"our pipeline, others pooled",unity-games,0.144
+later days,"our pipeline, others pooled",unpkg,0.09798994974874371
+later days,"our pipeline, others pooled",uschovna,0.10849056603773585
+later days,"our pipeline, others pooled",uzis-ocko,0.0
+later days,"our pipeline, others pooled",vimeo,0.14732142857142858
+later days,"our pipeline, others pooled",visualstudio-insights,0.5396825396825397
+later days,"our pipeline, others pooled",vsb-sso,0.054
+later days,"our pipeline, others pooled",vse-insis,0.242
+later days,"our pipeline, others pooled",webex,0.3032258064516129
+later days,"our pipeline, others pooled",whatsapp,0.01
+later days,"our pipeline, others pooled",xbox-live,0.001
+later days,"our pipeline, others pooled",xiaomi-accounts,0.6511627906976745
+later days,"our pipeline, others pooled",xiaomi-tracking,0.0
+later days,"our pipeline, others pooled",youtube,0.059
+later days,"our pipeline, others pooled",zoom,0.17158176943699732
+later days,"our pipeline, others pooled",zotero,0.8723404255319149

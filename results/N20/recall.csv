@@ -1,0 +1,183 @@
+cohort,method,type,recall
+GDC external,final method,BRCA,0.9576271186440678
+GDC external,final method,CESC,0.7560975609756098
+GDC external,final method,COAD,0.6206896551724138
+GDC external,final method,DLBC,0.9460869565217391
+GDC external,final method,ESCA,0.4166666666666667
+GDC external,final method,GBM,1.0
+GDC external,final method,LAML,1.0
+GDC external,final method,LUAD,0.9609375
+GDC external,final method,LUSC,0.5
+GDC external,final method,OV,0.8571428571428571
+GDC external,final method,PAAD,0.9180327868852459
+GDC external,final method,READ,0.75
+GDC external,final method,SKCM,1.0
+GDC external,final method,THCA,0.9976635514018691
+GDC external,no certification,BRCA,0.9661016949152542
+GDC external,no certification,CESC,0.7804878048780488
+GDC external,no certification,COAD,0.7241379310344828
+GDC external,no certification,DLBC,0.9373913043478261
+GDC external,no certification,ESCA,0.4166666666666667
+GDC external,no certification,GBM,1.0
+GDC external,no certification,LAML,1.0
+GDC external,no certification,LUAD,0.953125
+GDC external,no certification,LUSC,0.375
+GDC external,no certification,OV,0.8979591836734694
+GDC external,no certification,PAAD,0.9016393442622951
+GDC external,no certification,READ,0.6875
+GDC external,no certification,SKCM,1.0
+GDC external,no certification,THCA,1.0
+GDC external,"minimum AUC, same size",BRCA,0.9745762711864406
+GDC external,"minimum AUC, same size",CESC,0.7886178861788617
+GDC external,"minimum AUC, same size",COAD,0.39655172413793105
+GDC external,"minimum AUC, same size",DLBC,0.9565217391304348
+GDC external,"minimum AUC, same size",ESCA,0.4166666666666667
+GDC external,"minimum AUC, same size",GBM,0.9565217391304348
+GDC external,"minimum AUC, same size",LAML,1.0
+GDC external,"minimum AUC, same size",LUAD,0.9453125
+GDC external,"minimum AUC, same size",LUSC,0.5625
+GDC external,"minimum AUC, same size",OV,0.8571428571428571
+GDC external,"minimum AUC, same size",PAAD,0.9508196721311475
+GDC external,"minimum AUC, same size",READ,0.875
+GDC external,"minimum AUC, same size",SKCM,0.9615384615384616
+GDC external,"minimum AUC, same size",THCA,0.9953271028037384
+GDC external,certified single genes,BRCA,0.8983050847457628
+GDC external,certified single genes,CESC,0.6178861788617886
+GDC external,certified single genes,COAD,0.41379310344827586
+GDC external,certified single genes,DLBC,0.9356521739130435
+GDC external,certified single genes,ESCA,0.8333333333333334
+GDC external,certified single genes,GBM,0.9130434782608695
+GDC external,certified single genes,LAML,1.0
+GDC external,certified single genes,LUAD,0.8125
+GDC external,certified single genes,LUSC,0.6875
+GDC external,certified single genes,OV,0.7755102040816326
+GDC external,certified single genes,PAAD,0.6885245901639344
+GDC external,certified single genes,READ,0.8125
+GDC external,certified single genes,SKCM,0.7692307692307693
+GDC external,certified single genes,THCA,0.9953271028037384
+GDC external,up genes only,BRCA,0.9491525423728814
+GDC external,up genes only,CESC,0.7723577235772358
+GDC external,up genes only,COAD,0.3620689655172414
+GDC external,up genes only,DLBC,0.9269565217391305
+GDC external,up genes only,ESCA,0.8333333333333334
+GDC external,up genes only,GBM,0.9130434782608695
+GDC external,up genes only,LAML,1.0
+GDC external,up genes only,LUAD,0.9375
+GDC external,up genes only,LUSC,0.4375
+GDC external,up genes only,OV,0.8367346938775511
+GDC external,up genes only,PAAD,0.8032786885245902
+GDC external,up genes only,READ,0.625
+GDC external,up genes only,SKCM,0.9615384615384616
+GDC external,up genes only,THCA,0.9906542056074766
+GDC external,"DE, one-vs-rest",BRCA,0.9745762711864406
+GDC external,"DE, one-vs-rest",CESC,0.7398373983739838
+GDC external,"DE, one-vs-rest",COAD,0.7586206896551724
+GDC external,"DE, one-vs-rest",DLBC,0.92
+GDC external,"DE, one-vs-rest",ESCA,0.2916666666666667
+GDC external,"DE, one-vs-rest",GBM,0.9130434782608695
+GDC external,"DE, one-vs-rest",LAML,1.0
+GDC external,"DE, one-vs-rest",LUAD,0.953125
+GDC external,"DE, one-vs-rest",LUSC,0.4375
+GDC external,"DE, one-vs-rest",OV,0.8979591836734694
+GDC external,"DE, one-vs-rest",PAAD,0.9508196721311475
+GDC external,"DE, one-vs-rest",READ,0.5
+GDC external,"DE, one-vs-rest",SKCM,0.9230769230769231
+GDC external,"DE, one-vs-rest",THCA,1.0
+GDC external,"DE, against every type",BRCA,0.9661016949152542
+GDC external,"DE, against every type",CESC,0.8617886178861789
+GDC external,"DE, against every type",COAD,0.41379310344827586
+GDC external,"DE, against every type",DLBC,0.9460869565217391
+GDC external,"DE, against every type",ESCA,0.6666666666666666
+GDC external,"DE, against every type",GBM,0.9565217391304348
+GDC external,"DE, against every type",LAML,1.0
+GDC external,"DE, against every type",LUAD,0.9453125
+GDC external,"DE, against every type",LUSC,0.5
+GDC external,"DE, against every type",OV,0.8775510204081632
+GDC external,"DE, against every type",PAAD,0.9016393442622951
+GDC external,"DE, against every type",READ,0.6875
+GDC external,"DE, against every type",SKCM,0.9230769230769231
+GDC external,"DE, against every type",THCA,0.9953271028037384
+GDC external,k-TSP (own search),BRCA,0.9830508474576272
+GDC external,k-TSP (own search),CESC,0.7642276422764228
+GDC external,k-TSP (own search),COAD,0.46551724137931033
+GDC external,k-TSP (own search),DLBC,0.928695652173913
+GDC external,k-TSP (own search),ESCA,0.4583333333333333
+GDC external,k-TSP (own search),GBM,1.0
+GDC external,k-TSP (own search),LAML,1.0
+GDC external,k-TSP (own search),LUAD,0.9375
+GDC external,k-TSP (own search),LUSC,0.1875
+GDC external,k-TSP (own search),OV,0.8163265306122449
+GDC external,k-TSP (own search),PAAD,0.9672131147540983
+GDC external,k-TSP (own search),READ,0.6875
+GDC external,k-TSP (own search),SKCM,0.9615384615384616
+GDC external,k-TSP (own search),THCA,0.9976635514018691
+GDC external,"our pipeline, others pooled",BRCA,0.9830508474576272
+GDC external,"our pipeline, others pooled",CESC,0.7804878048780488
+GDC external,"our pipeline, others pooled",COAD,0.5862068965517241
+GDC external,"our pipeline, others pooled",DLBC,0.9304347826086956
+GDC external,"our pipeline, others pooled",ESCA,0.625
+GDC external,"our pipeline, others pooled",GBM,0.9130434782608695
+GDC external,"our pipeline, others pooled",LAML,1.0
+GDC external,"our pipeline, others pooled",LUAD,0.953125
+GDC external,"our pipeline, others pooled",LUSC,0.3125
+GDC external,"our pipeline, others pooled",OV,0.8571428571428571
+GDC external,"our pipeline, others pooled",PAAD,0.9508196721311475
+GDC external,"our pipeline, others pooled",READ,0.8125
+GDC external,"our pipeline, others pooled",SKCM,0.9615384615384616
+GDC external,"our pipeline, others pooled",THCA,1.0
+GDC external,"multiclassPairs, one-vs-rest",BRCA,0.9745762711864406
+GDC external,"multiclassPairs, one-vs-rest",CESC,0.6585365853658537
+GDC external,"multiclassPairs, one-vs-rest",COAD,0.6206896551724138
+GDC external,"multiclassPairs, one-vs-rest",DLBC,0.928695652173913
+GDC external,"multiclassPairs, one-vs-rest",ESCA,0.5833333333333334
+GDC external,"multiclassPairs, one-vs-rest",GBM,0.9565217391304348
+GDC external,"multiclassPairs, one-vs-rest",LAML,1.0
+GDC external,"multiclassPairs, one-vs-rest",LUAD,0.9609375
+GDC external,"multiclassPairs, one-vs-rest",LUSC,0.375
+GDC external,"multiclassPairs, one-vs-rest",OV,0.7551020408163265
+GDC external,"multiclassPairs, one-vs-rest",PAAD,0.9508196721311475
+GDC external,"multiclassPairs, one-vs-rest",READ,0.5
+GDC external,"multiclassPairs, one-vs-rest",SKCM,0.9230769230769231
+GDC external,"multiclassPairs, one-vs-rest",THCA,1.0
+GDC external,"multiclassPairs, one-vs-one",BRCA,0.9661016949152542
+GDC external,"multiclassPairs, one-vs-one",CESC,0.7073170731707317
+GDC external,"multiclassPairs, one-vs-one",COAD,0.6551724137931034
+GDC external,"multiclassPairs, one-vs-one",DLBC,0.9304347826086956
+GDC external,"multiclassPairs, one-vs-one",ESCA,0.2916666666666667
+GDC external,"multiclassPairs, one-vs-one",GBM,0.9565217391304348
+GDC external,"multiclassPairs, one-vs-one",LAML,1.0
+GDC external,"multiclassPairs, one-vs-one",LUAD,0.9296875
+GDC external,"multiclassPairs, one-vs-one",LUSC,0.4375
+GDC external,"multiclassPairs, one-vs-one",OV,0.673469387755102
+GDC external,"multiclassPairs, one-vs-one",PAAD,0.9672131147540983
+GDC external,"multiclassPairs, one-vs-one",READ,0.375
+GDC external,"multiclassPairs, one-vs-one",SKCM,0.9230769230769231
+GDC external,"multiclassPairs, one-vs-one",THCA,1.0
+GDC external,LASSO stability selection,BRCA,0.923728813559322
+GDC external,LASSO stability selection,CESC,0.6991869918699187
+GDC external,LASSO stability selection,COAD,0.6896551724137931
+GDC external,LASSO stability selection,DLBC,0.9113043478260869
+GDC external,LASSO stability selection,ESCA,0.5416666666666666
+GDC external,LASSO stability selection,GBM,0.9565217391304348
+GDC external,LASSO stability selection,LAML,0.9970845481049563
+GDC external,LASSO stability selection,LUAD,0.9375
+GDC external,LASSO stability selection,LUSC,0.3125
+GDC external,LASSO stability selection,OV,0.8367346938775511
+GDC external,LASSO stability selection,PAAD,0.9016393442622951
+GDC external,LASSO stability selection,READ,0.375
+GDC external,LASSO stability selection,SKCM,0.9230769230769231
+GDC external,LASSO stability selection,THCA,0.9953271028037384
+GDC external,Boruta,BRCA,0.9491525423728814
+GDC external,Boruta,CESC,0.6260162601626016
+GDC external,Boruta,COAD,0.6379310344827587
+GDC external,Boruta,DLBC,0.9356521739130435
+GDC external,Boruta,ESCA,0.5833333333333334
+GDC external,Boruta,GBM,0.8695652173913043
+GDC external,Boruta,LAML,0.9941690962099126
+GDC external,Boruta,LUAD,0.9296875
+GDC external,Boruta,LUSC,0.5
+GDC external,Boruta,OV,0.8571428571428571
+GDC external,Boruta,PAAD,0.9344262295081968
+GDC external,Boruta,READ,0.6875
+GDC external,Boruta,SKCM,0.9230769230769231
+GDC external,Boruta,THCA,0.9953271028037384

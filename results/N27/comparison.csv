@@ -1,0 +1,5 @@
+dataset,classes,"classes with a panel, current","classes with a panel, revised","validated classes, current","validated classes, revised","replication, current","replication, revised"
+RNA-seq,33,29,30,22,23,0.986404833836858,0.9836552748885586
+Spoken letters,26,11,14,10,12,0.9915254237288136,0.9885496183206107
+Crops,23,3,3,2,3,0.9230769230769231,0.9333333333333333
+Network traffic,156,9,28,6,29,0.9047619047619048,0.9090909090909091

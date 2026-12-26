@@ -1,0 +1,58 @@
+,classes with a panel,features,test: hold,test: n,test: replication,CPTAC: hold,CPTAC: n,CPTAC: replication,GDC: hold,GDC: n,GDC: replication
+CertTuple,29,159,29,159,1.0,12,66,0.9393939393939394,11,60,0.9166666666666666
+CertTuple | usual,29,159,29,159,1.0,12,66,0.9393939393939394,11,60,0.9166666666666666
+CertTuple | Benjamini-Yekutieli,27,154,27,154,1.0,12,64,0.9375,11,58,0.9137931034482759
+CertTuple | strict small classes,29,159,29,159,1.0,12,65,0.9384615384615385,11,59,0.9152542372881356
+CertTuple | strict + B-Y,27,155,27,155,1.0,12,64,0.9375,11,58,0.9137931034482759
+"CertTuple | strict, 95% confidence",28,155,28,155,1.0,12,64,0.9375,11,57,0.9473684210526315
+"CertTuple | strict, 99% confidence",25,143,25,143,1.0,11,58,0.9482758620689655,10,53,0.9433962264150944
+CertTuple | joint 90% thresholds,24,135,24,135,1.0,10,53,0.9622641509433962,9,48,0.9583333333333334
+"DE, against every type | usual",18,99,18,99,0.98989898989899,7,22,1.0,7,34,0.9705882352941176
+"DE, against every type | Benjamini-Yekutieli",16,90,16,90,0.9888888888888889,6,19,1.0,7,30,1.0
+"DE, against every type | strict small classes",16,95,16,95,0.9894736842105263,6,21,1.0,7,34,0.9705882352941176
+"DE, against every type | strict + B-Y",16,90,16,90,0.9888888888888889,6,19,1.0,7,30,1.0
+"DE, against every type | strict, 95% confidence",16,90,16,90,1.0,6,21,1.0,7,34,0.9705882352941176
+"DE, against every type | strict, 99% confidence",14,79,14,79,1.0,5,16,1.0,6,27,0.9629629629629629
+"DE, against every type | joint 90% thresholds",13,70,13,70,1.0,4,13,1.0,6,25,0.96
+"DE, one-vs-rest | usual",14,71,14,71,0.9859154929577465,5,15,1.0,6,20,1.0
+"DE, one-vs-rest | Benjamini-Yekutieli",12,65,12,65,0.9846153846153847,3,13,1.0,4,17,1.0
+"DE, one-vs-rest | strict small classes",14,71,14,71,0.9859154929577465,5,15,1.0,6,20,1.0
+"DE, one-vs-rest | strict + B-Y",12,65,12,65,0.9846153846153847,3,13,1.0,4,17,1.0
+"DE, one-vs-rest | strict, 95% confidence",14,62,14,62,1.0,5,14,1.0,6,18,1.0
+"DE, one-vs-rest | strict, 99% confidence",11,50,11,50,1.0,3,7,1.0,5,13,1.0
+"DE, one-vs-rest | joint 90% thresholds",11,45,11,45,1.0,3,7,1.0,5,13,1.0
+k-TSP | usual,21,135,21,135,0.9925925925925926,8,45,0.9777777777777777,8,46,0.9782608695652174
+k-TSP | Benjamini-Yekutieli,21,130,21,130,0.9923076923076923,8,44,0.9772727272727273,8,44,0.9772727272727273
+k-TSP | strict small classes,21,131,21,131,0.9923664122137404,8,41,0.975609756097561,8,44,0.9772727272727273
+k-TSP | strict + B-Y,21,125,21,125,0.992,8,39,0.9743589743589743,8,42,0.9761904761904762
+"k-TSP | strict, 95% confidence",21,124,21,124,1.0,8,38,0.9736842105263158,8,43,0.9767441860465116
+"k-TSP | strict, 99% confidence",21,103,21,103,1.0,8,23,0.9565217391304348,8,35,0.9714285714285714
+k-TSP | joint 90% thresholds,18,97,18,97,1.0,6,19,0.9473684210526315,7,32,0.96875
+OVESEG | usual,16,96,16,96,0.9895833333333334,6,21,1.0,7,34,0.9705882352941176
+OVESEG | Benjamini-Yekutieli,15,88,15,88,0.9886363636363636,5,17,1.0,6,29,1.0
+OVESEG | strict small classes,16,95,16,95,0.9894736842105263,6,21,1.0,7,34,0.9705882352941176
+OVESEG | strict + B-Y,15,88,15,88,0.9886363636363636,5,17,1.0,6,29,1.0
+"OVESEG | strict, 95% confidence",16,90,16,90,1.0,6,21,1.0,7,34,0.9705882352941176
+"OVESEG | strict, 99% confidence",14,76,14,76,1.0,5,14,1.0,6,24,1.0
+OVESEG | joint 90% thresholds,13,68,13,68,1.0,4,12,1.0,6,23,1.0
+multiclassPairs | usual,14,75,14,75,0.9866666666666667,5,14,1.0,4,19,1.0
+multiclassPairs | Benjamini-Yekutieli,13,74,13,74,0.9864864864864865,4,13,1.0,4,19,1.0
+multiclassPairs | strict small classes,13,73,13,73,0.9863013698630136,4,13,1.0,4,19,1.0
+multiclassPairs | strict + B-Y,13,73,13,73,0.9863013698630136,4,13,1.0,4,19,1.0
+"multiclassPairs | strict, 95% confidence",13,72,13,72,0.9861111111111112,4,12,1.0,4,18,1.0
+"multiclassPairs | strict, 99% confidence",12,63,12,63,1.0,3,11,1.0,3,17,1.0
+multiclassPairs | joint 90% thresholds,12,61,12,61,1.0,3,10,1.0,3,17,1.0
+LASSO | usual,12,42,12,42,1.0,6,12,1.0,6,17,1.0
+LASSO | Benjamini-Yekutieli,12,41,12,41,1.0,6,12,1.0,6,17,1.0
+LASSO | strict small classes,12,42,12,42,1.0,6,12,1.0,6,17,1.0
+LASSO | strict + B-Y,12,41,12,41,1.0,6,12,1.0,6,17,1.0
+"LASSO | strict, 95% confidence",12,42,12,42,1.0,6,12,1.0,6,17,1.0
+"LASSO | strict, 99% confidence",10,36,10,36,1.0,4,8,1.0,4,13,1.0
+LASSO | joint 90% thresholds,9,35,9,35,1.0,3,7,1.0,4,13,1.0
+Boruta | usual,12,65,12,65,0.9692307692307692,5,13,1.0,5,19,1.0
+Boruta | Benjamini-Yekutieli,12,63,12,63,0.9841269841269841,5,13,1.0,5,18,1.0
+Boruta | strict small classes,12,65,12,65,0.9692307692307692,5,13,1.0,5,19,1.0
+Boruta | strict + B-Y,12,63,12,63,0.9841269841269841,5,13,1.0,5,18,1.0
+"Boruta | strict, 95% confidence",12,59,12,59,1.0,5,13,1.0,5,19,1.0
+"Boruta | strict, 99% confidence",9,51,9,51,1.0,3,9,1.0,3,14,1.0
+Boruta | joint 90% thresholds,8,49,8,49,1.0,2,8,1.0,3,14,1.0

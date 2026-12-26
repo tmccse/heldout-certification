@@ -1,0 +1,1742 @@
+type,method,rank,up,down
+ACC,final method,1,NR5A1 + FAM131C,SPINT1 + INSM1
+ACC,final method,2,STAR + GPX8,ACTL6B + COL8A2
+ACC,final method,3,SULT2A1 + CYP11A1,BHMT + CD24
+ACC,final method,4,AMHR2 + MGARP,PDLIM4
+ACC,final method,5,FDXR,PHETA2
+ACC,"DE, against every type",1,CYP17A1,
+ACC,"DE, against every type",2,STAR,
+ACC,"DE, against every type",3,CYP21A2,
+ACC,"DE, against every type",4,NR5A1,
+ACC,"DE, against every type",5,CYP11A1,
+ACC,"DE, against every type",6,NR0B1,
+ACC,"DE, against every type",7,AMHR2,
+ACC,"DE, against every type",8,MGARP,
+ACC,k-TSP (own search),1,NR5A1,CDH1
+ACC,k-TSP (own search),2,SULT2A1,GPX2
+ACC,k-TSP (own search),3,AMHR2,PRR15L
+ACC,k-TSP (own search),4,STAR,MYCL
+ACC,k-TSP (own search),5,CYP11A1,CD24
+ACC,k-TSP (own search),6,CYP17A1,EPHA1
+ACC,k-TSP (own search),7,TAFA4,TMEM125
+ACC,k-TSP (own search),8,MAP3K15,GALNT3
+ACC,"DE, one-vs-rest",1,,TMEM125
+ACC,"DE, one-vs-rest",2,,RAB25
+ACC,"DE, one-vs-rest",3,,GRHL2
+ACC,"DE, one-vs-rest",4,,C1orf210
+ACC,"DE, one-vs-rest",5,,OVOL2
+ACC,"DE, one-vs-rest",6,,ITGB6
+ACC,"DE, one-vs-rest",7,,AP1M2
+ACC,"DE, one-vs-rest",8,,OVOL1
+ACC,up genes only,1,BAIAP2L1 + MT3 + NR5A1 + STAR,
+ACC,up genes only,2,SULT2A1 + NPTX2 + AGRP + NR0B1,
+ACC,up genes only,3,CYP11A1 + C9orf116,
+ACC,up genes only,4,TWIST1 + CYP21A2,
+ACC,up genes only,5,FDXR,
+ACC,up genes only,6,MGARP,
+ACC,"minimum AUC, same size",1,STAR + GPX8,ACTL6B + COL8A2
+ACC,"minimum AUC, same size",2,NR5A1 + CYP11A1,PKNOX2 + CD24
+ACC,"minimum AUC, same size",3,SULT2A1 + BST2,PROC + BHMT
+ACC,"minimum AUC, same size",4,FDXR,TMEM238
+ACC,"minimum AUC, same size",5,AMHR2,PLEKHB1
+ACC,no certification,1,NR5A1 + FAM131C,SPINT1 + INSM1
+ACC,no certification,2,STAR + GPX8,ACTL6B + COL8A2
+ACC,no certification,3,SULT2A1 + CYP11A1,BHMT + CD24
+ACC,no certification,4,AMHR2 + MGARP,PDLIM4
+ACC,no certification,5,FDXR,PHETA2
+ACC,no certification,6,NR0B1,GNA15
+ACC,"our pipeline, others pooled",1,STAR,ANOS1 + CDH1
+ACC,"our pipeline, others pooled",2,SULT2A1,MYCL + GPX2
+ACC,"our pipeline, others pooled",3,CYP17A1,TMEM125
+ACC,"our pipeline, others pooled",4,NR5A1,GRHL2
+ACC,"our pipeline, others pooled",5,CYB5B + DLK1,PROM1 + RAB25
+ACC,"our pipeline, others pooled",6,AMHR2,PRR15L
+ACC,"our pipeline, others pooled",7,CPB1,WFDC2
+ACC,"our pipeline, others pooled",8,TAFA4,PRIMA1
+BLCA,final method,1,UPK2 + PPARG,MLC1 + GJB1
+BLCA,final method,2,VGLL1 + PLA2G2F,CAMK2B + RNF212
+BLCA,final method,3,UPK1A + KRT7,SLC34A2 + C2CD4D
+BLCA,"DE, against every type",1,UPK2,
+BLCA,"DE, against every type",2,UPK1A,
+BLCA,"DE, against every type",3,PLA2G2F,
+BLCA,"DE, against every type",4,SNX31,
+BLCA,"DE, against every type",5,PSCA,
+BLCA,"DE, against every type",6,VGLL1,
+BLCA,"DE, against every type",7,PADI3,
+BLCA,"DE, against every type",8,BTBD16,
+BLCA,k-TSP (own search),1,PLA2G2F,GJB1
+BLCA,k-TSP (own search),2,GPR87,SOX6
+BLCA,k-TSP (own search),3,UPK2,RETREG1
+BLCA,k-TSP (own search),4,NIPAL4,HEY2
+BLCA,k-TSP (own search),5,TMEM40,ELAPOR1
+BLCA,k-TSP (own search),6,VGLL1,SLC34A2
+BLCA,k-TSP (own search),7,ADGRF4,ARSL
+BLCA,k-TSP (own search),8,ARHGAP40,HPN
+BLCA,"DE, one-vs-rest",1,,HGD
+BLCA,"DE, one-vs-rest",2,,ENPP3
+BLCA,"DE, one-vs-rest",3,,EDN3
+BLCA,"DE, one-vs-rest",4,,KNDC1
+BLCA,"DE, one-vs-rest",5,,DMGDH
+BLCA,"DE, one-vs-rest",6,,HPN
+BLCA,"DE, one-vs-rest",7,,GLYATL1
+BLCA,"DE, one-vs-rest",8,,PEBP4
+BLCA,up genes only,1,DHRS2 + VGLL1 + PLA2G2F + EVPL,
+BLCA,up genes only,2,TMEM40 + GATA3 + UPK2 + CARD11,
+BLCA,up genes only,3,UPK1A + SDC1 + PPARG,
+BLCA,up genes only,4,SEMA3F + KRT20 + SNCG + SNX31,
+BLCA,"minimum AUC, same size",1,GATA3 + UPK2,ESR1 + DPP6
+BLCA,"minimum AUC, same size",2,VGLL1 + PLA2G2F,SLC34A2 + IRX2
+BLCA,"minimum AUC, same size",3,UPK1A + PPARG,GAL3ST1 + CHRM1
+BLCA,no certification,1,UPK2 + PPARG,MLC1 + GJB1
+BLCA,no certification,2,VGLL1 + PLA2G2F,CAMK2B + RNF212
+BLCA,no certification,3,UPK1A + KRT7,SLC34A2 + C2CD4D
+BLCA,no certification,4,VSIG2,HGD
+BLCA,no certification,5,SNX31,CDHR1
+BLCA,no certification,6,SEMA3F + UPK3B,KLK11
+BLCA,"our pipeline, others pooled",1,UPK2 + TINAGL1,ARSL + SLC34A2
+BLCA,"our pipeline, others pooled",2,VGLL1 + GATA3,HPN + COBL
+BLCA,"our pipeline, others pooled",3,GNA15 + PPARG,MOGAT3 + NPR3
+BLCA,"our pipeline, others pooled",4,SYT8 + PLA2G2F,MUC5B + FAM167A
+BLCA,"our pipeline, others pooled",5,SDC1 + SNX31,HLF
+BLCA,"our pipeline, others pooled",6,KRT7 + PSCA,HGD
+BLCA,"our pipeline, others pooled",7,UPK1A + PTGES,HEY2 + IQGAP2
+BLCA,"our pipeline, others pooled",8,SNCG,ACOX2
+BRCA,final method,1,GATA3 + AARD,VTN + ADGRF4
+BRCA,final method,2,LMX1B + IRX5,CCDC198 + ZNF503
+BRCA,final method,3,PRLR + EFHD1,OGDHL
+BRCA,final method,4,SCGB2A2 + ANKRD30A,FOXA2 + NDUFA11
+BRCA,final method,5,FOXA1 + PIP,ACP3 + HNF1B
+BRCA,final method,6,XBP1,DACT2
+BRCA,final method,7,ESR1,LDHB
+BRCA,final method,8,GALNT6,GSTP1
+BRCA,"DE, against every type",1,SCGB2A2,
+BRCA,"DE, against every type",2,ANKRD30A,
+BRCA,"DE, against every type",3,LMX1B,
+BRCA,"DE, against every type",4,CYP4Z1,
+BRCA,"DE, against every type",5,NAT1,
+BRCA,"DE, against every type",6,MUCL1,
+BRCA,"DE, against every type",7,PIP,
+BRCA,"DE, against every type",8,LRRC15,
+BRCA,k-TSP (own search),1,PRLR,FZD5
+BRCA,k-TSP (own search),2,SCGB2A2,HKDC1
+BRCA,k-TSP (own search),3,LMX1B,PGAP4
+BRCA,k-TSP (own search),4,GATA3,ID1
+BRCA,k-TSP (own search),5,AARD,NECTIN3
+BRCA,k-TSP (own search),6,IRX5,EPHA2
+BRCA,k-TSP (own search),7,ANKRD30A,HNF1B
+BRCA,k-TSP (own search),8,EFHD1,ITM2C
+BRCA,"DE, one-vs-rest",1,IRX5,
+BRCA,"DE, one-vs-rest",2,,HKDC1
+BRCA,"DE, one-vs-rest",3,PRLR,
+BRCA,"DE, one-vs-rest",4,GATA3,
+BRCA,"DE, one-vs-rest",5,LMX1B,
+BRCA,"DE, one-vs-rest",6,EFHD1,
+BRCA,"DE, one-vs-rest",7,AZGP1,
+BRCA,"DE, one-vs-rest",8,,GDA
+BRCA,certified single genes,1,ANKRD30A,
+BRCA,certified single genes,2,LMX1B,
+BRCA,certified single genes,3,XBP1,
+BRCA,up genes only,1,EFHD1 + LMX1B + ZG16B + AARD,
+BRCA,up genes only,2,COL11A1 + GATA3 + SCGB2A2 + PRLR,
+BRCA,up genes only,3,ADAM12 + AZGP1,
+BRCA,up genes only,4,ANKRD30A + TRAM1L1 + IRX5,
+BRCA,up genes only,5,GFRA1 + PIP,
+BRCA,up genes only,6,ESR1 + MAPT,
+BRCA,up genes only,7,XBP1 + VDR,
+BRCA,"minimum AUC, same size",1,XBP1 + AARD,GAL3ST1 + STXBP6
+BRCA,"minimum AUC, same size",2,LMX1B + IRX5,HKDC1 + ZNF503
+BRCA,"minimum AUC, same size",3,GATA3 + AZGP1,ACP3 + HNF1B
+BRCA,"minimum AUC, same size",4,SCGB2A2 + PRLR,BLOC1S1 + OGDHL
+BRCA,"minimum AUC, same size",5,ANKRD30A,LRRC4B + KLK3
+BRCA,"minimum AUC, same size",6,MYB,SMIM24
+BRCA,"minimum AUC, same size",7,EFHD1 + FOXA1,CPNE4
+BRCA,"minimum AUC, same size",8,GALNT6 + PIP,GSTP1
+BRCA,no certification,1,GATA3 + AARD,VTN + ADGRF4
+BRCA,no certification,2,LMX1B + IRX5,CCDC198 + ZNF503
+BRCA,no certification,3,PRLR + EFHD1,OGDHL
+BRCA,no certification,4,SCGB2A2 + ANKRD30A,FOXA2 + NDUFA11
+BRCA,no certification,5,FOXA1 + PIP,ACP3 + HNF1B
+BRCA,no certification,6,XBP1,DACT2
+BRCA,no certification,7,ESR1,LDHB
+BRCA,no certification,8,GALNT6,GSTP1
+BRCA,"our pipeline, others pooled",1,IRX5 + AARD,CAPN5 + AMN
+BRCA,"our pipeline, others pooled",2,PRLR + LMX1B,LRRC4B + HKDC1
+BRCA,"our pipeline, others pooled",3,SCGB2A2,GDA
+BRCA,"our pipeline, others pooled",4,GATA3,PGAP4
+BRCA,"our pipeline, others pooled",5,EFHD1,BIN1
+CESC,final method,1,SMC1B + GJB3,COL11A1 + PAX1
+CESC,"DE, against every type",1,SMC1B,
+CESC,"DE, against every type",2,RIBC2,
+CESC,"DE, against every type",3,KCNS1,
+CESC,"DE, against every type",4,TCP11,
+CESC,k-TSP (own search),1,LY6K,EDNRB
+CESC,k-TSP (own search),2,CRYBG2,SCG5
+CESC,k-TSP (own search),3,GJB5,GNG7
+CESC,k-TSP (own search),4,CLSPN,TM4SF18
+CESC,k-TSP (own search),5,RIBC2,ACOX2
+CESC,k-TSP (own search),6,PIF1,ZC4H2
+CESC,k-TSP (own search),7,SERPINB5,C7
+CESC,k-TSP (own search),8,CTSV,FAM110B
+CESC,"DE, one-vs-rest",1,,GPIHBP1
+CESC,"DE, one-vs-rest",2,KIF2C,
+CESC,"DE, one-vs-rest",3,SFN,
+CESC,"DE, one-vs-rest",4,CDC20,
+CESC,"DE, one-vs-rest",5,,PEBP4
+CESC,"DE, one-vs-rest",6,,ACSM5
+CESC,"DE, one-vs-rest",7,AURKB,
+CESC,"DE, one-vs-rest",8,CDK1,
+CESC,"minimum AUC, same size",1,SMC1B + CENPW,PAX1 + ELMO1
+CESC,no certification,1,SMC1B + GJB3,COL11A1 + PAX1
+CESC,no certification,2,RASIP1 + FN3KRP,TTYH2 + NAP1L2
+CESC,no certification,3,RIBC2 + PCNA,FOXG1 + GIPC3
+CESC,no certification,4,C19orf57 + LAD1,MEOX2 + POU6F2
+CESC,no certification,5,CDKN2A + KLHL35,AARD
+CESC,no certification,6,RFC4,CPXM2 + GPR162
+CESC,no certification,7,ARHGEF16 + GJB5,CCND1 + FEZ1
+CESC,no certification,8,CENPW,SCG2
+CESC,"our pipeline, others pooled",1,WDR76 + CDKN2A,TMEM108 + CCDC89
+CESC,"our pipeline, others pooled",2,CDKN2B + PCLAF,TBX5 + EDNRB
+CESC,"our pipeline, others pooled",3,PITX1 + RIBC2,ACOX2 + NAP1L2
+CESC,"our pipeline, others pooled",4,CENPK + LY6K,PCDHGA12
+CESC,"our pipeline, others pooled",5,PPP1R13L + RFC4,PCDHGA7
+CESC,"our pipeline, others pooled",6,CENPW,GALNT17
+CESC,"our pipeline, others pooled",7,TCF19,LYVE1
+CESC,"our pipeline, others pooled",8,RMI2,GPIHBP1
+CHOL,final method,1,USH1C + ONECUT1,CYP17A1 + OSR2
+CHOL,final method,2,SH2D3A + MKKS,PRAC1 + ZBTB7C
+CHOL,"DE, against every type",1,ANXA13,
+CHOL,"DE, against every type",2,NEURL3,
+CHOL,"DE, against every type",3,ABCC3,
+CHOL,"DE, against every type",4,MKKS,
+CHOL,k-TSP (own search),1,ITIH1,ELOVL4
+CHOL,k-TSP (own search),2,APCS,HOXD10
+CHOL,k-TSP (own search),3,CRP,PRIMA1
+CHOL,k-TSP (own search),4,CPB2,FAT2
+CHOL,k-TSP (own search),5,GC,KLRG2
+CHOL,k-TSP (own search),6,ONECUT1,GPR156
+CHOL,k-TSP (own search),7,APOB,HCAR1
+CHOL,k-TSP (own search),8,SLC30A10,CASKIN1
+CHOL,"DE, one-vs-rest",1,,EMX2
+CHOL,"DE, one-vs-rest",2,,CLCA2
+CHOL,"DE, one-vs-rest",3,,RIMS4
+CHOL,"DE, one-vs-rest",4,,CAPNS2
+CHOL,"DE, one-vs-rest",5,,FAM181B
+CHOL,"DE, one-vs-rest",6,,IVL
+CHOL,"DE, one-vs-rest",7,,CALML5
+CHOL,"DE, one-vs-rest",8,,SFTPB
+CHOL,up genes only,1,ELMO3 + PRSS16 + GAL3ST1 + ONECUT1,
+CHOL,up genes only,2,SH2D3A + MKKS + SAT2,
+CHOL,"minimum AUC, same size",1,SH2D3A + MKKS,PLP1 + OSR2
+CHOL,"minimum AUC, same size",2,KRT7 + EPS8L3,TNS4 + FGFBP1
+CHOL,no certification,1,USH1C + ONECUT1,CYP17A1 + OSR2
+CHOL,no certification,2,SH2D3A + MKKS,PRAC1 + ZBTB7C
+CHOL,no certification,3,SPINT1 + TM4SF4,KANK4
+CHOL,no certification,4,LAD1 + EPS8L3,ERN2 + VSNL1
+CHOL,no certification,5,KRTCAP3 + ASGR2,GALK1 + NR1I3
+CHOL,no certification,6,GAL3ST1 + MPZL3,BAG2 + SLC22A11
+CHOL,no certification,7,GMNN,STIMATE
+CHOL,no certification,8,CRB3,PIP5K1B + CXCL17
+CHOL,"our pipeline, others pooled",1,ITIH1 + CRP,EMX2 + CXCL17
+CHOL,"our pipeline, others pooled",2,APOB + BTG1,PRIMA1
+CHOL,"our pipeline, others pooled",3,GC + ASGR2,TCEAL5
+CHOL,"our pipeline, others pooled",4,CYP2C8 + C8G,SIX1 + LRP4
+CHOL,"our pipeline, others pooled",5,ARRDC2 + ONECUT1,HCAR1
+CHOL,"our pipeline, others pooled",6,HHEX,MUC15
+CHOL,"our pipeline, others pooled",7,ALB + TM4SF4,B3GNT6
+CHOL,"our pipeline, others pooled",8,APOH,SCNN1G
+COAD,k-TSP (own search),1,GPA33,GAMT
+COAD,k-TSP (own search),2,CDX1,CERS4
+COAD,k-TSP (own search),3,GUCY2C,CIART
+COAD,k-TSP (own search),4,MEP1A,HOMER2
+COAD,k-TSP (own search),5,CDX2,TUSC3
+COAD,k-TSP (own search),6,BNIP5,LDOC1
+COAD,k-TSP (own search),7,MYO1A,ST3GAL6
+COAD,k-TSP (own search),8,CDH17,EFHD1
+COAD,"DE, one-vs-rest",1,LGALS4,
+COAD,"DE, one-vs-rest",2,MUC13,
+COAD,"DE, one-vs-rest",3,CDX1,
+COAD,"DE, one-vs-rest",4,EPS8L3,
+COAD,"DE, one-vs-rest",5,CEACAM5,
+COAD,"DE, one-vs-rest",6,CDH17,
+COAD,"DE, one-vs-rest",7,CLRN3,
+COAD,"DE, one-vs-rest",8,TSPAN8,
+COAD,no certification,1,NXPE1 + TRABD2A,PRAC1 + RIPPLY3
+COAD,no certification,2,TSPAN8 + DRD5,CPNE4
+COAD,no certification,3,HOXA9 + CEACAM5,SYNE4
+COAD,no certification,4,EXOSC7 + HOXD3,SYNGR1 + TCEA2
+COAD,no certification,5,GPR35,MAP7D2
+COAD,no certification,6,GUCY2C + FOXD1,RGS5 + OSMR
+COAD,no certification,7,GPA33 + OOEP,WNT5B
+COAD,no certification,8,CDH17,HPN
+COAD,"our pipeline, others pooled",1,CDX1 + GPA33,HOMER2 + GCNT2
+COAD,"our pipeline, others pooled",2,NOX1 + KRT20,UPK1B + CYP4B1
+COAD,"our pipeline, others pooled",3,GPR35,CFAP221
+COAD,"our pipeline, others pooled",4,CDX2,FBXO27
+COAD,"our pipeline, others pooled",5,HNF4A + LGALS4,CLU
+COAD,"our pipeline, others pooled",6,BCL2L14,SUSD4
+DLBC,final method,1,IL21R + IL4I1,LAPTM4B + UPK3B
+DLBC,final method,2,LILRB4 + PAX5,PLPPR2 + FLT3
+DLBC,final method,3,POU2AF1 + SPIB,GATA6 + SERPINA5
+DLBC,final method,4,CD40,EPB41L1
+DLBC,final method,5,HCLS1,ITIH2
+DLBC,final method,6,BTK,TESMIN
+DLBC,final method,7,CORO1A,KRTCAP3
+DLBC,final method,8,PSMB10,POMGNT2
+DLBC,"DE, against every type",1,MS4A1,
+DLBC,"DE, against every type",2,CD19,
+DLBC,"DE, against every type",3,SPIB,
+DLBC,"DE, against every type",4,CD79B,
+DLBC,"DE, against every type",5,RGS13,
+DLBC,"DE, against every type",6,CD79A,
+DLBC,"DE, against every type",7,PLA2G2D,
+DLBC,"DE, against every type",8,VPREB3,
+DLBC,k-TSP (own search),1,LTA,KIAA1522
+DLBC,k-TSP (own search),2,CNR2,EPB41L1
+DLBC,k-TSP (own search),3,PAX5,ERBB3
+DLBC,k-TSP (own search),4,BLK,TACC2
+DLBC,k-TSP (own search),5,SPIB,SH2D4A
+DLBC,k-TSP (own search),6,TLR10,CXADR
+DLBC,k-TSP (own search),7,TESPA1,RAP1GAP
+DLBC,k-TSP (own search),8,CD19,GRTP1
+DLBC,"DE, one-vs-rest",1,,EPN3
+DLBC,"DE, one-vs-rest",2,,FOXQ1
+DLBC,"DE, one-vs-rest",3,,FAM160A1
+DLBC,"DE, one-vs-rest",4,,TMEM184A
+DLBC,"DE, one-vs-rest",5,,ERBB3
+DLBC,"DE, one-vs-rest",6,,TOX3
+DLBC,"DE, one-vs-rest",7,,GPR39
+DLBC,"DE, one-vs-rest",8,,RASSF10
+DLBC,certified single genes,1,CD79B,
+DLBC,certified single genes,2,POU2AF1,
+DLBC,certified single genes,3,BATF,
+DLBC,up genes only,1,IL21R + LILRB4 + PAX5,
+DLBC,up genes only,2,POU2F2 + IL4I1 + ABT1,
+DLBC,up genes only,3,POU2AF1,
+DLBC,up genes only,4,BTK + CHMP4B,
+DLBC,up genes only,5,CORO1A,
+DLBC,up genes only,6,CD79A,
+DLBC,"minimum AUC, same size",1,IL21R + LIMD2,CHRNA3
+DLBC,"minimum AUC, same size",2,IL4I1 + RHOH,POMGNT2
+DLBC,"minimum AUC, same size",3,POU2AF1 + LILRB4,FN3K
+DLBC,"minimum AUC, same size",4,FERMT3,PLPPR2 + ZNF750
+DLBC,"minimum AUC, same size",5,POU2F2 + SNX20,FLT3 + TESMIN
+DLBC,"minimum AUC, same size",6,SP140 + SPIB,TJP3
+DLBC,"minimum AUC, same size",7,CD40,TPD52L1
+DLBC,"minimum AUC, same size",8,CORO1A,PROM2
+DLBC,no certification,1,IL21R + IL4I1,LAPTM4B + UPK3B
+DLBC,no certification,2,LILRB4 + PAX5,PLPPR2 + FLT3
+DLBC,no certification,3,POU2AF1 + SPIB,GATA6 + SERPINA5
+DLBC,no certification,4,CD40,EPB41L1
+DLBC,no certification,5,HCLS1,ITIH2
+DLBC,no certification,6,BTK,TESMIN
+DLBC,no certification,7,CORO1A,KRTCAP3
+DLBC,no certification,8,PSMB10,POMGNT2
+DLBC,"our pipeline, others pooled",1,CD19,ERBB3 + LAPTM4B
+DLBC,"our pipeline, others pooled",2,MS4A1,ESRP1 + RIPK4
+DLBC,"our pipeline, others pooled",3,CD79B,KIAA1522
+DLBC,"our pipeline, others pooled",4,PLA2G2D,TSPAN6
+DLBC,"our pipeline, others pooled",5,CD79A,CXADR
+DLBC,"our pipeline, others pooled",6,PAX5,EPB41L1
+DLBC,"our pipeline, others pooled",7,SPIB,CGN
+DLBC,"our pipeline, others pooled",8,POU2AF1,ARHGEF16
+ESCA,k-TSP (own search),1,ZBTB7A,UBXN6
+ESCA,k-TSP (own search),2,ZFPM1,TMEM42
+ESCA,k-TSP (own search),3,ZNF865,TFPT
+ESCA,k-TSP (own search),4,PLEC,PPIB
+ESCA,k-TSP (own search),5,MAZ,NUDT16L1
+ESCA,k-TSP (own search),6,KLF16,MCRIP1
+ESCA,k-TSP (own search),7,RAB5IF,GPANK1
+ESCA,k-TSP (own search),8,CRLS1,C16orf86
+ESCA,"DE, one-vs-rest",1,,NME5
+ESCA,"DE, one-vs-rest",2,RAB5IF,
+ESCA,"DE, one-vs-rest",3,,PEBP4
+ESCA,"DE, one-vs-rest",4,,ADCYAP1R1
+ESCA,"DE, one-vs-rest",5,ZBTB7A,
+ESCA,"DE, one-vs-rest",6,,THRSP
+ESCA,"DE, one-vs-rest",7,,AQP4
+ESCA,"DE, one-vs-rest",8,,ACSM5
+ESCA,no certification,1,TP63 + TMEM238,PRDX5
+ESCA,no certification,2,RAB5IF + DSC3,CAPG + POLE4
+ESCA,no certification,3,TBX5 + FAM83H,APH1A + PFDN6
+ESCA,no certification,4,FAM83B + ZNF865,CHMP4B + PREB
+ESCA,no certification,5,PRICKLE3 + PLEC,TARBP2 + TWF2
+ESCA,no certification,6,TNS4 + NKX6-1,CCDC12
+ESCA,no certification,7,CEP55 + GJB3,NPM3 + ADPRS
+ESCA,no certification,8,ESRP2 + CDCP1,PIH1D1 + PYM1
+ESCA,"our pipeline, others pooled",1,FAM83B + ZFPM1,TMED9 + HLA-G
+ESCA,"our pipeline, others pooled",2,MAZ + TWF1,NUDT16L1
+ESCA,"our pipeline, others pooled",3,SF3A2 + PLEC,UROD + PRDX5
+ESCA,"our pipeline, others pooled",4,PSMD11 + ZNF865,ELP6 + MCRIP1
+ESCA,"our pipeline, others pooled",5,ZBTB7A + ADAT3,HAGH + ATP6V1G2
+ESCA,"our pipeline, others pooled",6,AL135905.2,TMEM178A
+ESCA,"our pipeline, others pooled",7,AP001453.3,PEBP1
+ESCA,"our pipeline, others pooled",8,ITGB4,SIL1
+GBM,final method,1,BLOC1S1 + SCRG1,FBXW4 + NET1
+GBM,final method,2,MSR1 + ANXA2,B4GALT1
+GBM,final method,3,IGFBP2 + FCGBP,TTC22 + LTBR
+GBM,final method,4,SPAG4 + SPINK8,TMEM109 + LAD1
+GBM,final method,5,NOX4 + CHI3L1,ANXA11 + PWWP2B
+GBM,"DE, against every type",1,CHI3L1,
+GBM,"DE, against every type",2,C21orf62,
+GBM,"DE, against every type",3,SPOCD1,
+GBM,"DE, against every type",4,SLN,
+GBM,"DE, against every type",5,FABP7,
+GBM,"DE, against every type",6,CHRNA9,
+GBM,"DE, against every type",7,PSRC1,
+GBM,"DE, against every type",8,CA3,
+GBM,k-TSP (own search),1,FAM181A,EPCAM
+GBM,k-TSP (own search),2,GFAP,LSR
+GBM,k-TSP (own search),3,HEPACAM,LLGL2
+GBM,k-TSP (own search),4,RFX4,SH2D3A
+GBM,k-TSP (own search),5,SPINK8,BSPRY
+GBM,k-TSP (own search),6,NCAN,TMEM30B
+GBM,k-TSP (own search),7,PURG,PROSER2
+GBM,k-TSP (own search),8,PMP2,FAM83H
+GBM,"DE, one-vs-rest",1,,AP1M2
+GBM,"DE, one-vs-rest",2,,LAD1
+GBM,"DE, one-vs-rest",3,,CRB3
+GBM,"DE, one-vs-rest",4,,TTC22
+GBM,"DE, one-vs-rest",5,,EVPL
+GBM,"DE, one-vs-rest",6,,C1orf210
+GBM,"DE, one-vs-rest",7,,C6orf132
+GBM,"DE, one-vs-rest",8,,ESRP1
+GBM,up genes only,1,SPAG4 + BLOC1S1 + HEPACAM,
+GBM,"minimum AUC, same size",1,MSR1 + BLOC1S1,STXBP2 + GATA6
+GBM,"minimum AUC, same size",2,SPINK8 + FCGBP,FBXW4 + NET1
+GBM,"minimum AUC, same size",3,SPAG4 + CHI3L2,NFKB2 + ANXA11
+GBM,"minimum AUC, same size",4,IGFBP2 + CHI3L1,LSR
+GBM,"minimum AUC, same size",5,DPYD + CLEC5A,RAB27A + B4GALT1
+GBM,no certification,1,BLOC1S1 + SCRG1,FBXW4 + NET1
+GBM,no certification,2,MSR1 + ANXA2,B4GALT1
+GBM,no certification,3,IGFBP2 + FCGBP,TTC22 + LTBR
+GBM,no certification,4,SPAG4 + SPINK8,TMEM109 + LAD1
+GBM,no certification,5,NOX4 + CHI3L1,ANXA11 + PWWP2B
+GBM,no certification,6,CHI3L2 + CLEC5A,STXBP2
+GBM,no certification,7,HEPACAM,SLCO1A2 + SCD
+GBM,no certification,8,GPM6A + DPYD,ELFN2
+GBM,"our pipeline, others pooled",1,GFAP + SPINK8,ANXA3 + MAL2
+GBM,"our pipeline, others pooled",2,FAM181A,EPCAM + AP1M2
+GBM,"our pipeline, others pooled",3,PSRC1 + AQP4,IRF6 + KRTCAP3
+GBM,"our pipeline, others pooled",4,C21orf62,TTC22
+GBM,"our pipeline, others pooled",5,RFX4 + CNN3,LLGL2 + SOWAHB
+GBM,"our pipeline, others pooled",6,NR2E1 + HEPACAM,CDH1 + FAM83H
+GBM,"our pipeline, others pooled",7,KLHDC8A,BSPRY
+GBM,"our pipeline, others pooled",8,SLC1A3,KRT14
+HNSC,final method,1,F2RL2 + KRT14,TBX5 + NDUFB8
+HNSC,"DE, against every type",1,KRT14,
+HNSC,"DE, against every type",2,SBSN,
+HNSC,"DE, against every type",3,SPRR2G,
+HNSC,"DE, against every type",4,KRTDAP,
+HNSC,"DE, against every type",5,KRT1,
+HNSC,"DE, against every type",6,KRT16,
+HNSC,"DE, against every type",7,SPRR2A,
+HNSC,"DE, against every type",8,LCE3A,
+HNSC,k-TSP (own search),1,GBP6,HNMT
+HNSC,k-TSP (own search),2,CERS3,RBPMS2
+HNSC,k-TSP (own search),3,SERPINB13,FMO5
+HNSC,k-TSP (own search),4,CALML3,ZMYND12
+HNSC,k-TSP (own search),5,DSG3,DDAH1
+HNSC,k-TSP (own search),6,IL36G,NOSTRIN
+HNSC,k-TSP (own search),7,FAT2,FN3K
+HNSC,k-TSP (own search),8,TMPRSS11D,C16orf89
+HNSC,"DE, one-vs-rest",1,KRT5,
+HNSC,"DE, one-vs-rest",2,GJB5,
+HNSC,"DE, one-vs-rest",3,PKP1,
+HNSC,"DE, one-vs-rest",4,DSG3,
+HNSC,"DE, one-vs-rest",5,S100A2,
+HNSC,"DE, one-vs-rest",6,DSC3,
+HNSC,"DE, one-vs-rest",7,SFN,
+HNSC,"DE, one-vs-rest",8,TP63,
+HNSC,"minimum AUC, same size",1,CKM + KRT14,KLHL35 + PDXP
+HNSC,no certification,1,F2RL2 + KRT14,TBX5 + NDUFB8
+HNSC,no certification,2,SCARA5 + KRT16,SHROOM1
+HNSC,no certification,3,SFN,TMEM238 + SMIM22
+HNSC,no certification,4,COL17A1 + LHX8,TMEM230 + TXNDC5
+HNSC,no certification,5,CKM + KRT5,CDK2 + HOXA4
+HNSC,no certification,6,SPRR2G + HSPB3,LMO3 + HOXB13
+HNSC,no certification,7,IL36RN + TENM2,RAB5IF
+HNSC,no certification,8,PLIN3 + GJB5,PXMP2
+HNSC,"our pipeline, others pooled",1,SPHK1 + KRT5,ZMYND12 + PRSS2
+HNSC,"our pipeline, others pooled",2,FOXE1 + KRT14,QPRT + ACOX2
+HNSC,"our pipeline, others pooled",3,GJB5,RGN + GOLT1A
+HNSC,"our pipeline, others pooled",4,PKP1 + XG,HNF1B
+HNSC,"our pipeline, others pooled",5,TYMP + CERS3,TCF21
+HNSC,"our pipeline, others pooled",6,FST + SFN,RAB17 + KCNK3
+HNSC,"our pipeline, others pooled",7,TP53AIP1 + BNC1,C16orf89 + RBPMS2
+HNSC,"our pipeline, others pooled",8,FAT2 + FAM83G,STRADB + SEMA4G
+KICH,final method,1,ATP6V0D2 + BSND,MYOM3 + CDCA7
+KICH,final method,2,TMEM213,SLC34A2 + ANPEP
+KICH,final method,3,PVALB + RHCG,WDR54 + CRABP2
+KICH,final method,4,ATP6V0A4,CA9 + NBL1
+KICH,final method,5,CLDN8,SYTL1
+KICH,final method,6,HSD11B2,CYP2J2
+KICH,final method,7,TMEM72,ABCC3
+KICH,"DE, against every type",1,PVALB,
+KICH,"DE, against every type",2,ATP6V0D2,
+KICH,"DE, against every type",3,TMEM213,
+KICH,"DE, against every type",4,ATP6V1G3,
+KICH,"DE, against every type",5,ATP6V0A4,
+KICH,"DE, against every type",6,FOXI1,
+KICH,"DE, against every type",7,BSND,
+KICH,"DE, against every type",8,TRIM50,
+KICH,k-TSP (own search),1,BSND,NGEF
+KICH,k-TSP (own search),2,KLK15,ELAPOR1
+KICH,k-TSP (own search),3,CR1L,FGFR3
+KICH,k-TSP (own search),4,ATP6V1G3,CGREF1
+KICH,k-TSP (own search),5,ST8SIA5,NSG1
+KICH,k-TSP (own search),6,RHBG,RAPGEFL1
+KICH,k-TSP (own search),7,TMEM213,CP
+KICH,k-TSP (own search),8,SLC4A1,FOXF2
+KICH,"DE, one-vs-rest",1,,FOXF2
+KICH,"DE, one-vs-rest",2,,ELAPOR1
+KICH,"DE, one-vs-rest",3,,BLACAT1
+KICH,"DE, one-vs-rest",4,,WNK2
+KICH,"DE, one-vs-rest",5,,FOXA1
+KICH,"DE, one-vs-rest",6,,CYP2J2
+KICH,"DE, one-vs-rest",7,,KRT15
+KICH,"DE, one-vs-rest",8,,CEACAM6
+KICH,certified single genes,1,ATP6V0A4,
+KICH,certified single genes,2,ATP6V0D2,
+KICH,certified single genes,3,BSND,
+KICH,certified single genes,4,TMEM213,
+KICH,certified single genes,5,PVALB,
+KICH,up genes only,1,PVALB + RHCG + ATP6V0D2,
+KICH,up genes only,2,NR0B2 + INPP5J + TMEM213,
+KICH,up genes only,3,BSND,
+KICH,up genes only,4,ATP6V0A4,
+KICH,up genes only,5,HSD11B2,
+KICH,"minimum AUC, same size",1,PVALB + ATP6V0D2,MAPK15
+KICH,"minimum AUC, same size",2,TMEM213,SLC34A2 + SLC16A9
+KICH,"minimum AUC, same size",3,BSND,MLC1
+KICH,"minimum AUC, same size",4,ATP6V0A4,PNMA2
+KICH,"minimum AUC, same size",5,RHCG + PLA2G4F,FERMT1
+KICH,"minimum AUC, same size",6,CLDN8,SYTL1
+KICH,"minimum AUC, same size",7,HSD11B2,CYP2J2
+KICH,no certification,1,ATP6V0D2 + BSND,MYOM3 + CDCA7
+KICH,no certification,2,TMEM213,SLC34A2 + ANPEP
+KICH,no certification,3,PVALB + RHCG,WDR54 + CRABP2
+KICH,no certification,4,ATP6V0A4,CA9 + NBL1
+KICH,no certification,5,CLDN8,SYTL1
+KICH,no certification,6,HSD11B2,CYP2J2
+KICH,no certification,7,TMEM72,ABCC3
+KICH,"our pipeline, others pooled",1,PVALB + ATP6V0D2,ELAPOR1 + GPR153
+KICH,"our pipeline, others pooled",2,RHCG + TMEM213,CP + PKP1
+KICH,"our pipeline, others pooled",3,ATP6V1G3,CGREF1
+KICH,"our pipeline, others pooled",4,KLK1,AGR2 + CDCA7
+KICH,"our pipeline, others pooled",5,ATP6V0A4,KCNN4
+KIRC,final method,1,ENPP3 + NDUFA4L2,RUNDC3A + PLK1
+KIRC,final method,2,STC2 + SLC28A1,REEP6 + APEH
+KIRC,final method,3,EGLN3 + SLC6A3,CDH3 + MFSD3
+KIRC,final method,4,ENPEP + C4orf47,UQCRC1
+KIRC,final method,5,GAL3ST1 + ADGRL4,RANGAP1 + CC2D1A
+KIRC,final method,6,COL23A1 + PLVAP,EPB41L4B + NDUFS8
+KIRC,final method,7,CLRN3 + MYOCOS,LCN2 + TLCD1
+KIRC,final method,8,SLC6A13 + HILPDA,CHL1 + PCYT2
+KIRC,"DE, against every type",1,ENPP3,
+KIRC,"DE, against every type",2,SLC6A3,
+KIRC,"DE, against every type",3,ANGPTL4,
+KIRC,"DE, against every type",4,SLC5A12,
+KIRC,"DE, against every type",5,ESM1,
+KIRC,"DE, against every type",6,NDUFA4L2,
+KIRC,"DE, against every type",7,ENPEP,
+KIRC,"DE, against every type",8,EGLN3,
+KIRC,k-TSP (own search),1,CCDC198,REEP6
+KIRC,k-TSP (own search),2,FXYD2,TEDC2
+KIRC,k-TSP (own search),3,CDH16,ABHD17C
+KIRC,k-TSP (own search),4,ENPEP,FASN
+KIRC,k-TSP (own search),5,SEC14L6,HES6
+KIRC,k-TSP (own search),6,SLC22A2,ARHGEF4
+KIRC,k-TSP (own search),7,PAX2,TONSL
+KIRC,k-TSP (own search),8,SLC17A3,VSNL1
+KIRC,"DE, one-vs-rest",1,,IGSF9
+KIRC,"DE, one-vs-rest",2,,RBBP8NL
+KIRC,"DE, one-vs-rest",3,CCDC198,
+KIRC,"DE, one-vs-rest",4,POU3F3,
+KIRC,"DE, one-vs-rest",5,,CXCL17
+KIRC,"DE, one-vs-rest",6,,ALDH3B2
+KIRC,"DE, one-vs-rest",7,CDH16,
+KIRC,"DE, one-vs-rest",8,,CEACAM6
+KIRC,certified single genes,1,SLC6A3,
+KIRC,certified single genes,2,ENPP3,
+KIRC,up genes only,1,SLC6A3 + ENPP3 + GALNT14 + NDUFA4L2,
+KIRC,up genes only,2,ANGPT2 + STC2 + SLC28A1,
+KIRC,up genes only,3,P3H2 + FHL5 + MYOCOS,
+KIRC,up genes only,4,GAL3ST1 + DLL4 + HILPDA + ARHGEF15,
+KIRC,up genes only,5,EGLN3 + DPYS,
+KIRC,up genes only,6,BARX2 + BHMT2,
+KIRC,up genes only,7,COL5A3 + SLC22A2,
+KIRC,up genes only,8,NAT8 + OR51E1,
+KIRC,"minimum AUC, same size",1,ENPP3 + NDUFA4L2,PCBP4 + OLFM2
+KIRC,"minimum AUC, same size",2,CA12 + SLC28A1,TJP3 + CCDC51
+KIRC,"minimum AUC, same size",3,CUBN + EGLN3,CHL1 + CCNO
+KIRC,"minimum AUC, same size",4,HILPDA + SLC6A3,IGSF9 + AGFG2
+KIRC,"minimum AUC, same size",5,GAL3ST1 + ADGRL4,RANGAP1 + CC2D1A
+KIRC,"minimum AUC, same size",6,ENPEP + MYOCOS,APEH + PCYT2
+KIRC,"minimum AUC, same size",7,COL23A1 + PLVAP,EPB41L4B + NDUFS8
+KIRC,"minimum AUC, same size",8,CLRN3,LCN2
+KIRC,no certification,1,ENPP3 + NDUFA4L2,RUNDC3A + PLK1
+KIRC,no certification,2,STC2 + SLC28A1,REEP6 + APEH
+KIRC,no certification,3,EGLN3 + SLC6A3,CDH3 + MFSD3
+KIRC,no certification,4,ENPEP + C4orf47,UQCRC1
+KIRC,no certification,5,GAL3ST1 + ADGRL4,RANGAP1 + CC2D1A
+KIRC,no certification,6,COL23A1 + PLVAP,EPB41L4B + NDUFS8
+KIRC,no certification,7,CLRN3 + MYOCOS,LCN2 + TLCD1
+KIRC,no certification,8,SLC6A13 + HILPDA,CHL1 + PCYT2
+KIRC,"our pipeline, others pooled",1,ESM1 + CDH16,EPB41L4B + CNKSR1
+KIRC,"our pipeline, others pooled",2,CA12 + GALNT14,GGCT + IGSF9
+KIRC,"our pipeline, others pooled",3,CCDC198 + SLC28A1,PRSS22 + REEP6
+KIRC,"our pipeline, others pooled",4,FXYD2 + ENPEP,GAL + HES6
+KIRC,"our pipeline, others pooled",5,SLC22A2,ARHGEF4 + NOTUM
+KIRC,"our pipeline, others pooled",6,PPP1R3C + POU3F3,ENHO
+KIRC,"our pipeline, others pooled",7,SEC14L6,FNDC10
+KIRC,"our pipeline, others pooled",8,SPAG4,TEDC2
+KIRP,final method,1,LRRN4 + KCP,IGSF9 + PCDH17
+KIRP,final method,2,CRYAB + SLC17A1,SLC6A3 + CSPG4
+KIRP,final method,3,NR1H4 + HNF1B,APOB + PLVAP
+KIRP,final method,4,PAX8 + SDSL,LMO3 + RBBP8NL
+KIRP,final method,5,IMPA2 + HOGA1,SLC43A1 + NDUFA4L2
+KIRP,final method,6,CCDC198 + SMTNL2,CLEC1A
+KIRP,final method,7,KCNJ16 + TMEM252,ADGRL4 + GPR4
+KIRP,final method,8,WWC1 + TMEM139,COL5A3 + TP53I11
+KIRP,"DE, against every type",1,TFPI2,
+KIRP,"DE, against every type",2,KCP,
+KIRP,"DE, against every type",3,TMEM252,
+KIRP,"DE, against every type",4,PTH1R,
+KIRP,"DE, against every type",5,MYL3,
+KIRP,"DE, against every type",6,CYS1,
+KIRP,"DE, against every type",7,FLRT3,
+KIRP,"DE, against every type",8,TPK1,
+KIRP,k-TSP (own search),1,CCDC198,LDLR
+KIRP,k-TSP (own search),2,SLC17A1,HSD17B6
+KIRP,k-TSP (own search),3,PKHD1,NCAPG
+KIRP,k-TSP (own search),4,KCP,EPHB3
+KIRP,k-TSP (own search),5,FXYD2,COL5A3
+KIRP,k-TSP (own search),6,ENAM,DEPDC1
+KIRP,k-TSP (own search),7,HAVCR1,DLGAP5
+KIRP,k-TSP (own search),8,CDH16,HTRA3
+KIRP,"DE, one-vs-rest",1,HNF1B,
+KIRP,"DE, one-vs-rest",2,,PCSK9
+KIRP,"DE, one-vs-rest",3,CCDC198,
+KIRP,"DE, one-vs-rest",4,PAX8,
+KIRP,"DE, one-vs-rest",5,KCNJ16,
+KIRP,"DE, one-vs-rest",6,,CACNG4
+KIRP,"DE, one-vs-rest",7,,MYB
+KIRP,"DE, one-vs-rest",8,POU3F3,
+KIRP,up genes only,1,CRYAB + KCP + SDSL + GRB7,
+KIRP,up genes only,2,CHL1 + IGFBP6 + HOGA1 + HNF1B,
+KIRP,up genes only,3,CADM4 + TPD52L1 + ABHD14B + SLC17A1,
+KIRP,up genes only,4,NR1H4 + CNTN6 + BDH1 + SMTNL2,
+KIRP,up genes only,5,PAX8 + LRRN4 + WSCD1 + PCYT2,
+KIRP,up genes only,6,GLYAT + CTXN1,
+KIRP,up genes only,7,NDUFS8 + TMEM252 + C6orf136,
+KIRP,up genes only,8,GSS + SH3GL2 + PIGR + SLITRK4,
+KIRP,"minimum AUC, same size",1,LRRN4 + KCP,IGSF9 + PCDH17
+KIRP,"minimum AUC, same size",2,SLC17A1 + HNF1B,ALB + NDUFA4L2
+KIRP,"minimum AUC, same size",3,CRYAB + TMEM252,APLN + CSPG4
+KIRP,"minimum AUC, same size",4,CCDC198 + IMPA2,HSD11B2 + APOLD1
+KIRP,"minimum AUC, same size",5,PAX8 + SDSL,LMO3 + RBBP8NL
+KIRP,"minimum AUC, same size",6,HAVCR1 + CDH16,DLL4 + SLC6A3
+KIRP,"minimum AUC, same size",7,HOXC10 + HOGA1,BCL6B + C2orf72
+KIRP,"minimum AUC, same size",8,IGFBP6 + TMEM139,PGF + EMP2
+KIRP,no certification,1,LRRN4 + KCP,IGSF9 + PCDH17
+KIRP,no certification,2,CRYAB + SLC17A1,SLC6A3 + CSPG4
+KIRP,no certification,3,NR1H4 + HNF1B,APOB + PLVAP
+KIRP,no certification,4,PAX8 + SDSL,LMO3 + RBBP8NL
+KIRP,no certification,5,IMPA2 + HOGA1,SLC43A1 + NDUFA4L2
+KIRP,no certification,6,CCDC198 + SMTNL2,CLEC1A
+KIRP,no certification,7,KCNJ16 + TMEM252,ADGRL4 + GPR4
+KIRP,no certification,8,WWC1 + TMEM139,COL5A3 + TP53I11
+KIRP,"our pipeline, others pooled",1,SCIN + TRABD2B,COL5A3 + LDLR
+KIRP,"our pipeline, others pooled",2,SPP1 + HNF1B,GFOD1 + HTRA3
+KIRP,"our pipeline, others pooled",3,CDH16 + CYS1,LRRC10B
+KIRP,"our pipeline, others pooled",4,SPX + KCNJ16,KLHDC8A
+KIRP,"our pipeline, others pooled",5,CCDC198 + TINAGL1,MN1
+KIRP,"our pipeline, others pooled",6,KCP + MMP7,MDFI + EPHB3
+KIRP,"our pipeline, others pooled",7,LRRN4 + POU3F3,PRRX1
+KIRP,"our pipeline, others pooled",8,ENAM + PDZK1,COL10A1 + FST
+LAML,final method,1,MPO + RNASE2,CNN3 + APOE
+LAML,final method,2,AZU1,HTRA1
+LAML,final method,3,PRSS57,CTTN + PLEK2
+LAML,final method,4,FLT3,ID3
+LAML,final method,5,RNASE3,NES
+LAML,final method,6,CSF3R,C3
+LAML,final method,7,NFE2,FKBP10
+LAML,final method,8,ATP8B4,PLS3
+LAML,"DE, against every type",1,MPO,
+LAML,"DE, against every type",2,AZU1,
+LAML,"DE, against every type",3,PRSS57,
+LAML,"DE, against every type",4,PRTN3,
+LAML,"DE, against every type",5,FLT3,
+LAML,"DE, against every type",6,ELANE,
+LAML,"DE, against every type",7,RAB44,
+LAML,"DE, against every type",8,MS4A3,
+LAML,k-TSP (own search),1,SUPT4H1,TMEM54
+LAML,k-TSP (own search),2,PEAK3,BCAR1
+LAML,k-TSP (own search),3,RAB44,PFN2
+LAML,k-TSP (own search),4,RBM34,NES
+LAML,k-TSP (own search),5,PRSS57,CPE
+LAML,k-TSP (own search),6,SLC22A16,TCIM
+LAML,k-TSP (own search),7,RXFP4,PCDH1
+LAML,k-TSP (own search),8,ATP8B4,CCN1
+LAML,"DE, one-vs-rest",1,,CX3CL1
+LAML,"DE, one-vs-rest",2,,TMEM54
+LAML,"DE, one-vs-rest",3,,ERBB3
+LAML,"DE, one-vs-rest",4,,CAP2
+LAML,"DE, one-vs-rest",5,,DKK3
+LAML,"DE, one-vs-rest",6,,HSPB8
+LAML,"DE, one-vs-rest",7,,MAL2
+LAML,"DE, one-vs-rest",8,,SOX9
+LAML,certified single genes,1,,BCAR1
+LAML,certified single genes,2,RAB44,
+LAML,certified single genes,3,,RAMP2
+LAML,certified single genes,4,PRAM1,
+LAML,certified single genes,5,,HTRA1
+LAML,certified single genes,6,FLT3,
+LAML,certified single genes,7,NFE2,
+LAML,certified single genes,8,RGS18,
+LAML,up genes only,1,MPO + RNASE2 + PRSS57,
+LAML,up genes only,2,RAB44,
+LAML,up genes only,3,PRAM1,
+LAML,up genes only,4,KCNJ13 + NFE2,
+LAML,up genes only,5,FLT3,
+LAML,up genes only,6,CSF3R,
+LAML,up genes only,7,SPN,
+LAML,up genes only,8,AZU1,
+LAML,"minimum AUC, same size",1,RNASE3,HTRA1
+LAML,"minimum AUC, same size",2,PRSS57,CTTN
+LAML,"minimum AUC, same size",3,FLT3,CNN3
+LAML,"minimum AUC, same size",4,PRAM1,ID3
+LAML,"minimum AUC, same size",5,NFE2,FKBP10
+LAML,"minimum AUC, same size",6,RAB44,TMEM54
+LAML,"minimum AUC, same size",7,CSF3R,CCN1
+LAML,"minimum AUC, same size",8,MPO + ATP8B4,PLS3
+LAML,no certification,1,MPO + RNASE2,CNN3 + APOE
+LAML,no certification,2,AZU1,HTRA1
+LAML,no certification,3,PRSS57,CTTN + PLEK2
+LAML,no certification,4,FLT3,ID3
+LAML,no certification,5,RNASE3,NES
+LAML,no certification,6,CSF3R,C3
+LAML,no certification,7,NFE2,FKBP10
+LAML,no certification,8,ATP8B4,PLS3
+LAML,"our pipeline, others pooled",1,MPO,PERP + NES
+LAML,"our pipeline, others pooled",2,PRSS57,TMEM54 + CAMK2N1
+LAML,"our pipeline, others pooled",3,FLT3,CCN1
+LAML,"our pipeline, others pooled",4,RNASE2,CPE
+LAML,"our pipeline, others pooled",5,RAB44,BCAR1
+LGG,final method,1,CACNG7 + OLIG1,CDC20 + BLOC1S1
+LGG,final method,2,APC2 + ATP1B2,COL5A2 + CLIC1
+LGG,final method,3,KCNJ9 + POU3F3,NOX4
+LGG,final method,4,NET1 + LINC00634,KDELR3 + TMEM238
+LGG,final method,5,SLCO1A2 + ELAVL3,SPAG4 + HOXC9
+LGG,final method,6,KCNJ10,RAB42
+LGG,final method,7,SCD + OLIG2,COL3A1 + CLEC5A
+LGG,final method,8,POU3F2 + RTP5,MMP9 + MYBL2
+LGG,"DE, against every type",1,SMOC1,
+LGG,"DE, against every type",2,TNR,
+LGG,"DE, against every type",3,ZDHHC22,
+LGG,"DE, against every type",4,SHD,
+LGG,"DE, against every type",5,GPR17,
+LGG,"DE, against every type",6,SH3GL2,
+LGG,"DE, against every type",7,GALNT13,
+LGG,"DE, against every type",8,DLL3,
+LGG,k-TSP (own search),1,AMER2,PERP
+LGG,k-TSP (own search),2,SOX21,SPINT1
+LGG,k-TSP (own search),3,RFX4,FAM83H
+LGG,k-TSP (own search),4,GFAP,SDC1
+LGG,k-TSP (own search),5,POU3F2,KDELR3
+LGG,k-TSP (own search),6,CDH20,BAIAP2L1
+LGG,k-TSP (own search),7,NCAN,COL6A3
+LGG,k-TSP (own search),8,HEPACAM,LLGL2
+LGG,"DE, one-vs-rest",1,GPM6A,
+LGG,"DE, one-vs-rest",2,CACNG7,
+LGG,"DE, one-vs-rest",3,,BAIAP2L1
+LGG,"DE, one-vs-rest",4,CTNND2,
+LGG,"DE, one-vs-rest",5,,ESRP2
+LGG,"DE, one-vs-rest",6,ATP1B2,
+LGG,"DE, one-vs-rest",7,DNER,
+LGG,"DE, one-vs-rest",8,PMP2,
+LGG,certified single genes,1,ENHO,
+LGG,certified single genes,2,SOX8,
+LGG,certified single genes,3,OMG,
+LGG,certified single genes,4,MAPT,
+LGG,certified single genes,5,GALNT13,
+LGG,certified single genes,6,OLIG2,
+LGG,up genes only,1,SCD + APC2 + NET1,
+LGG,up genes only,2,CDH20 + LINC00634,
+LGG,up genes only,3,SLCO1A2 + SCG3 + SOX2 + SLC22A6,
+LGG,up genes only,4,FBXW4 + DNAJC12 + KCNIP3 + NPAS3,
+LGG,up genes only,5,KCNJ10 + NOG + ADARB2,
+LGG,up genes only,6,SLC6A1 + IFITM10,
+LGG,up genes only,7,GNAO1 + GRIA2 + GABRG1,
+LGG,up genes only,8,CRTAC1 + SLC1A2 + OLIG2,
+LGG,"minimum AUC, same size",1,ATP1B2 + NET1,KDELR3 + PLEK2
+LGG,"minimum AUC, same size",2,APC2 + POU3F3,NOX4 + BLOC1S1
+LGG,"minimum AUC, same size",3,KCNJ10 + ELAVL3,RAB42
+LGG,"minimum AUC, same size",4,CACNG7,CCNB1 + EXOC3L2
+LGG,"minimum AUC, same size",5,GNAO1,SLC10A3 + FAM162B
+LGG,"minimum AUC, same size",6,NCAM1 + LINC00634,SPAG4
+LGG,"minimum AUC, same size",7,CTNND2,HOXC9 + CLEC5A
+LGG,"minimum AUC, same size",8,OLIG2,MMP9 + CDC20
+LGG,no certification,1,CACNG7 + OLIG1,CDC20 + BLOC1S1
+LGG,no certification,2,APC2 + ATP1B2,COL5A2 + CLIC1
+LGG,no certification,3,KCNJ9 + POU3F3,NOX4
+LGG,no certification,4,NET1 + LINC00634,KDELR3 + TMEM238
+LGG,no certification,5,SLCO1A2 + ELAVL3,SPAG4 + HOXC9
+LGG,no certification,6,KCNJ10,RAB42
+LGG,no certification,7,SCD + OLIG2,COL3A1 + CLEC5A
+LGG,no certification,8,POU3F2 + RTP5,MMP9 + MYBL2
+LGG,"our pipeline, others pooled",1,GFAP,TES + COL15A1
+LGG,"our pipeline, others pooled",2,GPM6A,COL6A3
+LGG,"our pipeline, others pooled",3,AQP4,CLDN4
+LGG,"our pipeline, others pooled",4,PMP2,KDELR3 + RORC
+LGG,"our pipeline, others pooled",5,BCAN,MLPH
+LGG,"our pipeline, others pooled",6,NCAN,BAIAP2L1
+LGG,"our pipeline, others pooled",7,OLIG2,CEACAM1
+LIHC,final method,1,GC + ITIH3,ADGRG1
+LIHC,final method,2,ITIH1 + APOB,CEACAM6 + MAPK13
+LIHC,final method,3,ALB + FGA,SPINT1 + SPINT2
+LIHC,final method,4,BAG2 + F2,FAM83E + TMED3
+LIHC,final method,5,AMBP + GALK1,PRSS16
+LIHC,final method,6,ASGR1,KRTCAP3 + RDH13
+LIHC,final method,7,ITIH2,TOR4A
+LIHC,final method,8,MTTP + FGG,GPRC5A + CCND2
+LIHC,"DE, against every type",1,APOA2,
+LIHC,"DE, against every type",2,APOC3,
+LIHC,"DE, against every type",3,SERPINC1,
+LIHC,"DE, against every type",4,AHSG,
+LIHC,"DE, against every type",5,HP,
+LIHC,"DE, against every type",6,KNG1,
+LIHC,"DE, against every type",7,SERPIND1,
+LIHC,"DE, against every type",8,AGXT,
+LIHC,k-TSP (own search),1,CFHR2,NSG1
+LIHC,k-TSP (own search),2,C8B,GALNT3
+LIHC,k-TSP (own search),3,ITIH1,SLC35F2
+LIHC,k-TSP (own search),4,C8A,GALNT7
+LIHC,k-TSP (own search),5,KNG1,PPP1R3D
+LIHC,k-TSP (own search),6,F13B,GRIK5
+LIHC,k-TSP (own search),7,SERPINC1,ZNF185
+LIHC,k-TSP (own search),8,SERPINA10,VILL
+LIHC,"DE, one-vs-rest",1,AMBP,
+LIHC,"DE, one-vs-rest",2,ALB,
+LIHC,"DE, one-vs-rest",3,VTN,
+LIHC,"DE, one-vs-rest",4,GC,
+LIHC,"DE, one-vs-rest",5,RBP4,
+LIHC,"DE, one-vs-rest",6,FGA,
+LIHC,"DE, one-vs-rest",7,APOB,
+LIHC,"DE, one-vs-rest",8,,CDH3
+LIHC,certified single genes,1,F2,
+LIHC,certified single genes,2,ASGR1,
+LIHC,certified single genes,3,ITIH1,
+LIHC,certified single genes,4,SERPIND1,
+LIHC,certified single genes,5,APOB,
+LIHC,certified single genes,6,F13B,
+LIHC,certified single genes,7,ITIH3,
+LIHC,certified single genes,8,AMBP,
+LIHC,up genes only,1,GCAT + ASGR1 + GC + COX7B2,
+LIHC,up genes only,2,AGT + MTTP + SLC43A1,
+LIHC,up genes only,3,ITIH1 + A1CF + C8G + PPP1R3G,
+LIHC,up genes only,4,HAO1 + GALK1 + BAG2 + STIMATE,
+LIHC,up genes only,5,F2,
+LIHC,up genes only,6,CYP17A1 + APOA2 + FGG,
+LIHC,up genes only,7,SERPIND1,
+LIHC,up genes only,8,SORD + ITIH3,
+LIHC,"minimum AUC, same size",1,GCAT + ALB,ELMO3 + NECTIN4
+LIHC,"minimum AUC, same size",2,CYP1A1 + GC,PHKA1 + SPINT1
+LIHC,"minimum AUC, same size",3,ITIH1,CEACAM6 + B3GALT4
+LIHC,"minimum AUC, same size",4,AMBP + COX7B2,PKP3 + MUC1
+LIHC,"minimum AUC, same size",5,C8B,PRSS16
+LIHC,"minimum AUC, same size",6,ITIH3,FAM83E
+LIHC,"minimum AUC, same size",7,ITIH2,ADGRG1
+LIHC,"minimum AUC, same size",8,APOB,KRTCAP3 + CD24
+LIHC,no certification,1,GC + ITIH3,ADGRG1
+LIHC,no certification,2,ITIH1 + APOB,CEACAM6 + MAPK13
+LIHC,no certification,3,ALB + FGA,SPINT1 + SPINT2
+LIHC,no certification,4,BAG2 + F2,FAM83E + TMED3
+LIHC,no certification,5,AMBP + GALK1,PRSS16
+LIHC,no certification,6,ASGR1,KRTCAP3 + RDH13
+LIHC,no certification,7,ITIH2,TOR4A
+LIHC,no certification,8,MTTP + FGG,GPRC5A + CCND2
+LIHC,"our pipeline, others pooled",1,APOA2 + ALB,GALNT7 + MBOAT2
+LIHC,"our pipeline, others pooled",2,APOC3,GALNT3 + MLF1
+LIHC,"our pipeline, others pooled",3,APOH,SLC44A4
+LIHC,"our pipeline, others pooled",4,GC,ITGB6
+LIHC,"our pipeline, others pooled",5,AHSG,VWA2
+LIHC,"our pipeline, others pooled",6,APCS,GALNT12
+LIHC,"our pipeline, others pooled",7,ITIH1,GRAMD2A
+LIHC,"our pipeline, others pooled",8,AGXT,HOXA9
+LUAD,final method,1,ROS1 + NKX2-1,NTRK2 + KRT5
+LUAD,final method,2,PON3 + NAPSA,BNC1
+LUAD,final method,3,SPDEF + SFTPB,DSC3
+LUAD,final method,4,RORC + SFTA2,TRPV6 + HR
+LUAD,final method,5,GGTLC1,SCGB1D2 + DAPL1
+LUAD,final method,6,LPCAT1,S1PR5
+LUAD,"DE, against every type",1,NAPSA,
+LUAD,"DE, against every type",2,SFTPB,
+LUAD,"DE, against every type",3,SFTA2,
+LUAD,"DE, against every type",4,BPIFA1,
+LUAD,"DE, against every type",5,NDNF,
+LUAD,"DE, against every type",6,SCGB3A1,
+LUAD,"DE, against every type",7,GGTLC1,
+LUAD,"DE, against every type",8,LGSN,
+LUAD,k-TSP (own search),1,ROS1,HR
+LUAD,k-TSP (own search),2,NAPSA,CRYAB
+LUAD,k-TSP (own search),3,SCGB3A2,SEMA6A
+LUAD,k-TSP (own search),4,NKX2-1,NSG1
+LUAD,k-TSP (own search),5,SFTPB,LDLRAD3
+LUAD,k-TSP (own search),6,SFTPC,NRXN2
+LUAD,k-TSP (own search),7,GGTLC1,NTRK2
+LUAD,k-TSP (own search),8,SFTPD,SYNGR1
+LUAD,"DE, one-vs-rest",1,SFTPB,
+LUAD,"DE, one-vs-rest",2,SFTA2,
+LUAD,"DE, one-vs-rest",3,NKX2-1,
+LUAD,"DE, one-vs-rest",4,SLC34A2,
+LUAD,"DE, one-vs-rest",5,CEACAM6,
+LUAD,"DE, one-vs-rest",6,NAPSA,
+LUAD,"DE, one-vs-rest",7,,EMX2
+LUAD,"DE, one-vs-rest",8,CXCL17,
+LUAD,up genes only,1,TMC5 + SMPDL3B + NKX2-1 + CGN,
+LUAD,up genes only,2,EPCAM + NAPSA + RORC + STX19,
+LUAD,up genes only,3,PON3 + GNA14 + SFTA2,
+LUAD,up genes only,4,SPDEF + SFTPD + MUC21,
+LUAD,up genes only,5,LMO3 + CEACAM6,
+LUAD,up genes only,6,MAL2 + GGTLC1,
+LUAD,"minimum AUC, same size",1,NKX2-1 + MUC21,DAPL1
+LUAD,"minimum AUC, same size",2,VSTM2L + SFTPB,CLCA2 + NTRK2
+LUAD,"minimum AUC, same size",3,CCNJL + SFTA2,HR + PET100
+LUAD,"minimum AUC, same size",4,PON3 + NAPSA,SALL1 + DSG3
+LUAD,"minimum AUC, same size",5,ROS1,CERS3
+LUAD,"minimum AUC, same size",6,GGTLC1 + MUC1,TRPV6
+LUAD,no certification,1,ROS1 + NKX2-1,NTRK2 + KRT5
+LUAD,no certification,2,PON3 + NAPSA,BNC1
+LUAD,no certification,3,SPDEF + SFTPB,DSC3
+LUAD,no certification,4,RORC + SFTA2,TRPV6 + HR
+LUAD,no certification,5,GGTLC1,SCGB1D2 + DAPL1
+LUAD,no certification,6,LPCAT1,S1PR5
+LUAD,"our pipeline, others pooled",1,SFTPB + SFTA2,PAX8 + NTRK2
+LUAD,"our pipeline, others pooled",2,NAPSA + KPNA7,PAX2 + HR
+LUAD,"our pipeline, others pooled",3,ERRFI1 + NKX2-1,THRSP
+LUAD,"our pipeline, others pooled",4,ROS1 + SCGB3A2,NSG1 + PRIMA1
+LUAD,"our pipeline, others pooled",5,SFTPD,DAPL1
+LUAD,"our pipeline, others pooled",6,SLC22A31,GAL3ST3
+LUSC,final method,1,NTRK2 + SFTPB,ST3GAL5
+LUSC,"DE, against every type",1,NTS,
+LUSC,"DE, against every type",2,SOST,
+LUSC,"DE, against every type",3,MAGEA4,
+LUSC,"DE, against every type",4,ADH7,
+LUSC,"DE, against every type",5,ABCA13,
+LUSC,k-TSP (own search),1,SFTPB,CKMT2
+LUSC,k-TSP (own search),2,SCGB3A2,SORBS2
+LUSC,k-TSP (own search),3,GBP6,ABHD14A
+LUSC,k-TSP (own search),4,TP63,CXXC5
+LUSC,k-TSP (own search),5,SERPINB13,EMX2
+LUSC,k-TSP (own search),6,TBX5,FRMD3
+LUSC,k-TSP (own search),7,CERS3,PYGM
+LUSC,k-TSP (own search),8,ABCA13,FHIT
+LUSC,"DE, one-vs-rest",1,SFN,
+LUSC,"DE, one-vs-rest",2,EGFL6,
+LUSC,"DE, one-vs-rest",3,PERP,
+LUSC,"DE, one-vs-rest",4,,MYRIP
+LUSC,"DE, one-vs-rest",5,TP63,
+LUSC,"DE, one-vs-rest",6,KRT5,
+LUSC,"DE, one-vs-rest",7,SERPINB5,
+LUSC,"DE, one-vs-rest",8,B3GNT5,
+LUSC,up genes only,1,TMEM230 + SFTPB + SOX2 + KRT5,
+LUSC,"minimum AUC, same size",1,DSG3 + SFTPB,MLPH + BDKRB2
+LUSC,no certification,1,NTRK2 + SFTPB,ST3GAL5
+LUSC,no certification,2,TP63 + TBX5,PLEC + PDXP
+LUSC,no certification,3,SFTPD + SPRR2A,BICDL2 + KLK5
+LUSC,no certification,4,TMPRSS4 + SCGB3A2,HNF1B
+LUSC,no certification,5,AQP4 + KRT5,PLIN3 + CLTB
+LUSC,no certification,6,SOX2 + GJA5,ACTL6B + CAVIN3
+LUSC,no certification,7,CLCA2 + SLCO4C1,SLURP1 + ZBTB7A
+LUSC,no certification,8,NECTIN4 + GBP6,CRYBG2 + CYSRT1
+LUSC,"our pipeline, others pooled",1,TP63 + SFTPB,MUC3A + TMEM233
+LUSC,"our pipeline, others pooled",2,TFRC + TBX5,MYRIP + EMX2
+LUSC,"our pipeline, others pooled",3,CD9 + EGFL6,THRSP + SOX17
+LUSC,"our pipeline, others pooled",4,GNGT1 + ABCA13,PDZK1 + DPF3
+LUSC,"our pipeline, others pooled",5,SOX2 + CCL18,SHD + SORBS2
+LUSC,"our pipeline, others pooled",6,NPL + B3GNT5,ABCB1
+LUSC,"our pipeline, others pooled",7,SCPEP1,CXXC5
+LUSC,"our pipeline, others pooled",8,CYP2S1,HNF4A
+MESO,final method,1,TM4SF1 + ITLN1,GRHL2 + HNF4A
+MESO,final method,2,CLIC3 + UPK3B,RAB25 + EHF
+MESO,final method,3,STXBP2 + CALB2,BSPRY + STAR
+MESO,final method,4,EFEMP1 + GALNT9,TMEM38B + MLC1
+MESO,final method,5,HAS1 + PTGIS,PLPP7 + ANTXR2
+MESO,final method,6,LRRN4,CLDN4
+MESO,final method,7,MYRF,GJB1
+MESO,final method,8,ALDH1A2 + RAB7B,DNAL4 + RNF185
+MESO,"DE, against every type",1,ITLN1,
+MESO,"DE, against every type",2,HAS1,
+MESO,"DE, against every type",3,CALB2,
+MESO,"DE, against every type",4,CPA4,
+MESO,"DE, against every type",5,ALDH1A2,
+MESO,"DE, against every type",6,UPK3B,
+MESO,"DE, against every type",7,SPANXB1,
+MESO,"DE, against every type",8,PRG4,
+MESO,k-TSP (own search),1,RSPO1,BSPRY
+MESO,k-TSP (own search),2,ITLN2,GPX2
+MESO,k-TSP (own search),3,ITLN1,SLC44A4
+MESO,k-TSP (own search),4,BNC1,RAB25
+MESO,k-TSP (own search),5,BDKRB1,TTC39A
+MESO,k-TSP (own search),6,WT1,EHF
+MESO,k-TSP (own search),7,HAS1,ELAPOR1
+MESO,k-TSP (own search),8,GALNT9,HGD
+MESO,"DE, one-vs-rest",1,,RBBP8NL
+MESO,"DE, one-vs-rest",2,,FAM83F
+MESO,"DE, one-vs-rest",3,,GJB1
+MESO,"DE, one-vs-rest",4,,SLC5A1
+MESO,"DE, one-vs-rest",5,,FUT6
+MESO,"DE, one-vs-rest",6,,GPX2
+MESO,"DE, one-vs-rest",7,,TMPRSS4
+MESO,"DE, one-vs-rest",8,,TOX3
+MESO,up genes only,1,HAS1 + TBX18 + CALB2 + ITLN1,
+MESO,up genes only,2,P2RX6 + EFEMP1 + ALDH1A2 + S100A10,
+MESO,up genes only,3,TM4SF1 + GALNT9,
+MESO,up genes only,4,IL18 + UPK3B,
+MESO,up genes only,5,FGF9 + C3,
+MESO,"minimum AUC, same size",1,EFEMP1 + GALNT9,KLHL13 + FAM181A
+MESO,"minimum AUC, same size",2,TM4SF1 + ITLN1,GRHL2 + HNF4A
+MESO,"minimum AUC, same size",3,MYRF + CLIC3,BSPRY
+MESO,"minimum AUC, same size",4,CAVIN1 + UPK3B,PROM2 + SERPINA5
+MESO,"minimum AUC, same size",5,HAS1 + CALB2,LIPE + UGT2A3
+MESO,"minimum AUC, same size",6,BNC1,RAB25
+MESO,"minimum AUC, same size",7,LRRN4,CLDN3
+MESO,"minimum AUC, same size",8,MSLN,EHF
+MESO,no certification,1,TM4SF1 + ITLN1,GRHL2 + HNF4A
+MESO,no certification,2,CLIC3 + UPK3B,RAB25 + EHF
+MESO,no certification,3,STXBP2 + CALB2,BSPRY + STAR
+MESO,no certification,4,EFEMP1 + GALNT9,TMEM38B + MLC1
+MESO,no certification,5,HAS1 + PTGIS,PLPP7 + ANTXR2
+MESO,no certification,6,LRRN4,CLDN4
+MESO,no certification,7,MYRF,GJB1
+MESO,no certification,8,ALDH1A2 + RAB7B,DNAL4 + RNF185
+MESO,"our pipeline, others pooled",1,CPA4 + ITLN1,PRSS3 + GGT6
+MESO,"our pipeline, others pooled",2,HAS1 + CLIC3,BSPRY + B3GNT3
+MESO,"our pipeline, others pooled",3,CAVIN1 + UPK3B,ALDH3B2 + CDH16
+MESO,"our pipeline, others pooled",4,GFPT2 + S100A10,TCN1
+MESO,"our pipeline, others pooled",5,RSPO1,RAB25
+MESO,"our pipeline, others pooled",6,BDKRB1,EHF
+MESO,"our pipeline, others pooled",7,PTGIS,OVOL1
+MESO,"our pipeline, others pooled",8,ITLN2,RBBP8NL
+OV,final method,1,WT1 + TMEM238,ETFB + CFDP1
+OV,final method,2,KCNK15 + LPAR3,HOXA11 + SIL1
+OV,final method,3,ZNF503 + KLK7,ETS2 + CDK5R1
+OV,final method,4,RAB5IF + CTU1,GPX2 + CRELD2
+OV,final method,5,ST6GALNAC5 + KLK6,RAB27B + RAMP3
+OV,final method,6,RHEB + MUC16,BAX + BRMS1
+OV,final method,7,KLK8 + DAPL1,DHRS7B + TNS4
+OV,final method,8,PAX8 + LYPD1,SALL1
+OV,"DE, against every type",1,KCNK15,
+OV,"DE, against every type",2,KLK7,
+OV,"DE, against every type",3,KLK6,
+OV,"DE, against every type",4,MUC16,
+OV,"DE, against every type",5,FOLR1,
+OV,"DE, against every type",6,SPON1,
+OV,"DE, against every type",7,WT1,
+OV,"DE, against every type",8,ZNF503,
+OV,k-TSP (own search),1,WT1,STK39
+OV,k-TSP (own search),2,KLK8,COL17A1
+OV,k-TSP (own search),3,SOX17,DHRS7
+OV,k-TSP (own search),4,PTGS1,CD44
+OV,k-TSP (own search),5,MUC16,MAPK11
+OV,k-TSP (own search),6,KCNK15,RAMP3
+OV,k-TSP (own search),7,MRPL2,BORCS6
+OV,k-TSP (own search),8,CTU1,POLR3GL
+OV,"DE, one-vs-rest",1,SOX17,
+OV,"DE, one-vs-rest",2,WT1,
+OV,"DE, one-vs-rest",3,MSLN,
+OV,"DE, one-vs-rest",4,CLDN3,
+OV,"DE, one-vs-rest",5,,DNASE1L3
+OV,"DE, one-vs-rest",6,WFDC2,
+OV,"DE, one-vs-rest",7,KLK7,
+OV,"DE, one-vs-rest",8,,RNF128
+OV,up genes only,1,RHEB + TMEM139 + WT1 + TMEM238,
+OV,up genes only,2,DOK5 + KCNK15 + CNKSR1 + PDXP,
+OV,up genes only,3,GATA6 + KLK7 + EMX2,
+OV,up genes only,4,ST6GALNAC5 + CTU1 + MUC16,
+OV,up genes only,5,FOLR1 + GAS1,
+OV,up genes only,6,LYPD1 + DIPK1B + KLK5,
+OV,"minimum AUC, same size",1,WT1 + TMEM238,CORO7
+OV,"minimum AUC, same size",2,KCNK15 + LPAR3,HOXA11 + SIL1
+OV,"minimum AUC, same size",3,RAB5IF + CTU1,GPX2 + CRELD2
+OV,"minimum AUC, same size",4,KLK7 + MUC16,RAMP3 + ETS2
+OV,"minimum AUC, same size",5,DOK5 + KLK6,USH1C + CD44
+OV,"minimum AUC, same size",6,KLK8 + DAPL1,DHRS7B + TNS4
+OV,"minimum AUC, same size",7,ZNF503,LZTR1
+OV,"minimum AUC, same size",8,SOX17 + SPON1,SALL1
+OV,no certification,1,WT1 + TMEM238,ETFB + CFDP1
+OV,no certification,2,KCNK15 + LPAR3,HOXA11 + SIL1
+OV,no certification,3,ZNF503 + KLK7,ETS2 + CDK5R1
+OV,no certification,4,RAB5IF + CTU1,GPX2 + CRELD2
+OV,no certification,5,ST6GALNAC5 + KLK6,RAB27B + RAMP3
+OV,no certification,6,RHEB + MUC16,BAX + BRMS1
+OV,no certification,7,KLK8 + DAPL1,DHRS7B + TNS4
+OV,no certification,8,PAX8 + LYPD1,SALL1
+OV,"our pipeline, others pooled",1,KCNK15 + PNOC,DHRS7 + RAMP3
+OV,"our pipeline, others pooled",2,FGF18 + WT1,AEN + MAPK11
+OV,"our pipeline, others pooled",3,RAB5IF + APOA1,TTR + GPX2
+OV,"our pipeline, others pooled",4,CLDN3 + KLK6,COL17A1 + TMPRSS2
+OV,"our pipeline, others pooled",5,SOX17 + GAS1,KIAA0513
+OV,"our pipeline, others pooled",6,KLK7 + EMX2,BMP2
+OV,"our pipeline, others pooled",7,ZNF503 + MUC16,BORCS6
+OV,"our pipeline, others pooled",8,LYPD6B + NPR1,ABLIM3
+PAAD,final method,1,RAB25 + INS,ZNF695 + SERPINB13
+PAAD,final method,2,GCG + TM4SF4,CHST13
+PAAD,"DE, against every type",1,PNLIP,
+PAAD,"DE, against every type",2,GCG,
+PAAD,"DE, against every type",3,PPY,
+PAAD,"DE, against every type",4,CLPS,
+PAAD,"DE, against every type",5,PRSS2,
+PAAD,"DE, against every type",6,INS,
+PAAD,"DE, against every type",7,CTRC,
+PAAD,"DE, against every type",8,PRSS1,
+PAAD,k-TSP (own search),1,INS,HOXA9
+PAAD,k-TSP (own search),2,CASR,GLDC
+PAAD,k-TSP (own search),3,TM4SF4,ALDH4A1
+PAAD,k-TSP (own search),4,HAND2,CBX2
+PAAD,k-TSP (own search),5,GC,ENPP3
+PAAD,k-TSP (own search),6,TFF2,FOXRED2
+PAAD,k-TSP (own search),7,PDX1,CDHR1
+PAAD,k-TSP (own search),8,ANXA10,ZNF750
+PAAD,"DE, one-vs-rest",1,,POU3F3
+PAAD,"DE, one-vs-rest",2,,LRP2
+PAAD,"DE, one-vs-rest",3,,GLDC
+PAAD,"DE, one-vs-rest",4,TM4SF4,
+PAAD,"DE, one-vs-rest",5,,KLRG2
+PAAD,"DE, one-vs-rest",6,,HOXD13
+PAAD,"DE, one-vs-rest",7,,EMX2
+PAAD,"DE, one-vs-rest",8,FOXA3,
+PAAD,up genes only,1,ITGB6 + DTX1 + PDX1 + INS,
+PAAD,up genes only,2,GCG + ZNF365 + LIPH + DEPP1,
+PAAD,"minimum AUC, same size",1,GCG + FOXA3,AGMAT + PITX2
+PAAD,"minimum AUC, same size",2,DEPP1 + INS,DBH + DMGDH
+PAAD,no certification,1,RAB25 + INS,ZNF695 + SERPINB13
+PAAD,no certification,2,GCG + TM4SF4,CHST13
+PAAD,"our pipeline, others pooled",1,CASR + INS,LRP2 + DMRT2
+PAAD,"our pipeline, others pooled",2,SCTR + TM4SF4,ALDH4A1
+PAAD,"our pipeline, others pooled",3,GCG,HOXD13
+PAAD,"our pipeline, others pooled",4,STMN2 + CHST4,FOXRED2 + POU3F3
+PAAD,"our pipeline, others pooled",5,PDX1,YBX2
+PCPG,final method,1,CHGA + DBH,CHDH + TMEM125
+PCPG,final method,2,TH,GINS1 + SFN
+PCPG,final method,3,PHOX2B,CHI3L2 + BCL2L12
+PCPG,final method,4,PHOX2A,CHI3L1
+PCPG,final method,5,SLC18A1,CDH1
+PCPG,final method,6,NSG2,PTPRZ1 + BBOX1
+PCPG,final method,7,CHRNA3,TNFAIP8
+PCPG,final method,8,CDK5R2,LLGL2 + OLIG1
+PCPG,"DE, against every type",1,DBH,
+PCPG,"DE, against every type",2,CHGA,
+PCPG,"DE, against every type",3,TH,
+PCPG,"DE, against every type",4,CARTPT,
+PCPG,"DE, against every type",5,PENK,
+PCPG,"DE, against every type",6,CHGB,
+PCPG,"DE, against every type",7,PHOX2B,
+PCPG,"DE, against every type",8,SLC18A1,
+PCPG,k-TSP (own search),1,PHOX2B,CHI3L1
+PCPG,k-TSP (own search),2,PHOX2A,SFN
+PCPG,k-TSP (own search),3,SLC18A1,MUC1
+PCPG,k-TSP (own search),4,TH,CLDN7
+PCPG,k-TSP (own search),5,SLC7A14,SLC15A2
+PCPG,k-TSP (own search),6,CARTPT,TSPAN1
+PCPG,k-TSP (own search),7,SVOP,CHDH
+PCPG,k-TSP (own search),8,FAM163A,CDH1
+PCPG,"DE, one-vs-rest",1,,INAVA
+PCPG,"DE, one-vs-rest",2,CHGA,
+PCPG,"DE, one-vs-rest",3,,S100A14
+PCPG,"DE, one-vs-rest",4,,LAD1
+PCPG,"DE, one-vs-rest",5,,GRHL2
+PCPG,"DE, one-vs-rest",6,,ITGB6
+PCPG,"DE, one-vs-rest",7,,GJB2
+PCPG,"DE, one-vs-rest",8,,ELF3
+PCPG,certified single genes,1,PHOX2B,
+PCPG,certified single genes,2,DBH,
+PCPG,certified single genes,3,TH,
+PCPG,certified single genes,4,CYB561,
+PCPG,certified single genes,5,CHGA,
+PCPG,certified single genes,6,PHOX2A,
+PCPG,certified single genes,7,CHRNA3,
+PCPG,certified single genes,8,PRCD,
+PCPG,up genes only,1,CHGA + DBH + PHOX2A + TH,
+PCPG,up genes only,2,CHRNA3 + RAB3C,
+PCPG,up genes only,3,PHOX2B + MAP6,
+PCPG,up genes only,4,FBXL16 + HAND2,
+PCPG,up genes only,5,CYB561,
+PCPG,up genes only,6,NDRG4 + DDC,
+PCPG,up genes only,7,SLC18A1,
+PCPG,up genes only,8,CHGB,
+PCPG,"minimum AUC, same size",1,CHGA,LSR
+PCPG,"minimum AUC, same size",2,PHOX2A,CHI3L1
+PCPG,"minimum AUC, same size",3,PHOX2B,EHF
+PCPG,"minimum AUC, same size",4,CHRNA3,CHI3L2
+PCPG,"minimum AUC, same size",5,TH,GINS1 + SFN
+PCPG,"minimum AUC, same size",6,SLC18A1 + DBH,EPHA1
+PCPG,"minimum AUC, same size",7,DDC,HGD
+PCPG,"minimum AUC, same size",8,CDK5R2,LLGL2 + OLIG1
+PCPG,no certification,1,CHGA + DBH,CHDH + TMEM125
+PCPG,no certification,2,TH,GINS1 + SFN
+PCPG,no certification,3,PHOX2B,CHI3L2 + BCL2L12
+PCPG,no certification,4,PHOX2A,CHI3L1
+PCPG,no certification,5,SLC18A1,CDH1
+PCPG,no certification,6,NSG2,PTPRZ1 + BBOX1
+PCPG,no certification,7,CHRNA3,TNFAIP8
+PCPG,no certification,8,CDK5R2,LLGL2 + OLIG1
+PCPG,"our pipeline, others pooled",1,CHGA + DBH,CDH1 + SLC15A2
+PCPG,"our pipeline, others pooled",2,TH,CA12 + LAD1
+PCPG,"our pipeline, others pooled",3,DLK1,SFN
+PCPG,"our pipeline, others pooled",4,CHGB,TMEM125
+PCPG,"our pipeline, others pooled",5,CARTPT,S100A14
+PRAD,final method,1,KLK3 + KLK2,GSTP1 + QPRT
+PRAD,final method,2,NKX3-1,SERPINB1
+PRAD,"DE, against every type",1,KLK2,
+PRAD,"DE, against every type",2,KLK3,
+PRAD,"DE, against every type",3,ACP3,
+PRAD,"DE, against every type",4,MSMB,
+PRAD,"DE, against every type",5,NKX3-1,
+PRAD,"DE, against every type",6,OR51E2,
+PRAD,"DE, against every type",7,CHRNA2,
+PRAD,"DE, against every type",8,TRPM8,
+PRAD,k-TSP (own search),1,KLK2,CDC25B
+PRAD,k-TSP (own search),2,KLK3,FSCN1
+PRAD,k-TSP (own search),3,PRAC2,CCNE1
+PRAD,k-TSP (own search),4,ACP3,ERO1A
+PRAD,k-TSP (own search),5,CHRNA2,FCHO1
+PRAD,k-TSP (own search),6,CPNE4,CA2
+PRAD,k-TSP (own search),7,TRPM8,SLC43A3
+PRAD,k-TSP (own search),8,OR51E2,TMLHE
+PRAD,"DE, one-vs-rest",1,KLK3,
+PRAD,"DE, one-vs-rest",2,KLK2,
+PRAD,"DE, one-vs-rest",3,HOXB13,
+PRAD,"DE, one-vs-rest",4,NKX3-1,
+PRAD,"DE, one-vs-rest",5,KLK4,
+PRAD,"DE, one-vs-rest",6,SPDEF,
+PRAD,"DE, one-vs-rest",7,PRAC1,
+PRAD,"DE, one-vs-rest",8,SLC45A3,
+PRAD,certified single genes,1,KLK3,
+PRAD,certified single genes,2,NKX3-1,
+PRAD,certified single genes,3,KLK2,
+PRAD,certified single genes,4,ACP3,
+PRAD,certified single genes,5,HOXB13,
+PRAD,certified single genes,6,SLC45A3,
+PRAD,certified single genes,7,TMPRSS2,
+PRAD,certified single genes,8,OR51E2,
+PRAD,up genes only,1,KLK3 + KLK2,
+PRAD,up genes only,2,KLK4 + MSMB,
+PRAD,up genes only,3,NKX3-1,
+PRAD,up genes only,4,CLDN8 + SLC45A3,
+PRAD,up genes only,5,ACP3,
+PRAD,up genes only,6,HOXB13,
+PRAD,up genes only,7,TMPRSS2,
+PRAD,up genes only,8,TRPM8,
+PRAD,"minimum AUC, same size",1,KLK2,ST3GAL5
+PRAD,"minimum AUC, same size",2,KLK3,TMCC2
+PRAD,no certification,1,KLK3 + KLK2,GSTP1 + QPRT
+PRAD,no certification,2,NKX3-1,SERPINB1
+PRAD,"our pipeline, others pooled",1,KLK3,FSCN1 + CA2
+PRAD,"our pipeline, others pooled",2,KLK2,MYCN
+READ,k-TSP (own search),1,ANKRD40CL,GCNT2
+READ,k-TSP (own search),2,MEP1A,MAL
+READ,k-TSP (own search),3,BNIP5,SUSD4
+READ,k-TSP (own search),4,GUCY2C,CNIH2
+READ,k-TSP (own search),5,FABP1,MAP2
+READ,k-TSP (own search),6,MYO1A,RND2
+READ,k-TSP (own search),7,PHGR1,AR
+READ,k-TSP (own search),8,CDX2,SCGB3A1
+READ,"DE, one-vs-rest",1,LGALS4,
+READ,"DE, one-vs-rest",2,MUC13,
+READ,"DE, one-vs-rest",3,EPS8L3,
+READ,"DE, one-vs-rest",4,CDH17,
+READ,"DE, one-vs-rest",5,CEACAM5,
+READ,"DE, one-vs-rest",6,CDX2,
+READ,"DE, one-vs-rest",7,GPX2,
+READ,"DE, one-vs-rest",8,CLRN3,
+READ,no certification,1,HOXB13 + ISX,NAPSA + TTC6
+READ,no certification,2,FOXA2 + INSL5,DRD5
+READ,no certification,3,HOXD12 + KRTAP13-2,HOMER2
+READ,no certification,4,MUC12,ONECUT2
+READ,no certification,5,HNF4A + CCL24,SNRPD1 + EXOC3L4
+READ,no certification,6,CEACAM5,CAMK2B
+READ,no certification,7,CDX2,TFAP2A
+READ,no certification,8,PHGR1,SKA1
+READ,"our pipeline, others pooled",1,NOX1 + CDX2,GCNT2
+READ,"our pipeline, others pooled",2,CCL24 + GPA33,BPIFB1 + M1AP
+READ,"our pipeline, others pooled",3,DPEP1 + CEACAM5,SLC34A2 + HOXC10
+READ,"our pipeline, others pooled",4,CDX1 + C10orf99,KRT14 + ZYG11A
+READ,"our pipeline, others pooled",5,TRABD2A,HOMER2
+READ,"our pipeline, others pooled",6,RNF43,GREB1
+SARC,final method,1,MAP7D1 + PHLDB2,CAMSAP3 + TFAP2A
+SARC,final method,2,A4GALT + TMEM200B,NRCAM + GRB7
+SARC,final method,3,CAVIN1,CDK5R2 + FAM83H
+SARC,final method,4,MRGPRF + COL5A2,WWC1
+SARC,final method,5,GAS1 + SELENOM,CDH1 + AP1M2
+SARC,"DE, against every type",1,TGFB1I1,
+SARC,"DE, against every type",2,C1QTNF2,
+SARC,"DE, against every type",3,COL6A2,
+SARC,"DE, against every type",4,SHOX2,
+SARC,"DE, against every type",5,FBLN7,
+SARC,k-TSP (own search),1,C1QTNF2,CAMSAP3
+SARC,k-TSP (own search),2,TBX18,ERBB3
+SARC,k-TSP (own search),3,TMEM200B,DSP
+SARC,k-TSP (own search),4,ROR1,LLGL2
+SARC,k-TSP (own search),5,TBXA2R,ELMO3
+SARC,k-TSP (own search),6,CALHM5,MARVELD2
+SARC,k-TSP (own search),7,GPX8,SPINT1
+SARC,k-TSP (own search),8,FLRT2,MAL2
+SARC,"DE, one-vs-rest",1,,C1orf210
+SARC,"DE, one-vs-rest",2,,MARVELD3
+SARC,"DE, one-vs-rest",3,,KDF1
+SARC,"DE, one-vs-rest",4,,GRHL2
+SARC,"DE, one-vs-rest",5,,RBBP8NL
+SARC,"DE, one-vs-rest",6,,CRB3
+SARC,"DE, one-vs-rest",7,,OVOL2
+SARC,"DE, one-vs-rest",8,,PRSS8
+SARC,up genes only,1,SNAI2 + GALNT15 + PHETA2 + TMEM200B,
+SARC,"minimum AUC, same size",1,COL6A2 + PHLDB2,PRR15L + FAM83H
+SARC,"minimum AUC, same size",2,COL5A1 + SELENOM,BIK + AP1M2
+SARC,"minimum AUC, same size",3,GAS1 + TMEM200B,PLS1 + MAL2
+SARC,"minimum AUC, same size",4,COL1A1 + GALNT15,ESRP2 + WWC1
+SARC,"minimum AUC, same size",5,CNRIP1 + COL6A1,MAP2 + UPK3B
+SARC,no certification,1,MAP7D1 + PHLDB2,CAMSAP3 + TFAP2A
+SARC,no certification,2,A4GALT + TMEM200B,NRCAM + GRB7
+SARC,no certification,3,CAVIN1,CDK5R2 + FAM83H
+SARC,no certification,4,MRGPRF + COL5A2,WWC1
+SARC,no certification,5,GAS1 + SELENOM,CDH1 + AP1M2
+SARC,no certification,6,FAM114A1,PLS1
+SARC,no certification,7,ANTXR2 + TPM4,SYTL1 + IQANK1
+SARC,no certification,8,COL6A2,KRTCAP3
+SARC,"our pipeline, others pooled",1,COL6A1 + COL6A2,CAMSAP3 + FAM83H
+SARC,"our pipeline, others pooled",2,EHD2 + COL5A1,PRSS8 + RASAL1
+SARC,"our pipeline, others pooled",3,IGFBP4 + COL5A2,ELF3
+SARC,"our pipeline, others pooled",4,COL1A2 + CAVIN1,ERBB3 + DSP
+SARC,"our pipeline, others pooled",5,COL1A1 + TWIST1,IQANK1
+SARC,"our pipeline, others pooled",6,FBLN1 + P3H3,OVOL2
+SARC,"our pipeline, others pooled",7,FLNC + SELENOM,TMEM125
+SARC,"our pipeline, others pooled",8,TBX18 + COL6A3,ALDH3B2 + KDF1
+SKCM,final method,1,SOX10 + TRIM51,NUPR1 + TMEM200C
+SKCM,final method,2,TYR + FOXD3,EFHD1 + ART5
+SKCM,final method,3,DCT + S100B,SLC7A4 + GFAP
+SKCM,final method,4,ERBB3 + LEF1,EPCAM + GPRC5C
+SKCM,final method,5,CDH19 + SLC45A2,CITED1 + ADSS1
+SKCM,final method,6,EDNRB + PRAME,PDE9A
+SKCM,final method,7,FMN1,ELF3 + HSPB7
+SKCM,final method,8,SLC24A5,PNMA3
+SKCM,"DE, against every type",1,DCT,
+SKCM,"DE, against every type",2,TRIM51,
+SKCM,"DE, against every type",3,FOXD3,
+SKCM,"DE, against every type",4,SERPINE2,
+SKCM,"DE, against every type",5,EN2,
+SKCM,"DE, against every type",6,MAGEA12,
+SKCM,"DE, against every type",7,CSAG1,
+SKCM,"DE, against every type",8,ENTHD1,
+SKCM,k-TSP (own search),1,TYR,SOWAHB
+SKCM,k-TSP (own search),2,PAX3,EPB41L4B
+SKCM,k-TSP (own search),3,ALX1,CLDN7
+SKCM,k-TSP (own search),4,TRIM51,ACSM1
+SKCM,k-TSP (own search),5,SOX10,CD24
+SKCM,k-TSP (own search),6,FMN1,CDS1
+SKCM,k-TSP (own search),7,MLANA,CAMSAP3
+SKCM,k-TSP (own search),8,SLC24A5,ARHGEF38
+SKCM,"DE, one-vs-rest",1,,ELF3
+SKCM,"DE, one-vs-rest",2,,MARVELD3
+SKCM,"DE, one-vs-rest",3,,EPCAM
+SKCM,"DE, one-vs-rest",4,,PRR15L
+SKCM,"DE, one-vs-rest",5,SOX10,
+SKCM,"DE, one-vs-rest",6,,SMIM22
+SKCM,"DE, one-vs-rest",7,,TJP3
+SKCM,"DE, one-vs-rest",8,,SOWAHB
+SKCM,up genes only,1,TYR + LEF1 + FOXD3 + ITGB3,
+SKCM,up genes only,2,SOX10 + DUSP4 + GJB1 + HOXD8,
+SKCM,up genes only,3,DCT + TRIM51 + SH3TC2 + HOXC6,
+SKCM,up genes only,4,S100B + FMN1,
+SKCM,up genes only,5,TNC + MLANA,
+SKCM,"minimum AUC, same size",1,DUSP4 + FMN1,CDS1 + TMEM200C
+SKCM,"minimum AUC, same size",2,EDNRB + PRAME,PDE9A + ART5
+SKCM,"minimum AUC, same size",3,DCT + FOXD3,KNDC1 + EIF4EBP3
+SKCM,"minimum AUC, same size",4,TYR + ITGB3,TOR4A + INSYN1
+SKCM,"minimum AUC, same size",5,S100B + HOXC6,TCEAL7 + TMEM238
+SKCM,"minimum AUC, same size",6,ERBB3 + LEF1,EPCAM + GPRC5C
+SKCM,"minimum AUC, same size",7,CDH19 + SLC45A2,CITED1 + ADSS1
+SKCM,"minimum AUC, same size",8,SOX10,EFHD1 + GBGT1
+SKCM,no certification,1,SOX10 + TRIM51,NUPR1 + TMEM200C
+SKCM,no certification,2,TYR + FOXD3,EFHD1 + ART5
+SKCM,no certification,3,DCT + S100B,SLC7A4 + GFAP
+SKCM,no certification,4,ERBB3 + LEF1,EPCAM + GPRC5C
+SKCM,no certification,5,CDH19 + SLC45A2,CITED1 + ADSS1
+SKCM,no certification,6,EDNRB + PRAME,PDE9A
+SKCM,no certification,7,FMN1,ELF3 + HSPB7
+SKCM,no certification,8,SLC24A5,PNMA3
+SKCM,"our pipeline, others pooled",1,TYR,PKP2 + RGN
+SKCM,"our pipeline, others pooled",2,PMEL + PRAME,EPCAM + ELF3
+SKCM,"our pipeline, others pooled",3,PAX3 + SLC45A2,CLDN10 + FAAH2
+SKCM,"our pipeline, others pooled",4,SOX10 + ALX1,NEBL + KCNK1
+SKCM,"our pipeline, others pooled",5,FMN1,CDS1 + OCLN
+SKCM,"our pipeline, others pooled",6,MLANA,CAMSAP3
+SKCM,"our pipeline, others pooled",7,DCT + S1PR2,USH1C + RSPH1
+SKCM,"our pipeline, others pooled",8,TRIM51,MUC4
+STAD,"DE, against every type",1,GKN1,
+STAD,"DE, against every type",2,LIPF,
+STAD,"DE, against every type",3,MUC17,
+STAD,k-TSP (own search),1,ZBTB7A,UBXN6
+STAD,k-TSP (own search),2,ZFPM1,MYL6B
+STAD,k-TSP (own search),3,TMEM238,ADPRS
+STAD,k-TSP (own search),4,RAB5IF,TMED1
+STAD,k-TSP (own search),5,GATA6,CFDP1
+STAD,k-TSP (own search),6,PDXP,CCDC157
+STAD,k-TSP (own search),7,EPS8L3,FAH
+STAD,k-TSP (own search),8,CLDN18,TMEM91
+STAD,"DE, one-vs-rest",1,EPS8L3,
+STAD,"DE, one-vs-rest",2,GPX2,
+STAD,"DE, one-vs-rest",3,MUC13,
+STAD,"DE, one-vs-rest",4,TMEM238,
+STAD,"DE, one-vs-rest",5,TSPAN8,
+STAD,"DE, one-vs-rest",6,LGALS4,
+STAD,"DE, one-vs-rest",7,HNF4A,
+STAD,"DE, one-vs-rest",8,,UROD
+STAD,no certification,1,HNF4A + BARX1,BABAM1 + MMAB
+STAD,no certification,2,FUT2 + PDXP,TBRG4 + S100A2
+STAD,no certification,3,ZBTB7A + SMIM41,DSC3 + TMEM42
+STAD,no certification,4,AGR2,ILVBL
+STAD,no certification,5,AL135905.2,NXPE4 + KRT5
+STAD,no certification,6,MAZ + TRIM31,C10orf99
+STAD,no certification,7,SMIM24 + C9orf152,UBXN1
+STAD,no certification,8,PITX1 + MUCL3,CRABP2
+STAD,"our pipeline, others pooled",1,ZBTB7A + ZFPM1,UBXN6 + RNLS
+STAD,"our pipeline, others pooled",2,CCDC68 + TMEM238,PRDX5
+STAD,"our pipeline, others pooled",3,SPACA4 + PDXP,BABAM1 + NUDT16L1
+STAD,"our pipeline, others pooled",4,BARX1 + GATA6,MCRIP1
+STAD,"our pipeline, others pooled",5,CLDN18,AQP4
+STAD,"our pipeline, others pooled",6,CRLS1,MYL6B
+STAD,"our pipeline, others pooled",7,MAZ,RFXANK
+STAD,"our pipeline, others pooled",8,GATA4,FAH
+TGCT,final method,1,TSPAN9 + VRTN,SIRT2 + PPA2
+TGCT,final method,2,GDF3 + EPHB4,TNR
+TGCT,final method,3,CLDN6 + DPPA5,SLPI + CDKN2A
+TGCT,final method,4,KHDC3L,NIM1K
+TGCT,final method,5,LIN28A + MAGEL2,NFIC + GLYAT
+TGCT,final method,6,L1TD1,SGPP2
+TGCT,final method,7,FOXH1,PROM2
+TGCT,final method,8,PRDM14,TRPM8
+TGCT,"DE, against every type",1,DPPA5,
+TGCT,"DE, against every type",2,KHDC3L,
+TGCT,"DE, against every type",3,GDF3,
+TGCT,"DE, against every type",4,LIN28A,
+TGCT,"DE, against every type",5,C19orf85,
+TGCT,"DE, against every type",6,NLRP7,
+TGCT,"DE, against every type",7,PRDM14,
+TGCT,"DE, against every type",8,ZFP42,
+TGCT,k-TSP (own search),1,GDF3,MAGIX
+TGCT,k-TSP (own search),2,DPPA5,ACTR3C
+TGCT,k-TSP (own search),3,MAGEL2,ACYP2
+TGCT,k-TSP (own search),4,VRTN,FAM81A
+TGCT,k-TSP (own search),5,KHDC3L,GLDN
+TGCT,k-TSP (own search),6,SLC7A3,PNPO
+TGCT,k-TSP (own search),7,IGF2BP1,ACAT1
+TGCT,k-TSP (own search),8,LIN28A,CABP4
+TGCT,"DE, one-vs-rest",1,IGF2BP1,
+TGCT,"DE, one-vs-rest",2,,C2CD4A
+TGCT,"DE, one-vs-rest",3,CLDN6,
+TGCT,"DE, one-vs-rest",4,,CYP4F11
+TGCT,"DE, one-vs-rest",5,,ESR1
+TGCT,"DE, one-vs-rest",6,TROAP,
+TGCT,"DE, one-vs-rest",7,,P2RY2
+TGCT,"DE, one-vs-rest",8,CBX2,
+TGCT,certified single genes,1,VRTN,
+TGCT,certified single genes,2,GDF3,
+TGCT,certified single genes,3,LIN28A,
+TGCT,certified single genes,4,DPPA5,
+TGCT,certified single genes,5,UTF1,
+TGCT,certified single genes,6,TRIML2,
+TGCT,certified single genes,7,KHDC3L,
+TGCT,certified single genes,8,C19orf85,
+TGCT,up genes only,1,HYAL4 + GDF3 + DPPA5 + MAGEL2,
+TGCT,up genes only,2,KRTCAP3 + KHDC3L + TRIM71,
+TGCT,up genes only,3,VRTN,
+TGCT,up genes only,4,LIN28A + CYP2S1,
+TGCT,up genes only,5,CLDN6 + L1TD1,
+TGCT,up genes only,6,UTF1,
+TGCT,up genes only,7,TRIML2,
+TGCT,up genes only,8,DPPA4 + GALNT8,
+TGCT,"minimum AUC, same size",1,TSPAN9 + VRTN,SIRT2 + PPA2
+TGCT,"minimum AUC, same size",2,GDF3 + DPPA5,ESR1 + SLC45A2
+TGCT,"minimum AUC, same size",3,KHDC3L,NIM1K
+TGCT,"minimum AUC, same size",4,CLDN6,SLPI + CDKN2A
+TGCT,"minimum AUC, same size",5,LIN28A + MAGEL2,GLYAT
+TGCT,"minimum AUC, same size",6,PRDM14,TRPM8
+TGCT,"minimum AUC, same size",7,HYAL4,KCNJ15
+TGCT,"minimum AUC, same size",8,DPPA4,ARHGAP15
+TGCT,no certification,1,TSPAN9 + VRTN,SIRT2 + PPA2
+TGCT,no certification,2,GDF3 + EPHB4,TNR
+TGCT,no certification,3,CLDN6 + DPPA5,SLPI + CDKN2A
+TGCT,no certification,4,KHDC3L,NIM1K
+TGCT,no certification,5,LIN28A + MAGEL2,NFIC + GLYAT
+TGCT,no certification,6,L1TD1,SGPP2
+TGCT,no certification,7,FOXH1,PROM2
+TGCT,no certification,8,PRDM14,TRPM8
+TGCT,"our pipeline, others pooled",1,GDF3 + DPPA5,TSPO + AIG1
+TGCT,"our pipeline, others pooled",2,KHDC3L,TRIM7
+TGCT,"our pipeline, others pooled",3,MAGEL2,ACYP2
+TGCT,"our pipeline, others pooled",4,SMIM10L1,NAA20
+TGCT,"our pipeline, others pooled",5,DPPA4,ACTR3C
+TGCT,"our pipeline, others pooled",6,HYAL4 + LIN28A,MOCOS + KBTBD3
+TGCT,"our pipeline, others pooled",7,VRTN,AC008397.1
+TGCT,"our pipeline, others pooled",8,L1TD1,EREG + TICAM1
+THCA,final method,1,TG,HOXB7
+THCA,final method,2,TSHR,SLC6A8 + CDCA7
+THCA,final method,3,NKX2-1 + FOXE1,FAM83E + AQP3
+THCA,final method,4,PAX8,EMX2
+THCA,final method,5,CRYGN,TRIP13
+THCA,"DE, against every type",1,TG,
+THCA,"DE, against every type",2,TPO,
+THCA,"DE, against every type",3,TSHR,
+THCA,"DE, against every type",4,CRYGN,
+THCA,"DE, against every type",5,MUC15,
+THCA,"DE, against every type",6,ZCCHC12,
+THCA,"DE, against every type",7,DCSTAMP,
+THCA,"DE, against every type",8,IYD,
+THCA,k-TSP (own search),1,TSHR,TMEM97
+THCA,k-TSP (own search),2,TG,SLC6A8
+THCA,k-TSP (own search),3,IYD,AURKA
+THCA,k-TSP (own search),4,CRYGN,TRIP13
+THCA,k-TSP (own search),5,MUC15,TPX2
+THCA,k-TSP (own search),6,MGAT4C,PLXNB3
+THCA,k-TSP (own search),7,NKX2-1,S100P
+THCA,k-TSP (own search),8,DAPK2,CENPW
+THCA,"DE, one-vs-rest",1,TSHR,
+THCA,"DE, one-vs-rest",2,NKX2-1,
+THCA,"DE, one-vs-rest",3,TG,
+THCA,"DE, one-vs-rest",4,FOXE1,
+THCA,"DE, one-vs-rest",5,PAX8,
+THCA,"DE, one-vs-rest",6,KCNJ16,
+THCA,"DE, one-vs-rest",7,KCNJ15,
+THCA,"DE, one-vs-rest",8,,PITX1
+THCA,certified single genes,1,TG,
+THCA,certified single genes,2,TSHR,
+THCA,certified single genes,3,DAPK2,
+THCA,certified single genes,4,IYD,
+THCA,certified single genes,5,LIPG,
+THCA,certified single genes,6,FRMD3,
+THCA,certified single genes,7,CRYGN,
+THCA,certified single genes,8,TPO,
+THCA,up genes only,1,TG + DUOX2 + TSHR,
+THCA,up genes only,2,IYD,
+THCA,up genes only,3,CRYGN,
+THCA,up genes only,4,TCERG1L,
+THCA,up genes only,5,MUC15,
+THCA,"minimum AUC, same size",1,FOXE1,TRIP13
+THCA,"minimum AUC, same size",2,TSHR,LRFN4
+THCA,"minimum AUC, same size",3,TG + NKX2-1,LPCAT1
+THCA,"minimum AUC, same size",4,PAX8,EMX2 + HOXB7
+THCA,no certification,1,TG,HOXB7
+THCA,no certification,2,TSHR,SLC6A8 + CDCA7
+THCA,no certification,3,NKX2-1 + FOXE1,FAM83E + AQP3
+THCA,no certification,4,PAX8,EMX2
+THCA,no certification,5,CRYGN,TRIP13
+THCA,"our pipeline, others pooled",1,TG,TPX2 + AZGP1
+THCA,"our pipeline, others pooled",2,NKX2-1,S100P
+THCA,"our pipeline, others pooled",3,TSHR,KCNH2
+THCA,"our pipeline, others pooled",4,FOXE1,PITX1
+THCA,"our pipeline, others pooled",5,IYD,TOX3
+THYM,final method,1,CCL25 + TBATA,CDHR5 + DHCR24
+THYM,final method,2,FOXN1 + CALML3,FGFBP1 + CXCL17
+THYM,final method,3,PSMB11,CCDC198 + B4GALNT1
+THYM,final method,4,PAX1,FNDC4 + C1orf116
+THYM,final method,5,RAG1,ERO1A
+THYM,final method,6,JAG2,ZDHHC9
+THYM,"DE, against every type",1,CCL25,
+THYM,"DE, against every type",2,TBATA,
+THYM,"DE, against every type",3,PAX1,
+THYM,"DE, against every type",4,CD1B,
+THYM,"DE, against every type",5,PSMB11,
+THYM,"DE, against every type",6,CD1E,
+THYM,"DE, against every type",7,PTCRA,
+THYM,"DE, against every type",8,PRSS16,
+THYM,k-TSP (own search),1,PAX1,ZDHHC9
+THYM,k-TSP (own search),2,FOXN1,PHLDA2
+THYM,k-TSP (own search),3,TBATA,MSI1
+THYM,k-TSP (own search),4,CCL25,CAMK2N1
+THYM,k-TSP (own search),5,FAM163A,FNDC4
+THYM,k-TSP (own search),6,C22orf31,SLC1A1
+THYM,k-TSP (own search),7,FAM240C,MAOB
+THYM,k-TSP (own search),8,CALML3,FGFR4
+THYM,"DE, one-vs-rest",1,,GJB1
+THYM,"DE, one-vs-rest",2,,SLC5A1
+THYM,"DE, one-vs-rest",3,,MSI1
+THYM,"DE, one-vs-rest",4,,SYT13
+THYM,"DE, one-vs-rest",5,,SHH
+THYM,"DE, one-vs-rest",6,,CACNG4
+THYM,"DE, one-vs-rest",7,,GRIK3
+THYM,"DE, one-vs-rest",8,,KCNJ3
+THYM,certified single genes,1,PAX1,
+THYM,certified single genes,2,PSMB11,
+THYM,certified single genes,3,TBATA,
+THYM,certified single genes,4,PRSS16,
+THYM,certified single genes,5,CCL25,
+THYM,certified single genes,6,FOXN1,
+THYM,certified single genes,7,RAG1,
+THYM,certified single genes,8,FAM240C,
+THYM,up genes only,1,FOXN1 + TBATA,
+THYM,up genes only,2,PAX1 + CCL25 + ZBED2,
+THYM,up genes only,3,PSMB11,
+THYM,up genes only,4,RAG1,
+THYM,up genes only,5,FAM240C,
+THYM,"minimum AUC, same size",1,CCL25 + TBATA,CDHR5 + DHCR24
+THYM,"minimum AUC, same size",2,FOXN1 + CALML3,FGFBP1 + CXCL17
+THYM,"minimum AUC, same size",3,PSMB11,DPF1 + TRPM8
+THYM,"minimum AUC, same size",4,PAX1,MSI1 + LY6D
+THYM,"minimum AUC, same size",5,JAG2,ZDHHC9
+THYM,"minimum AUC, same size",6,RAG1,ERO1A
+THYM,no certification,1,CCL25 + TBATA,CDHR5 + DHCR24
+THYM,no certification,2,FOXN1 + CALML3,FGFBP1 + CXCL17
+THYM,no certification,3,PSMB11,CCDC198 + B4GALNT1
+THYM,no certification,4,PAX1,FNDC4 + C1orf116
+THYM,no certification,5,RAG1,ERO1A
+THYM,no certification,6,JAG2,ZDHHC9
+THYM,"our pipeline, others pooled",1,CCL25,CP + CAMK2N1
+THYM,"our pipeline, others pooled",2,TBATA,ZDHHC9
+THYM,"our pipeline, others pooled",3,PAX1,MSI1
+UCEC,final method,1,ESR1 + DLX5,PBX3 + AARD
+UCEC,final method,2,DLX6 + SCGB2A1,OMD + GATA6
+UCEC,final method,3,ASRGL1 + MSX1,RHEB + SCG2
+UCEC,"DE, against every type",1,MSX1,
+UCEC,"DE, against every type",2,CAPS,
+UCEC,"DE, against every type",3,SCGB2A1,
+UCEC,"DE, against every type",4,DLX5,
+UCEC,"DE, against every type",5,RNF183,
+UCEC,"DE, against every type",6,SCGB1D4,
+UCEC,"DE, against every type",7,C20orf85,
+UCEC,"DE, against every type",8,STX18,
+UCEC,k-TSP (own search),1,SOX17,LYPLAL1
+UCEC,k-TSP (own search),2,FGF18,PBX3
+UCEC,k-TSP (own search),3,DLX6,DIPK1A
+UCEC,k-TSP (own search),4,DLX5,ELL2
+UCEC,k-TSP (own search),5,EMX2,APOLD1
+UCEC,k-TSP (own search),6,SCGB2A1,CHPT1
+UCEC,k-TSP (own search),7,RNF183,SYTL2
+UCEC,k-TSP (own search),8,PAX8,SMPDL3A
+UCEC,"DE, one-vs-rest",1,PRAME,
+UCEC,"DE, one-vs-rest",2,,PON3
+UCEC,"DE, one-vs-rest",3,SOX17,
+UCEC,"DE, one-vs-rest",4,,ABLIM3
+UCEC,"DE, one-vs-rest",5,PAX8,
+UCEC,"DE, one-vs-rest",6,,ASPA
+UCEC,"DE, one-vs-rest",7,EMX2,
+UCEC,"DE, one-vs-rest",8,WFDC2,
+UCEC,up genes only,1,ESR1 + DLX5 + HKDC1 + ATP5ME,
+UCEC,up genes only,2,ASRGL1 + MSX1 + NDUFA11 + SLC25A10,
+UCEC,up genes only,3,HOXA11 + SALL1 + SCGB2A1 + PET100,
+UCEC,up genes only,4,CBY1 + IPO4,
+UCEC,"minimum AUC, same size",1,ESR1 + DLX5,COL11A1 + PBX3
+UCEC,"minimum AUC, same size",2,DLX6 + SCGB2A1,GATA6
+UCEC,"minimum AUC, same size",3,MSX1 + CSNK2B,VTN + TTYH2
+UCEC,no certification,1,ESR1 + DLX5,PBX3 + AARD
+UCEC,no certification,2,DLX6 + SCGB2A1,OMD + GATA6
+UCEC,no certification,3,ASRGL1 + MSX1,RHEB + SCG2
+UCEC,no certification,4,IPO4,TG + PDXP
+UCEC,no certification,5,SOX17 + SCNN1G,C3orf14
+UCEC,no certification,6,SMPDL3B + NDUFA11,PON3 + CTU1
+UCEC,no certification,7,NDUFB8 + SERINC2,LYPLAL1 + A1CF
+UCEC,no certification,8,CBY1,WNT3
+UCEC,"our pipeline, others pooled",1,DLX6 + PRAME,TTYH2 + LYPLAL1
+UCEC,"our pipeline, others pooled",2,DLX5 + SOX17,TIMP3 + C7
+UCEC,"our pipeline, others pooled",3,PAX8 + MSX1,EDNRB
+UCEC,"our pipeline, others pooled",4,FGF18 + FZD2,COL11A1 + PBX3
+UCEC,"our pipeline, others pooled",5,SCGB2A1,EMB
+UCEC,"our pipeline, others pooled",6,CAPS,MMP28
+UCS,final method,1,FSD1 + GPX8,TMEM101 + ZBTB7A
+UCS,"DE, against every type",1,COL2A1,
+UCS,"DE, against every type",2,MYOD1,
+UCS,"DE, against every type",3,COL26A1,
+UCS,"DE, against every type",4,KANK4,
+UCS,"DE, against every type",5,PITX3,
+UCS,"DE, against every type",6,FBN2,
+UCS,"DE, against every type",7,HMGA2,
+UCS,"DE, against every type",8,FZD2,
+UCS,k-TSP (own search),1,TRAIP,TMEM101
+UCS,k-TSP (own search),2,FZD2,RETSAT
+UCS,k-TSP (own search),3,RCOR2,ZBTB7A
+UCS,k-TSP (own search),4,FBN2,FBP1
+UCS,k-TSP (own search),5,FSD1,PTK6
+UCS,k-TSP (own search),6,COL26A1,FMO5
+UCS,k-TSP (own search),7,CRABP1,VIPR1
+UCS,k-TSP (own search),8,VAX2,CYP4F11
+UCS,"DE, one-vs-rest",1,,PON3
+UCS,"DE, one-vs-rest",2,,ACSM5
+UCS,"DE, one-vs-rest",3,PRAME,
+UCS,"DE, one-vs-rest",4,,IYD
+UCS,"DE, one-vs-rest",5,DBN1,
+UCS,"DE, one-vs-rest",6,MEX3A,
+UCS,"DE, one-vs-rest",7,MYBL2,
+UCS,"DE, one-vs-rest",8,HJURP,
+UCS,"minimum AUC, same size",1,FSD1 + GPX8,TMEM101 + ZBTB7A
+UCS,no certification,1,FSD1 + GPX8,TMEM101 + ZBTB7A
+UCS,no certification,2,COL26A1 + COL3A1,GYPC
+UCS,no certification,3,TPX2 + FZD2,NFIC + TCTEX1D1
+UCS,no certification,4,HOXD9 + RCOR2,NKAPL
+UCS,no certification,5,MFAP2,NTM
+UCS,no certification,6,SF3B6,TRIM61
+UCS,no certification,7,FAM136A,MST1R
+UCS,no certification,8,CBX2,MYO1A
+UCS,"our pipeline, others pooled",1,COL26A1 + FZD2,TMEM101
+UCS,"our pipeline, others pooled",2,DBN1,TRIM61
+UCS,"our pipeline, others pooled",3,TCF7L1,PON3
+UCS,"our pipeline, others pooled",4,P3H1,ZBTB7A
+UCS,"our pipeline, others pooled",5,HOXD9 + RCOR2,KLRC2
+UVM,final method,1,TYRP1 + TMEM200C,LEF1 + LUM
+UVM,final method,2,GAPDHS + EFHD1,TNC + HOXB7
+UVM,final method,3,MLANA + PNMA3,HOXC10 + HOXC6
+UVM,final method,4,CITED1 + TSPAN10,HOXD9 + COL6A3
+UVM,final method,5,SLC7A8 + SOX1,PRSS23 + MSX1
+UVM,final method,6,LRRN4CL + PNMA6A,HOXC8
+UVM,final method,7,CRTAC1 + SLC7A4,HOXA5
+UVM,final method,8,CABLES1 + ZNF469,UHRF1
+UVM,"DE, against every type",1,TYRP1,
+UVM,"DE, against every type",2,OCA2,
+UVM,"DE, against every type",3,CRTAC1,
+UVM,"DE, against every type",4,GAPDHS,
+UVM,"DE, against every type",5,LRRN4CL,
+UVM,"DE, against every type",6,ASB11,
+UVM,"DE, against every type",7,PNMA6A,
+UVM,"DE, against every type",8,TSPAN10,
+UVM,k-TSP (own search),1,SOX1,CD24
+UVM,k-TSP (own search),2,ASB11,F2RL1
+UVM,k-TSP (own search),3,CITED1,CDCP1
+UVM,k-TSP (own search),4,TRPM1,SFN
+UVM,k-TSP (own search),5,GAPDHS,ARNTL2
+UVM,k-TSP (own search),6,TMEM200C,EDN1
+UVM,k-TSP (own search),7,SLC24A5,INHBA
+UVM,k-TSP (own search),8,TYR,WNT5A
+UVM,"DE, one-vs-rest",1,,HOXA5
+UVM,"DE, one-vs-rest",2,MLANA,
+UVM,"DE, one-vs-rest",3,,C1orf210
+UVM,"DE, one-vs-rest",4,,ELF3
+UVM,"DE, one-vs-rest",5,,RAB25
+UVM,"DE, one-vs-rest",6,,OVOL2
+UVM,"DE, one-vs-rest",7,,HOXA3
+UVM,"DE, one-vs-rest",8,SOX10,
+UVM,up genes only,1,GAPDHS + CITED1 + PNMA3 + TMEM200C,
+UVM,up genes only,2,EFHD1 + PAX3 + ART5,
+UVM,up genes only,3,SLC7A8 + PNMA6A,
+UVM,up genes only,4,TYRP1 + HSPB7,
+UVM,up genes only,5,CRTAC1 + GBGT1,
+UVM,up genes only,6,SLC2A4 + SLC6A17,
+UVM,"minimum AUC, same size",1,LRRN4CL,HOXD9
+UVM,"minimum AUC, same size",2,GAPDHS,TNC + HOXB7
+UVM,"minimum AUC, same size",3,CITED1 + TMEM200C,HRH1
+UVM,"minimum AUC, same size",4,SLC7A8,LUM + TACSTD2
+UVM,"minimum AUC, same size",5,MLANA + PNMA3,HOXC8
+UVM,"minimum AUC, same size",6,CABLES1 + ZNF469,UHRF1
+UVM,"minimum AUC, same size",7,CRTAC1 + SLC7A4,HOXA5
+UVM,"minimum AUC, same size",8,SOX10 + ART5,LEF1
+UVM,no certification,1,TYRP1 + TMEM200C,LEF1 + LUM
+UVM,no certification,2,GAPDHS + EFHD1,TNC + HOXB7
+UVM,no certification,3,MLANA + PNMA3,HOXC10 + HOXC6
+UVM,no certification,4,CITED1 + TSPAN10,HOXD9 + COL6A3
+UVM,no certification,5,SLC7A8 + SOX1,PRSS23 + MSX1
+UVM,no certification,6,LRRN4CL + PNMA6A,HOXC8
+UVM,no certification,7,CRTAC1 + SLC7A4,HOXA5
+UVM,no certification,8,CABLES1 + ZNF469,UHRF1
+UVM,"our pipeline, others pooled",1,TYRP1,HOXA5 + CD24
+UVM,"our pipeline, others pooled",2,PMEL,ARNTL2 + GRB7
+UVM,"our pipeline, others pooled",3,MLANA,CPA3 + F2RL1
+UVM,"our pipeline, others pooled",4,TYR,EDN1

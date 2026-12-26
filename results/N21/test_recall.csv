@@ -1,0 +1,339 @@
+cohort,method,type,recall
+test speakers,final method,A,0.9
+test speakers,final method,B,0.85
+test speakers,final method,C,1.0
+test speakers,final method,D,0.8666666666666667
+test speakers,final method,E,0.7
+test speakers,final method,F,0.9666666666666667
+test speakers,final method,G,0.85
+test speakers,final method,H,1.0
+test speakers,final method,I,0.95
+test speakers,final method,J,0.8166666666666667
+test speakers,final method,K,0.8333333333333334
+test speakers,final method,L,1.0
+test speakers,final method,M,0.7966101694915254
+test speakers,final method,N,0.7666666666666667
+test speakers,final method,O,1.0
+test speakers,final method,P,0.6
+test speakers,final method,Q,0.9833333333333333
+test speakers,final method,R,0.9833333333333333
+test speakers,final method,S,0.9333333333333333
+test speakers,final method,T,0.6833333333333333
+test speakers,final method,U,0.95
+test speakers,final method,V,0.75
+test speakers,final method,W,0.7833333333333333
+test speakers,final method,X,0.9833333333333333
+test speakers,final method,Y,0.9833333333333333
+test speakers,final method,Z,0.9
+test speakers,"DE, against every type",A,0.9333333333333333
+test speakers,"DE, against every type",B,0.7833333333333333
+test speakers,"DE, against every type",C,0.9666666666666667
+test speakers,"DE, against every type",D,0.8333333333333334
+test speakers,"DE, against every type",E,0.8333333333333334
+test speakers,"DE, against every type",F,1.0
+test speakers,"DE, against every type",G,0.9333333333333333
+test speakers,"DE, against every type",H,1.0
+test speakers,"DE, against every type",I,0.9333333333333333
+test speakers,"DE, against every type",J,0.95
+test speakers,"DE, against every type",K,0.9
+test speakers,"DE, against every type",L,0.8666666666666667
+test speakers,"DE, against every type",M,0.6440677966101694
+test speakers,"DE, against every type",N,0.7666666666666667
+test speakers,"DE, against every type",O,0.9666666666666667
+test speakers,"DE, against every type",P,0.8833333333333333
+test speakers,"DE, against every type",Q,1.0
+test speakers,"DE, against every type",R,0.9333333333333333
+test speakers,"DE, against every type",S,0.85
+test speakers,"DE, against every type",T,0.7166666666666667
+test speakers,"DE, against every type",U,0.9833333333333333
+test speakers,"DE, against every type",V,0.85
+test speakers,"DE, against every type",W,0.9666666666666667
+test speakers,"DE, against every type",X,0.9666666666666667
+test speakers,"DE, against every type",Y,1.0
+test speakers,"DE, against every type",Z,0.9333333333333333
+test speakers,k-TSP (own search),A,0.9833333333333333
+test speakers,k-TSP (own search),B,0.8666666666666667
+test speakers,k-TSP (own search),C,1.0
+test speakers,k-TSP (own search),D,0.9333333333333333
+test speakers,k-TSP (own search),E,0.9333333333333333
+test speakers,k-TSP (own search),F,0.95
+test speakers,k-TSP (own search),G,0.9833333333333333
+test speakers,k-TSP (own search),H,1.0
+test speakers,k-TSP (own search),I,0.9666666666666667
+test speakers,k-TSP (own search),J,1.0
+test speakers,k-TSP (own search),K,0.9666666666666667
+test speakers,k-TSP (own search),L,1.0
+test speakers,k-TSP (own search),M,0.8135593220338984
+test speakers,k-TSP (own search),N,0.8166666666666667
+test speakers,k-TSP (own search),O,1.0
+test speakers,k-TSP (own search),P,0.9166666666666666
+test speakers,k-TSP (own search),Q,1.0
+test speakers,k-TSP (own search),R,1.0
+test speakers,k-TSP (own search),S,0.95
+test speakers,k-TSP (own search),T,0.8833333333333333
+test speakers,k-TSP (own search),U,0.9666666666666667
+test speakers,k-TSP (own search),V,0.8666666666666667
+test speakers,k-TSP (own search),W,0.9333333333333333
+test speakers,k-TSP (own search),X,0.9833333333333333
+test speakers,k-TSP (own search),Y,1.0
+test speakers,k-TSP (own search),Z,0.9666666666666667
+test speakers,"DE, one-vs-rest",A,0.9166666666666666
+test speakers,"DE, one-vs-rest",B,0.8333333333333334
+test speakers,"DE, one-vs-rest",C,0.9833333333333333
+test speakers,"DE, one-vs-rest",D,0.9
+test speakers,"DE, one-vs-rest",E,0.5333333333333333
+test speakers,"DE, one-vs-rest",F,0.9166666666666666
+test speakers,"DE, one-vs-rest",G,0.8166666666666667
+test speakers,"DE, one-vs-rest",H,1.0
+test speakers,"DE, one-vs-rest",I,0.9666666666666667
+test speakers,"DE, one-vs-rest",J,0.9166666666666666
+test speakers,"DE, one-vs-rest",K,0.95
+test speakers,"DE, one-vs-rest",L,0.9666666666666667
+test speakers,"DE, one-vs-rest",M,0.7966101694915254
+test speakers,"DE, one-vs-rest",N,0.7833333333333333
+test speakers,"DE, one-vs-rest",O,0.9833333333333333
+test speakers,"DE, one-vs-rest",P,0.7833333333333333
+test speakers,"DE, one-vs-rest",Q,1.0
+test speakers,"DE, one-vs-rest",R,0.95
+test speakers,"DE, one-vs-rest",S,0.95
+test speakers,"DE, one-vs-rest",T,0.8166666666666667
+test speakers,"DE, one-vs-rest",U,0.9833333333333333
+test speakers,"DE, one-vs-rest",V,0.8166666666666667
+test speakers,"DE, one-vs-rest",W,0.9166666666666666
+test speakers,"DE, one-vs-rest",X,0.9666666666666667
+test speakers,"DE, one-vs-rest",Y,1.0
+test speakers,"DE, one-vs-rest",Z,0.85
+test speakers,"multiclassPairs, one-vs-rest",A,1.0
+test speakers,"multiclassPairs, one-vs-rest",B,0.8833333333333333
+test speakers,"multiclassPairs, one-vs-rest",C,0.9666666666666667
+test speakers,"multiclassPairs, one-vs-rest",D,0.8833333333333333
+test speakers,"multiclassPairs, one-vs-rest",E,0.9166666666666666
+test speakers,"multiclassPairs, one-vs-rest",F,0.95
+test speakers,"multiclassPairs, one-vs-rest",G,0.9833333333333333
+test speakers,"multiclassPairs, one-vs-rest",H,1.0
+test speakers,"multiclassPairs, one-vs-rest",I,0.9666666666666667
+test speakers,"multiclassPairs, one-vs-rest",J,0.9833333333333333
+test speakers,"multiclassPairs, one-vs-rest",K,0.95
+test speakers,"multiclassPairs, one-vs-rest",L,1.0
+test speakers,"multiclassPairs, one-vs-rest",M,0.864406779661017
+test speakers,"multiclassPairs, one-vs-rest",N,0.7833333333333333
+test speakers,"multiclassPairs, one-vs-rest",O,1.0
+test speakers,"multiclassPairs, one-vs-rest",P,0.9333333333333333
+test speakers,"multiclassPairs, one-vs-rest",Q,1.0
+test speakers,"multiclassPairs, one-vs-rest",R,1.0
+test speakers,"multiclassPairs, one-vs-rest",S,0.95
+test speakers,"multiclassPairs, one-vs-rest",T,0.8833333333333333
+test speakers,"multiclassPairs, one-vs-rest",U,0.9666666666666667
+test speakers,"multiclassPairs, one-vs-rest",V,0.9166666666666666
+test speakers,"multiclassPairs, one-vs-rest",W,0.9333333333333333
+test speakers,"multiclassPairs, one-vs-rest",X,0.9833333333333333
+test speakers,"multiclassPairs, one-vs-rest",Y,1.0
+test speakers,"multiclassPairs, one-vs-rest",Z,0.95
+test speakers,"multiclassPairs, one-vs-one",A,0.9833333333333333
+test speakers,"multiclassPairs, one-vs-one",B,0.9
+test speakers,"multiclassPairs, one-vs-one",C,0.9666666666666667
+test speakers,"multiclassPairs, one-vs-one",D,0.9166666666666666
+test speakers,"multiclassPairs, one-vs-one",E,0.8666666666666667
+test speakers,"multiclassPairs, one-vs-one",F,0.95
+test speakers,"multiclassPairs, one-vs-one",G,0.9833333333333333
+test speakers,"multiclassPairs, one-vs-one",H,1.0
+test speakers,"multiclassPairs, one-vs-one",I,0.9833333333333333
+test speakers,"multiclassPairs, one-vs-one",J,0.9833333333333333
+test speakers,"multiclassPairs, one-vs-one",K,0.9166666666666666
+test speakers,"multiclassPairs, one-vs-one",L,1.0
+test speakers,"multiclassPairs, one-vs-one",M,0.8135593220338984
+test speakers,"multiclassPairs, one-vs-one",N,0.7666666666666667
+test speakers,"multiclassPairs, one-vs-one",O,1.0
+test speakers,"multiclassPairs, one-vs-one",P,0.9166666666666666
+test speakers,"multiclassPairs, one-vs-one",Q,1.0
+test speakers,"multiclassPairs, one-vs-one",R,0.9833333333333333
+test speakers,"multiclassPairs, one-vs-one",S,0.9333333333333333
+test speakers,"multiclassPairs, one-vs-one",T,0.85
+test speakers,"multiclassPairs, one-vs-one",U,0.9833333333333333
+test speakers,"multiclassPairs, one-vs-one",V,0.8833333333333333
+test speakers,"multiclassPairs, one-vs-one",W,0.9
+test speakers,"multiclassPairs, one-vs-one",X,0.9833333333333333
+test speakers,"multiclassPairs, one-vs-one",Y,1.0
+test speakers,"multiclassPairs, one-vs-one",Z,0.8833333333333333
+test speakers,LASSO stability selection,A,1.0
+test speakers,LASSO stability selection,B,0.8666666666666667
+test speakers,LASSO stability selection,C,0.9666666666666667
+test speakers,LASSO stability selection,D,0.9166666666666666
+test speakers,LASSO stability selection,E,0.9333333333333333
+test speakers,LASSO stability selection,F,0.9333333333333333
+test speakers,LASSO stability selection,G,0.9833333333333333
+test speakers,LASSO stability selection,H,1.0
+test speakers,LASSO stability selection,I,0.9666666666666667
+test speakers,LASSO stability selection,J,0.9833333333333333
+test speakers,LASSO stability selection,K,0.9666666666666667
+test speakers,LASSO stability selection,L,1.0
+test speakers,LASSO stability selection,M,0.8305084745762712
+test speakers,LASSO stability selection,N,0.8
+test speakers,LASSO stability selection,O,1.0
+test speakers,LASSO stability selection,P,0.9166666666666666
+test speakers,LASSO stability selection,Q,1.0
+test speakers,LASSO stability selection,R,0.9833333333333333
+test speakers,LASSO stability selection,S,0.9166666666666666
+test speakers,LASSO stability selection,T,0.8666666666666667
+test speakers,LASSO stability selection,U,0.9833333333333333
+test speakers,LASSO stability selection,V,0.8833333333333333
+test speakers,LASSO stability selection,W,0.9333333333333333
+test speakers,LASSO stability selection,X,1.0
+test speakers,LASSO stability selection,Y,0.9833333333333333
+test speakers,LASSO stability selection,Z,0.95
+test speakers,Boruta,A,0.95
+test speakers,Boruta,B,0.8166666666666667
+test speakers,Boruta,C,1.0
+test speakers,Boruta,D,0.9166666666666666
+test speakers,Boruta,E,0.9333333333333333
+test speakers,Boruta,F,0.9666666666666667
+test speakers,Boruta,G,0.9666666666666667
+test speakers,Boruta,H,1.0
+test speakers,Boruta,I,0.9666666666666667
+test speakers,Boruta,J,0.9666666666666667
+test speakers,Boruta,K,0.9666666666666667
+test speakers,Boruta,L,1.0
+test speakers,Boruta,M,0.864406779661017
+test speakers,Boruta,N,0.75
+test speakers,Boruta,O,1.0
+test speakers,Boruta,P,0.8833333333333333
+test speakers,Boruta,Q,1.0
+test speakers,Boruta,R,0.9666666666666667
+test speakers,Boruta,S,0.95
+test speakers,Boruta,T,0.9
+test speakers,Boruta,U,0.95
+test speakers,Boruta,V,0.85
+test speakers,Boruta,W,0.9833333333333333
+test speakers,Boruta,X,0.9833333333333333
+test speakers,Boruta,Y,1.0
+test speakers,Boruta,Z,0.9333333333333333
+test speakers,certified single genes,A,0.0
+test speakers,certified single genes,B,0.0
+test speakers,certified single genes,C,0.016666666666666666
+test speakers,certified single genes,D,0.0
+test speakers,certified single genes,E,0.0
+test speakers,certified single genes,F,0.7666666666666667
+test speakers,certified single genes,G,0.0
+test speakers,certified single genes,H,0.13333333333333333
+test speakers,certified single genes,I,0.0
+test speakers,certified single genes,J,0.0
+test speakers,certified single genes,K,0.0
+test speakers,certified single genes,L,0.016666666666666666
+test speakers,certified single genes,M,0.01694915254237288
+test speakers,certified single genes,N,0.0
+test speakers,certified single genes,O,0.016666666666666666
+test speakers,certified single genes,P,0.0
+test speakers,certified single genes,Q,0.85
+test speakers,certified single genes,R,0.016666666666666666
+test speakers,certified single genes,S,0.9666666666666667
+test speakers,certified single genes,T,0.0
+test speakers,certified single genes,U,0.0
+test speakers,certified single genes,V,0.0
+test speakers,certified single genes,W,0.0
+test speakers,certified single genes,X,0.03333333333333333
+test speakers,certified single genes,Y,0.016666666666666666
+test speakers,certified single genes,Z,0.0
+test speakers,up genes only,A,0.85
+test speakers,up genes only,B,0.5333333333333333
+test speakers,up genes only,C,0.9666666666666667
+test speakers,up genes only,D,0.7333333333333333
+test speakers,up genes only,E,0.7
+test speakers,up genes only,F,0.95
+test speakers,up genes only,G,0.5666666666666667
+test speakers,up genes only,H,1.0
+test speakers,up genes only,I,0.9666666666666667
+test speakers,up genes only,J,0.8833333333333333
+test speakers,up genes only,K,0.75
+test speakers,up genes only,L,0.9333333333333333
+test speakers,up genes only,M,0.6949152542372882
+test speakers,up genes only,N,0.6666666666666666
+test speakers,up genes only,O,0.9833333333333333
+test speakers,up genes only,P,0.38333333333333336
+test speakers,up genes only,Q,0.9166666666666666
+test speakers,up genes only,R,0.9833333333333333
+test speakers,up genes only,S,0.95
+test speakers,up genes only,T,0.7
+test speakers,up genes only,U,0.9
+test speakers,up genes only,V,0.6666666666666666
+test speakers,up genes only,W,0.8
+test speakers,up genes only,X,0.9333333333333333
+test speakers,up genes only,Y,1.0
+test speakers,up genes only,Z,0.8666666666666667
+test speakers,"minimum AUC, same size",A,0.9
+test speakers,"minimum AUC, same size",B,0.7666666666666667
+test speakers,"minimum AUC, same size",C,0.9833333333333333
+test speakers,"minimum AUC, same size",D,0.7666666666666667
+test speakers,"minimum AUC, same size",E,0.7666666666666667
+test speakers,"minimum AUC, same size",F,1.0
+test speakers,"minimum AUC, same size",G,0.85
+test speakers,"minimum AUC, same size",H,1.0
+test speakers,"minimum AUC, same size",I,0.95
+test speakers,"minimum AUC, same size",J,0.9
+test speakers,"minimum AUC, same size",K,0.7333333333333333
+test speakers,"minimum AUC, same size",L,1.0
+test speakers,"minimum AUC, same size",M,0.7457627118644068
+test speakers,"minimum AUC, same size",N,0.7
+test speakers,"minimum AUC, same size",O,0.9833333333333333
+test speakers,"minimum AUC, same size",P,0.6166666666666667
+test speakers,"minimum AUC, same size",Q,1.0
+test speakers,"minimum AUC, same size",R,0.9833333333333333
+test speakers,"minimum AUC, same size",S,0.95
+test speakers,"minimum AUC, same size",T,0.75
+test speakers,"minimum AUC, same size",U,0.9666666666666667
+test speakers,"minimum AUC, same size",V,0.7
+test speakers,"minimum AUC, same size",W,0.9333333333333333
+test speakers,"minimum AUC, same size",X,0.9833333333333333
+test speakers,"minimum AUC, same size",Y,0.9833333333333333
+test speakers,"minimum AUC, same size",Z,0.9166666666666666
+test speakers,no certification,A,1.0
+test speakers,no certification,B,0.9
+test speakers,no certification,C,1.0
+test speakers,no certification,D,0.9166666666666666
+test speakers,no certification,E,0.95
+test speakers,no certification,F,0.9833333333333333
+test speakers,no certification,G,1.0
+test speakers,no certification,H,1.0
+test speakers,no certification,I,0.95
+test speakers,no certification,J,1.0
+test speakers,no certification,K,0.9333333333333333
+test speakers,no certification,L,1.0
+test speakers,no certification,M,0.8305084745762712
+test speakers,no certification,N,0.8
+test speakers,no certification,O,1.0
+test speakers,no certification,P,0.9166666666666666
+test speakers,no certification,Q,1.0
+test speakers,no certification,R,0.9833333333333333
+test speakers,no certification,S,0.95
+test speakers,no certification,T,0.9
+test speakers,no certification,U,0.9666666666666667
+test speakers,no certification,V,0.9
+test speakers,no certification,W,0.9333333333333333
+test speakers,no certification,X,0.9666666666666667
+test speakers,no certification,Y,1.0
+test speakers,no certification,Z,0.9
+test speakers,"our pipeline, others pooled",A,1.0
+test speakers,"our pipeline, others pooled",B,0.8166666666666667
+test speakers,"our pipeline, others pooled",C,0.9666666666666667
+test speakers,"our pipeline, others pooled",D,0.9166666666666666
+test speakers,"our pipeline, others pooled",E,0.9
+test speakers,"our pipeline, others pooled",F,0.9833333333333333
+test speakers,"our pipeline, others pooled",G,0.9833333333333333
+test speakers,"our pipeline, others pooled",H,1.0
+test speakers,"our pipeline, others pooled",I,0.9666666666666667
+test speakers,"our pipeline, others pooled",J,0.95
+test speakers,"our pipeline, others pooled",K,0.9333333333333333
+test speakers,"our pipeline, others pooled",L,1.0
+test speakers,"our pipeline, others pooled",M,0.8305084745762712
+test speakers,"our pipeline, others pooled",N,0.8166666666666667
+test speakers,"our pipeline, others pooled",O,1.0
+test speakers,"our pipeline, others pooled",P,0.9333333333333333
+test speakers,"our pipeline, others pooled",Q,1.0
+test speakers,"our pipeline, others pooled",R,1.0
+test speakers,"our pipeline, others pooled",S,0.9333333333333333
+test speakers,"our pipeline, others pooled",T,0.8833333333333333
+test speakers,"our pipeline, others pooled",U,0.9666666666666667
+test speakers,"our pipeline, others pooled",V,0.8833333333333333
+test speakers,"our pipeline, others pooled",W,0.95
+test speakers,"our pipeline, others pooled",X,0.9833333333333333
+test speakers,"our pipeline, others pooled",Y,1.0
+test speakers,"our pipeline, others pooled",Z,0.9333333333333333

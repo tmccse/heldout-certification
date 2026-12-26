@@ -1,0 +1,277 @@
+cohort,method,type,recall
+Estonia,final method,alfalfa_lucerne,0.15308641975308643
+Estonia,final method,apples,0.24623115577889448
+Estonia,final method,aromatic_medicinal_culinary_plants_spices_herbs,0.0
+Estonia,final method,beans,0.2907216494845361
+Estonia,final method,blackcurrant_cassis,0.044444444444444446
+Estonia,final method,buckwheat,0.632258064516129
+Estonia,final method,clover,0.23848987108655617
+Estonia,final method,fallow_land_not_crop,0.15406562054208273
+Estonia,final method,fresh_vegetables,0.31711145996860285
+Estonia,final method,grain_maize_corn_popcorn,0.8060836501901141
+Estonia,final method,hippophae_sea_buckthorns_seaberry,0.04242424242424243
+Estonia,final method,oats,0.07497467071935157
+Estonia,final method,pasture_meadow_grassland_grass,0.0945054945054945
+Estonia,final method,peas,0.17832167832167833
+Estonia,final method,potatoes,0.21957913998170173
+Estonia,final method,rye,0.16355140186915887
+Estonia,final method,spring_barley,0.0199501246882793
+Estonia,final method,spring_common_soft_wheat,0.28316831683168314
+Estonia,final method,strawberries,0.03903903903903904
+Estonia,final method,winter_barley,0.4616724738675958
+Estonia,final method,winter_common_soft_wheat,0.6259228876127974
+Estonia,final method,winter_rapeseed_rape,0.9070010449320794
+Estonia,final method,winter_triticale,0.05527638190954774
+Estonia,"DE, against every type",alfalfa_lucerne,0.2123456790123457
+Estonia,"DE, against every type",apples,0.3869346733668342
+Estonia,"DE, against every type",aromatic_medicinal_culinary_plants_spices_herbs,0.0410958904109589
+Estonia,"DE, against every type",beans,0.7525773195876289
+Estonia,"DE, against every type",blackcurrant_cassis,0.13333333333333333
+Estonia,"DE, against every type",buckwheat,0.6225806451612903
+Estonia,"DE, against every type",clover,0.14917127071823205
+Estonia,"DE, against every type",fallow_land_not_crop,0.21683309557774608
+Estonia,"DE, against every type",fresh_vegetables,0.35949764521193095
+Estonia,"DE, against every type",grain_maize_corn_popcorn,0.8783269961977186
+Estonia,"DE, against every type",hippophae_sea_buckthorns_seaberry,0.21818181818181817
+Estonia,"DE, against every type",oats,0.24924012158054712
+Estonia,"DE, against every type",pasture_meadow_grassland_grass,0.45714285714285713
+Estonia,"DE, against every type",peas,0.7400932400932401
+Estonia,"DE, against every type",potatoes,0.4080512351326624
+Estonia,"DE, against every type",rye,0.4439252336448598
+Estonia,"DE, against every type",spring_barley,0.38237738985868663
+Estonia,"DE, against every type",spring_common_soft_wheat,0.4881188118811881
+Estonia,"DE, against every type",strawberries,0.0960960960960961
+Estonia,"DE, against every type",winter_barley,0.7770034843205574
+Estonia,"DE, against every type",winter_common_soft_wheat,0.6948318293683347
+Estonia,"DE, against every type",winter_rapeseed_rape,0.9049111807732497
+Estonia,"DE, against every type",winter_triticale,0.1708542713567839
+Estonia,k-TSP (own search),alfalfa_lucerne,0.17037037037037037
+Estonia,k-TSP (own search),apples,0.4321608040201005
+Estonia,k-TSP (own search),aromatic_medicinal_culinary_plants_spices_herbs,0.0547945205479452
+Estonia,k-TSP (own search),beans,0.8
+Estonia,k-TSP (own search),blackcurrant_cassis,0.26666666666666666
+Estonia,k-TSP (own search),buckwheat,0.7225806451612903
+Estonia,k-TSP (own search),clover,0.20257826887661143
+Estonia,k-TSP (own search),fallow_land_not_crop,0.28530670470756064
+Estonia,k-TSP (own search),fresh_vegetables,0.45839874411302983
+Estonia,k-TSP (own search),grain_maize_corn_popcorn,0.8745247148288974
+Estonia,k-TSP (own search),hippophae_sea_buckthorns_seaberry,0.30303030303030304
+Estonia,k-TSP (own search),oats,0.3485309017223911
+Estonia,k-TSP (own search),pasture_meadow_grassland_grass,0.48626373626373626
+Estonia,k-TSP (own search),peas,0.7622377622377622
+Estonia,k-TSP (own search),potatoes,0.31564501372369624
+Estonia,k-TSP (own search),rye,0.5584112149532711
+Estonia,k-TSP (own search),spring_barley,0.5195344970906068
+Estonia,k-TSP (own search),spring_common_soft_wheat,0.45742574257425744
+Estonia,k-TSP (own search),strawberries,0.18618618618618618
+Estonia,k-TSP (own search),winter_barley,0.7857142857142857
+Estonia,k-TSP (own search),winter_common_soft_wheat,0.6972928630024611
+Estonia,k-TSP (own search),winter_rapeseed_rape,0.9310344827586207
+Estonia,k-TSP (own search),winter_triticale,0.10552763819095477
+Estonia,"DE, one-vs-rest",alfalfa_lucerne,0.21481481481481482
+Estonia,"DE, one-vs-rest",apples,0.49246231155778897
+Estonia,"DE, one-vs-rest",aromatic_medicinal_culinary_plants_spices_herbs,0.0273972602739726
+Estonia,"DE, one-vs-rest",beans,0.7402061855670103
+Estonia,"DE, one-vs-rest",blackcurrant_cassis,0.15555555555555556
+Estonia,"DE, one-vs-rest",buckwheat,0.667741935483871
+Estonia,"DE, one-vs-rest",clover,0.17771639042357273
+Estonia,"DE, one-vs-rest",fallow_land_not_crop,0.21540656205420827
+Estonia,"DE, one-vs-rest",fresh_vegetables,0.3877551020408163
+Estonia,"DE, one-vs-rest",grain_maize_corn_popcorn,0.8593155893536122
+Estonia,"DE, one-vs-rest",hippophae_sea_buckthorns_seaberry,0.21818181818181817
+Estonia,"DE, one-vs-rest",oats,0.2877406281661601
+Estonia,"DE, one-vs-rest",pasture_meadow_grassland_grass,0.43241758241758244
+Estonia,"DE, one-vs-rest",peas,0.7552447552447552
+Estonia,"DE, one-vs-rest",potatoes,0.3421774931381519
+Estonia,"DE, one-vs-rest",rye,0.5490654205607477
+Estonia,"DE, one-vs-rest",spring_barley,0.5361596009975063
+Estonia,"DE, one-vs-rest",spring_common_soft_wheat,0.4514851485148515
+Estonia,"DE, one-vs-rest",strawberries,0.11411411411411411
+Estonia,"DE, one-vs-rest",winter_barley,0.764808362369338
+Estonia,"DE, one-vs-rest",winter_common_soft_wheat,0.689909762100082
+Estonia,"DE, one-vs-rest",winter_rapeseed_rape,0.9258098223615465
+Estonia,"DE, one-vs-rest",winter_triticale,0.1407035175879397
+Estonia,"multiclassPairs, one-vs-rest",alfalfa_lucerne,0.17037037037037037
+Estonia,"multiclassPairs, one-vs-rest",apples,0.4321608040201005
+Estonia,"multiclassPairs, one-vs-rest",aromatic_medicinal_culinary_plants_spices_herbs,0.0547945205479452
+Estonia,"multiclassPairs, one-vs-rest",beans,0.8
+Estonia,"multiclassPairs, one-vs-rest",blackcurrant_cassis,0.26666666666666666
+Estonia,"multiclassPairs, one-vs-rest",buckwheat,0.7225806451612903
+Estonia,"multiclassPairs, one-vs-rest",clover,0.20257826887661143
+Estonia,"multiclassPairs, one-vs-rest",fallow_land_not_crop,0.28530670470756064
+Estonia,"multiclassPairs, one-vs-rest",fresh_vegetables,0.45839874411302983
+Estonia,"multiclassPairs, one-vs-rest",grain_maize_corn_popcorn,0.8745247148288974
+Estonia,"multiclassPairs, one-vs-rest",hippophae_sea_buckthorns_seaberry,0.30303030303030304
+Estonia,"multiclassPairs, one-vs-rest",oats,0.3485309017223911
+Estonia,"multiclassPairs, one-vs-rest",pasture_meadow_grassland_grass,0.48626373626373626
+Estonia,"multiclassPairs, one-vs-rest",peas,0.7622377622377622
+Estonia,"multiclassPairs, one-vs-rest",potatoes,0.31564501372369624
+Estonia,"multiclassPairs, one-vs-rest",rye,0.5584112149532711
+Estonia,"multiclassPairs, one-vs-rest",spring_barley,0.5195344970906068
+Estonia,"multiclassPairs, one-vs-rest",spring_common_soft_wheat,0.45742574257425744
+Estonia,"multiclassPairs, one-vs-rest",strawberries,0.18618618618618618
+Estonia,"multiclassPairs, one-vs-rest",winter_barley,0.7857142857142857
+Estonia,"multiclassPairs, one-vs-rest",winter_common_soft_wheat,0.6972928630024611
+Estonia,"multiclassPairs, one-vs-rest",winter_rapeseed_rape,0.9310344827586207
+Estonia,"multiclassPairs, one-vs-rest",winter_triticale,0.10552763819095477
+Estonia,"multiclassPairs, one-vs-one",alfalfa_lucerne,0.22962962962962963
+Estonia,"multiclassPairs, one-vs-one",apples,0.45226130653266333
+Estonia,"multiclassPairs, one-vs-one",aromatic_medicinal_culinary_plants_spices_herbs,0.0136986301369863
+Estonia,"multiclassPairs, one-vs-one",beans,0.7876288659793814
+Estonia,"multiclassPairs, one-vs-one",blackcurrant_cassis,0.17037037037037037
+Estonia,"multiclassPairs, one-vs-one",buckwheat,0.7290322580645161
+Estonia,"multiclassPairs, one-vs-one",clover,0.21086556169429096
+Estonia,"multiclassPairs, one-vs-one",fallow_land_not_crop,0.2738944365192582
+Estonia,"multiclassPairs, one-vs-one",fresh_vegetables,0.37205651491365777
+Estonia,"multiclassPairs, one-vs-one",grain_maize_corn_popcorn,0.8745247148288974
+Estonia,"multiclassPairs, one-vs-one",hippophae_sea_buckthorns_seaberry,0.24848484848484848
+Estonia,"multiclassPairs, one-vs-one",oats,0.3353596757852077
+Estonia,"multiclassPairs, one-vs-one",pasture_meadow_grassland_grass,0.43021978021978025
+Estonia,"multiclassPairs, one-vs-one",peas,0.7342657342657343
+Estonia,"multiclassPairs, one-vs-one",potatoes,0.302836230558097
+Estonia,"multiclassPairs, one-vs-one",rye,0.5490654205607477
+Estonia,"multiclassPairs, one-vs-one",spring_barley,0.44305901911886947
+Estonia,"multiclassPairs, one-vs-one",spring_common_soft_wheat,0.4603960396039604
+Estonia,"multiclassPairs, one-vs-one",strawberries,0.1981981981981982
+Estonia,"multiclassPairs, one-vs-one",winter_barley,0.7003484320557491
+Estonia,"multiclassPairs, one-vs-one",winter_common_soft_wheat,0.6800656275635767
+Estonia,"multiclassPairs, one-vs-one",winter_rapeseed_rape,0.9059561128526645
+Estonia,"multiclassPairs, one-vs-one",winter_triticale,0.07537688442211055
+Estonia,LASSO stability selection,alfalfa_lucerne,0.23703703703703705
+Estonia,LASSO stability selection,apples,0.4472361809045226
+Estonia,LASSO stability selection,aromatic_medicinal_culinary_plants_spices_herbs,0.0410958904109589
+Estonia,LASSO stability selection,beans,0.7917525773195876
+Estonia,LASSO stability selection,blackcurrant_cassis,0.28888888888888886
+Estonia,LASSO stability selection,buckwheat,0.7483870967741936
+Estonia,LASSO stability selection,clover,0.21731123388581952
+Estonia,LASSO stability selection,fallow_land_not_crop,0.24679029957203993
+Estonia,LASSO stability selection,fresh_vegetables,0.3940345368916798
+Estonia,LASSO stability selection,grain_maize_corn_popcorn,0.8783269961977186
+Estonia,LASSO stability selection,hippophae_sea_buckthorns_seaberry,0.2727272727272727
+Estonia,LASSO stability selection,oats,0.3363728470111449
+Estonia,LASSO stability selection,pasture_meadow_grassland_grass,0.4532967032967033
+Estonia,LASSO stability selection,peas,0.7727272727272727
+Estonia,LASSO stability selection,potatoes,0.3595608417200366
+Estonia,LASSO stability selection,rye,0.544392523364486
+Estonia,LASSO stability selection,spring_barley,0.5361596009975063
+Estonia,LASSO stability selection,spring_common_soft_wheat,0.4158415841584158
+Estonia,LASSO stability selection,strawberries,0.21921921921921922
+Estonia,LASSO stability selection,winter_barley,0.7752613240418118
+Estonia,LASSO stability selection,winter_common_soft_wheat,0.6735028712059065
+Estonia,LASSO stability selection,winter_rapeseed_rape,0.93521421107628
+Estonia,LASSO stability selection,winter_triticale,0.12562814070351758
+Estonia,Boruta,alfalfa_lucerne,0.24938271604938272
+Estonia,Boruta,apples,0.507537688442211
+Estonia,Boruta,aromatic_medicinal_culinary_plants_spices_herbs,0.0
+Estonia,Boruta,beans,0.7319587628865979
+Estonia,Boruta,blackcurrant_cassis,0.18518518518518517
+Estonia,Boruta,buckwheat,0.6483870967741936
+Estonia,Boruta,clover,0.17863720073664824
+Estonia,Boruta,fallow_land_not_crop,0.2268188302425107
+Estonia,Boruta,fresh_vegetables,0.4379905808477237
+Estonia,Boruta,grain_maize_corn_popcorn,0.8745247148288974
+Estonia,Boruta,hippophae_sea_buckthorns_seaberry,0.24848484848484848
+Estonia,Boruta,oats,0.2968591691995947
+Estonia,Boruta,pasture_meadow_grassland_grass,0.45384615384615384
+Estonia,Boruta,peas,0.754079254079254
+Estonia,Boruta,potatoes,0.3110704483074108
+Estonia,Boruta,rye,0.5163551401869159
+Estonia,Boruta,spring_barley,0.5203657522859518
+Estonia,Boruta,spring_common_soft_wheat,0.43366336633663366
+Estonia,Boruta,strawberries,0.12612612612612611
+Estonia,Boruta,winter_barley,0.7473867595818815
+Estonia,Boruta,winter_common_soft_wheat,0.6743232157506153
+Estonia,Boruta,winter_rapeseed_rape,0.9195402298850575
+Estonia,Boruta,winter_triticale,0.10050251256281408
+Estonia,up genes only,alfalfa_lucerne,0.17037037037037037
+Estonia,up genes only,apples,0.0
+Estonia,up genes only,aromatic_medicinal_culinary_plants_spices_herbs,0.0
+Estonia,up genes only,beans,0.016494845360824743
+Estonia,up genes only,blackcurrant_cassis,0.014814814814814815
+Estonia,up genes only,buckwheat,0.0935483870967742
+Estonia,up genes only,clover,0.0027624309392265192
+Estonia,up genes only,fallow_land_not_crop,0.018544935805991442
+Estonia,up genes only,fresh_vegetables,0.007849293563579277
+Estonia,up genes only,grain_maize_corn_popcorn,0.7186311787072244
+Estonia,up genes only,hippophae_sea_buckthorns_seaberry,0.012121212121212121
+Estonia,up genes only,oats,0.04559270516717325
+Estonia,up genes only,pasture_meadow_grassland_grass,0.020879120879120878
+Estonia,up genes only,peas,0.5547785547785548
+Estonia,up genes only,potatoes,0.1948764867337603
+Estonia,up genes only,rye,0.10747663551401869
+Estonia,up genes only,spring_barley,0.014131338320864505
+Estonia,up genes only,spring_common_soft_wheat,0.0049504950495049506
+Estonia,up genes only,strawberries,0.003003003003003003
+Estonia,up genes only,winter_barley,0.4843205574912892
+Estonia,up genes only,winter_common_soft_wheat,0.06480721903199343
+Estonia,up genes only,winter_rapeseed_rape,0.8537095088819227
+Estonia,up genes only,winter_triticale,0.01507537688442211
+Estonia,"minimum AUC, same size",alfalfa_lucerne,0.10864197530864197
+Estonia,"minimum AUC, same size",apples,0.11557788944723618
+Estonia,"minimum AUC, same size",aromatic_medicinal_culinary_plants_spices_herbs,0.0136986301369863
+Estonia,"minimum AUC, same size",beans,0.41237113402061853
+Estonia,"minimum AUC, same size",blackcurrant_cassis,0.014814814814814815
+Estonia,"minimum AUC, same size",buckwheat,0.6225806451612903
+Estonia,"minimum AUC, same size",clover,0.12154696132596685
+Estonia,"minimum AUC, same size",fallow_land_not_crop,0.09415121255349501
+Estonia,"minimum AUC, same size",fresh_vegetables,0.2731554160125589
+Estonia,"minimum AUC, same size",grain_maize_corn_popcorn,0.7680608365019012
+Estonia,"minimum AUC, same size",hippophae_sea_buckthorns_seaberry,0.11515151515151516
+Estonia,"minimum AUC, same size",oats,0.07801418439716312
+Estonia,"minimum AUC, same size",pasture_meadow_grassland_grass,0.07692307692307693
+Estonia,"minimum AUC, same size",peas,0.09090909090909091
+Estonia,"minimum AUC, same size",potatoes,0.38151875571820676
+Estonia,"minimum AUC, same size",rye,0.15186915887850466
+Estonia,"minimum AUC, same size",spring_barley,0.004156275976724855
+Estonia,"minimum AUC, same size",spring_common_soft_wheat,0.22277227722772278
+Estonia,"minimum AUC, same size",strawberries,0.06006006006006006
+Estonia,"minimum AUC, same size",winter_barley,0.5121951219512195
+Estonia,"minimum AUC, same size",winter_common_soft_wheat,0.5824446267432322
+Estonia,"minimum AUC, same size",winter_rapeseed_rape,0.9122257053291536
+Estonia,"minimum AUC, same size",winter_triticale,0.05527638190954774
+Estonia,no certification,alfalfa_lucerne,0.22962962962962963
+Estonia,no certification,apples,0.4271356783919598
+Estonia,no certification,aromatic_medicinal_culinary_plants_spices_herbs,0.0410958904109589
+Estonia,no certification,beans,0.8082474226804124
+Estonia,no certification,blackcurrant_cassis,0.2962962962962963
+Estonia,no certification,buckwheat,0.7483870967741936
+Estonia,no certification,clover,0.22559852670349909
+Estonia,no certification,fallow_land_not_crop,0.268188302425107
+Estonia,no certification,fresh_vegetables,0.42229199372056514
+Estonia,no certification,grain_maize_corn_popcorn,0.8935361216730038
+Estonia,no certification,hippophae_sea_buckthorns_seaberry,0.296969696969697
+Estonia,no certification,oats,0.3657548125633232
+Estonia,no certification,pasture_meadow_grassland_grass,0.47637362637362635
+Estonia,no certification,peas,0.7692307692307693
+Estonia,no certification,potatoes,0.34766697163769444
+Estonia,no certification,rye,0.5771028037383178
+Estonia,no certification,spring_barley,0.5303408146300914
+Estonia,no certification,spring_common_soft_wheat,0.46831683168316834
+Estonia,no certification,strawberries,0.2552552552552553
+Estonia,no certification,winter_barley,0.8118466898954704
+Estonia,no certification,winter_common_soft_wheat,0.6874487284659557
+Estonia,no certification,winter_rapeseed_rape,0.9320794148380356
+Estonia,no certification,winter_triticale,0.09547738693467336
+Estonia,"our pipeline, others pooled",alfalfa_lucerne,0.26666666666666666
+Estonia,"our pipeline, others pooled",apples,0.4221105527638191
+Estonia,"our pipeline, others pooled",aromatic_medicinal_culinary_plants_spices_herbs,0.0136986301369863
+Estonia,"our pipeline, others pooled",beans,0.7072164948453609
+Estonia,"our pipeline, others pooled",blackcurrant_cassis,0.17777777777777778
+Estonia,"our pipeline, others pooled",buckwheat,0.6838709677419355
+Estonia,"our pipeline, others pooled",clover,0.1850828729281768
+Estonia,"our pipeline, others pooled",fallow_land_not_crop,0.20399429386590584
+Estonia,"our pipeline, others pooled",fresh_vegetables,0.2967032967032967
+Estonia,"our pipeline, others pooled",grain_maize_corn_popcorn,0.9049429657794676
+Estonia,"our pipeline, others pooled",hippophae_sea_buckthorns_seaberry,0.21818181818181817
+Estonia,"our pipeline, others pooled",oats,0.2806484295845998
+Estonia,"our pipeline, others pooled",pasture_meadow_grassland_grass,0.29835164835164835
+Estonia,"our pipeline, others pooled",peas,0.7249417249417249
+Estonia,"our pipeline, others pooled",potatoes,0.292772186642269
+Estonia,"our pipeline, others pooled",rye,0.3878504672897196
+Estonia,"our pipeline, others pooled",spring_barley,0.3931837073981712
+Estonia,"our pipeline, others pooled",spring_common_soft_wheat,0.4752475247524752
+Estonia,"our pipeline, others pooled",strawberries,0.10810810810810811
+Estonia,"our pipeline, others pooled",winter_barley,0.7804878048780488
+Estonia,"our pipeline, others pooled",winter_common_soft_wheat,0.6735028712059065
+Estonia,"our pipeline, others pooled",winter_rapeseed_rape,0.9383490073145245
+Estonia,"our pipeline, others pooled",winter_triticale,0.11055276381909548

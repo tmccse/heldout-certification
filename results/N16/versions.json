@@ -1,0 +1,8 @@
+{
+  "python": "3.10.12",
+  "platform": "Linux-6.17.2-1-pve-x86_64-with-glibc2.35",
+  "numpy": "2.2.6",
+  "pandas": "2.3.3",
+  "scipy": "1.15.3",
+  "sklearn": "1.7.2"
+}

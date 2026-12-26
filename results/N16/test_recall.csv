@@ -1,0 +1,415 @@
+cohort,method,type,recall
+CPTAC,final method,BRCA,0.9743589743589743
+CPTAC,final method,COAD,0.6952380952380952
+CPTAC,final method,GBM,0.983957219251337
+CPTAC,final method,HNSC,0.7592592592592593
+CPTAC,final method,KIRP,1.0
+CPTAC,final method,LAML,1.0
+CPTAC,final method,LUAD,0.9736842105263158
+CPTAC,final method,LUSC,0.8623853211009175
+CPTAC,final method,OV,0.9702970297029703
+CPTAC,final method,PAAD,0.9440993788819876
+CPTAC,final method,SKCM,0.9936305732484076
+CPTAC,final method,STAD,0.6026490066225165
+CPTAC,final method,UCEC,0.9125
+CPTAC,"DE, against every type",BRCA,0.9743589743589743
+CPTAC,"DE, against every type",COAD,0.6857142857142857
+CPTAC,"DE, against every type",GBM,0.9679144385026738
+CPTAC,"DE, against every type",HNSC,0.7962962962962963
+CPTAC,"DE, against every type",KIRP,1.0
+CPTAC,"DE, against every type",LAML,1.0
+CPTAC,"DE, against every type",LUAD,0.9824561403508771
+CPTAC,"DE, against every type",LUSC,0.8165137614678899
+CPTAC,"DE, against every type",OV,0.9405940594059405
+CPTAC,"DE, against every type",PAAD,0.9565217391304348
+CPTAC,"DE, against every type",SKCM,0.9872611464968153
+CPTAC,"DE, against every type",STAD,0.6357615894039735
+CPTAC,"DE, against every type",UCEC,0.9125
+CPTAC,k-TSP (own search),BRCA,0.9658119658119658
+CPTAC,k-TSP (own search),COAD,0.7142857142857143
+CPTAC,k-TSP (own search),GBM,0.9946524064171123
+CPTAC,k-TSP (own search),HNSC,0.9166666666666666
+CPTAC,k-TSP (own search),KIRP,1.0
+CPTAC,k-TSP (own search),LAML,1.0
+CPTAC,k-TSP (own search),LUAD,0.9956140350877193
+CPTAC,k-TSP (own search),LUSC,0.8256880733944955
+CPTAC,k-TSP (own search),OV,0.8415841584158416
+CPTAC,k-TSP (own search),PAAD,0.9627329192546584
+CPTAC,k-TSP (own search),SKCM,0.9936305732484076
+CPTAC,k-TSP (own search),STAD,0.11258278145695365
+CPTAC,k-TSP (own search),UCEC,0.7625
+CPTAC,"DE, one-vs-rest",BRCA,0.9658119658119658
+CPTAC,"DE, one-vs-rest",COAD,0.7619047619047619
+CPTAC,"DE, one-vs-rest",GBM,0.9946524064171123
+CPTAC,"DE, one-vs-rest",HNSC,0.9074074074074074
+CPTAC,"DE, one-vs-rest",KIRP,1.0
+CPTAC,"DE, one-vs-rest",LAML,0.9933774834437086
+CPTAC,"DE, one-vs-rest",LUAD,0.9780701754385965
+CPTAC,"DE, one-vs-rest",LUSC,0.8715596330275229
+CPTAC,"DE, one-vs-rest",OV,0.9603960396039604
+CPTAC,"DE, one-vs-rest",PAAD,0.9751552795031055
+CPTAC,"DE, one-vs-rest",SKCM,0.9936305732484076
+CPTAC,"DE, one-vs-rest",STAD,0.1986754966887417
+CPTAC,"DE, one-vs-rest",UCEC,0.9583333333333334
+CPTAC,certified single genes,BRCA,0.9316239316239316
+CPTAC,certified single genes,COAD,0.49523809523809526
+CPTAC,certified single genes,GBM,0.9732620320855615
+CPTAC,certified single genes,HNSC,0.037037037037037035
+CPTAC,certified single genes,KIRP,1.0
+CPTAC,certified single genes,LAML,0.9867549668874173
+CPTAC,certified single genes,LUAD,0.8947368421052632
+CPTAC,certified single genes,LUSC,0.8899082568807339
+CPTAC,certified single genes,OV,0.900990099009901
+CPTAC,certified single genes,PAAD,0.7950310559006211
+CPTAC,certified single genes,SKCM,0.9235668789808917
+CPTAC,certified single genes,STAD,0.08609271523178808
+CPTAC,certified single genes,UCEC,0.7125
+CPTAC,up genes only,BRCA,0.9658119658119658
+CPTAC,up genes only,COAD,0.5714285714285714
+CPTAC,up genes only,GBM,0.9893048128342246
+CPTAC,up genes only,HNSC,0.49074074074074076
+CPTAC,up genes only,KIRP,1.0
+CPTAC,up genes only,LAML,1.0
+CPTAC,up genes only,LUAD,0.9868421052631579
+CPTAC,up genes only,LUSC,0.7064220183486238
+CPTAC,up genes only,OV,0.9603960396039604
+CPTAC,up genes only,PAAD,0.8695652173913043
+CPTAC,up genes only,SKCM,0.9872611464968153
+CPTAC,up genes only,STAD,0.4503311258278146
+CPTAC,up genes only,UCEC,0.9125
+CPTAC,"minimum AUC, same size",BRCA,0.9743589743589743
+CPTAC,"minimum AUC, same size",COAD,0.6095238095238096
+CPTAC,"minimum AUC, same size",GBM,0.9786096256684492
+CPTAC,"minimum AUC, same size",HNSC,0.8611111111111112
+CPTAC,"minimum AUC, same size",KIRP,1.0
+CPTAC,"minimum AUC, same size",LAML,1.0
+CPTAC,"minimum AUC, same size",LUAD,0.9824561403508771
+CPTAC,"minimum AUC, same size",LUSC,0.8990825688073395
+CPTAC,"minimum AUC, same size",OV,0.9702970297029703
+CPTAC,"minimum AUC, same size",PAAD,0.9751552795031055
+CPTAC,"minimum AUC, same size",SKCM,0.9936305732484076
+CPTAC,"minimum AUC, same size",STAD,0.2582781456953642
+CPTAC,"minimum AUC, same size",UCEC,0.9541666666666667
+CPTAC,no certification,BRCA,0.9658119658119658
+CPTAC,no certification,COAD,0.8571428571428571
+CPTAC,no certification,GBM,0.983957219251337
+CPTAC,no certification,HNSC,0.8240740740740741
+CPTAC,no certification,KIRP,1.0
+CPTAC,no certification,LAML,1.0
+CPTAC,no certification,LUAD,0.9912280701754386
+CPTAC,no certification,LUSC,0.8348623853211009
+CPTAC,no certification,OV,0.9504950495049505
+CPTAC,no certification,PAAD,0.9440993788819876
+CPTAC,no certification,SKCM,0.9936305732484076
+CPTAC,no certification,STAD,0.7350993377483444
+CPTAC,no certification,UCEC,0.9
+CPTAC,"our pipeline, others pooled",BRCA,0.9743589743589743
+CPTAC,"our pipeline, others pooled",COAD,0.780952380952381
+CPTAC,"our pipeline, others pooled",GBM,0.983957219251337
+CPTAC,"our pipeline, others pooled",HNSC,0.7870370370370371
+CPTAC,"our pipeline, others pooled",KIRP,1.0
+CPTAC,"our pipeline, others pooled",LAML,1.0
+CPTAC,"our pipeline, others pooled",LUAD,1.0
+CPTAC,"our pipeline, others pooled",LUSC,0.8073394495412844
+CPTAC,"our pipeline, others pooled",OV,0.9504950495049505
+CPTAC,"our pipeline, others pooled",PAAD,0.8944099378881988
+CPTAC,"our pipeline, others pooled",SKCM,0.9936305732484076
+CPTAC,"our pipeline, others pooled",STAD,0.33774834437086093
+CPTAC,"our pipeline, others pooled",UCEC,0.7166666666666667
+TCGA test,final method,ACC,1.0
+TCGA test,final method,BLCA,0.8888888888888888
+TCGA test,final method,BRCA,0.9863013698630136
+TCGA test,final method,CESC,0.9836065573770492
+TCGA test,final method,CHOL,0.7142857142857143
+TCGA test,final method,COAD,0.782608695652174
+TCGA test,final method,DLBC,1.0
+TCGA test,final method,ESCA,0.8108108108108109
+TCGA test,final method,GBM,0.9285714285714286
+TCGA test,final method,HNSC,0.9134615384615384
+TCGA test,final method,KICH,0.8461538461538461
+TCGA test,final method,KIRC,0.9150943396226415
+TCGA test,final method,KIRP,0.8793103448275862
+TCGA test,final method,LAML,1.0
+TCGA test,final method,LGG,0.9320388349514563
+TCGA test,final method,LIHC,0.972972972972973
+TCGA test,final method,LUAD,0.9326923076923077
+TCGA test,final method,LUSC,0.94
+TCGA test,final method,MESO,1.0
+TCGA test,final method,OV,0.9647058823529412
+TCGA test,final method,PAAD,1.0
+TCGA test,final method,PCPG,1.0
+TCGA test,final method,PRAD,1.0
+TCGA test,final method,READ,0.8181818181818182
+TCGA test,final method,SARC,0.8846153846153846
+TCGA test,final method,SKCM,0.9574468085106383
+TCGA test,final method,STAD,0.9024390243902439
+TCGA test,final method,TGCT,1.0
+TCGA test,final method,THCA,1.0
+TCGA test,final method,THYM,1.0
+TCGA test,final method,UCEC,0.9724770642201835
+TCGA test,final method,UCS,0.8181818181818182
+TCGA test,final method,UVM,1.0
+TCGA test,"DE, against every type",ACC,1.0
+TCGA test,"DE, against every type",BLCA,0.9012345679012346
+TCGA test,"DE, against every type",BRCA,0.9771689497716894
+TCGA test,"DE, against every type",CESC,0.9836065573770492
+TCGA test,"DE, against every type",CHOL,0.7142857142857143
+TCGA test,"DE, against every type",COAD,0.782608695652174
+TCGA test,"DE, against every type",DLBC,0.9
+TCGA test,"DE, against every type",ESCA,0.8108108108108109
+TCGA test,"DE, against every type",GBM,0.9464285714285714
+TCGA test,"DE, against every type",HNSC,0.9038461538461539
+TCGA test,"DE, against every type",KICH,0.8461538461538461
+TCGA test,"DE, against every type",KIRC,0.9245283018867925
+TCGA test,"DE, against every type",KIRP,0.9310344827586207
+TCGA test,"DE, against every type",LAML,1.0
+TCGA test,"DE, against every type",LGG,0.912621359223301
+TCGA test,"DE, against every type",LIHC,0.9459459459459459
+TCGA test,"DE, against every type",LUAD,0.9326923076923077
+TCGA test,"DE, against every type",LUSC,0.87
+TCGA test,"DE, against every type",MESO,1.0
+TCGA test,"DE, against every type",OV,0.9764705882352941
+TCGA test,"DE, against every type",PAAD,0.9142857142857143
+TCGA test,"DE, against every type",PCPG,1.0
+TCGA test,"DE, against every type",PRAD,1.0
+TCGA test,"DE, against every type",READ,0.5151515151515151
+TCGA test,"DE, against every type",SARC,0.9230769230769231
+TCGA test,"DE, against every type",SKCM,0.9468085106382979
+TCGA test,"DE, against every type",STAD,0.8902439024390244
+TCGA test,"DE, against every type",TGCT,1.0
+TCGA test,"DE, against every type",THCA,0.9801980198019802
+TCGA test,"DE, against every type",THYM,1.0
+TCGA test,"DE, against every type",UCEC,0.9174311926605505
+TCGA test,"DE, against every type",UCS,0.8181818181818182
+TCGA test,"DE, against every type",UVM,1.0
+TCGA test,k-TSP (own search),ACC,1.0
+TCGA test,k-TSP (own search),BLCA,0.9012345679012346
+TCGA test,k-TSP (own search),BRCA,0.9863013698630136
+TCGA test,k-TSP (own search),CESC,0.9836065573770492
+TCGA test,k-TSP (own search),CHOL,0.7142857142857143
+TCGA test,k-TSP (own search),COAD,0.8369565217391305
+TCGA test,k-TSP (own search),DLBC,1.0
+TCGA test,k-TSP (own search),ESCA,0.7837837837837838
+TCGA test,k-TSP (own search),GBM,0.9642857142857143
+TCGA test,k-TSP (own search),HNSC,0.9711538461538461
+TCGA test,k-TSP (own search),KICH,0.8461538461538461
+TCGA test,k-TSP (own search),KIRC,0.9245283018867925
+TCGA test,k-TSP (own search),KIRP,0.896551724137931
+TCGA test,k-TSP (own search),LAML,1.0
+TCGA test,k-TSP (own search),LGG,0.9223300970873787
+TCGA test,k-TSP (own search),LIHC,0.9594594594594594
+TCGA test,k-TSP (own search),LUAD,0.9519230769230769
+TCGA test,k-TSP (own search),LUSC,0.93
+TCGA test,k-TSP (own search),MESO,1.0
+TCGA test,k-TSP (own search),OV,0.9764705882352941
+TCGA test,k-TSP (own search),PAAD,1.0
+TCGA test,k-TSP (own search),PCPG,1.0
+TCGA test,k-TSP (own search),PRAD,1.0
+TCGA test,k-TSP (own search),READ,0.6666666666666666
+TCGA test,k-TSP (own search),SARC,0.9230769230769231
+TCGA test,k-TSP (own search),SKCM,0.9680851063829787
+TCGA test,k-TSP (own search),STAD,0.9390243902439024
+TCGA test,k-TSP (own search),TGCT,1.0
+TCGA test,k-TSP (own search),THCA,1.0
+TCGA test,k-TSP (own search),THYM,1.0
+TCGA test,k-TSP (own search),UCEC,0.963302752293578
+TCGA test,k-TSP (own search),UCS,0.9090909090909091
+TCGA test,k-TSP (own search),UVM,1.0
+TCGA test,"DE, one-vs-rest",ACC,1.0
+TCGA test,"DE, one-vs-rest",BLCA,0.8765432098765432
+TCGA test,"DE, one-vs-rest",BRCA,0.9863013698630136
+TCGA test,"DE, one-vs-rest",CESC,0.9508196721311475
+TCGA test,"DE, one-vs-rest",CHOL,0.7142857142857143
+TCGA test,"DE, one-vs-rest",COAD,0.7717391304347826
+TCGA test,"DE, one-vs-rest",DLBC,1.0
+TCGA test,"DE, one-vs-rest",ESCA,0.8108108108108109
+TCGA test,"DE, one-vs-rest",GBM,0.9285714285714286
+TCGA test,"DE, one-vs-rest",HNSC,0.9134615384615384
+TCGA test,"DE, one-vs-rest",KICH,0.7692307692307693
+TCGA test,"DE, one-vs-rest",KIRC,0.9339622641509434
+TCGA test,"DE, one-vs-rest",KIRP,0.896551724137931
+TCGA test,"DE, one-vs-rest",LAML,1.0
+TCGA test,"DE, one-vs-rest",LGG,0.883495145631068
+TCGA test,"DE, one-vs-rest",LIHC,0.9459459459459459
+TCGA test,"DE, one-vs-rest",LUAD,0.9519230769230769
+TCGA test,"DE, one-vs-rest",LUSC,0.93
+TCGA test,"DE, one-vs-rest",MESO,1.0
+TCGA test,"DE, one-vs-rest",OV,0.9647058823529412
+TCGA test,"DE, one-vs-rest",PAAD,1.0
+TCGA test,"DE, one-vs-rest",PCPG,1.0
+TCGA test,"DE, one-vs-rest",PRAD,1.0
+TCGA test,"DE, one-vs-rest",READ,0.5757575757575758
+TCGA test,"DE, one-vs-rest",SARC,0.9230769230769231
+TCGA test,"DE, one-vs-rest",SKCM,0.9574468085106383
+TCGA test,"DE, one-vs-rest",STAD,0.9390243902439024
+TCGA test,"DE, one-vs-rest",TGCT,1.0
+TCGA test,"DE, one-vs-rest",THCA,1.0
+TCGA test,"DE, one-vs-rest",THYM,1.0
+TCGA test,"DE, one-vs-rest",UCEC,0.9174311926605505
+TCGA test,"DE, one-vs-rest",UCS,0.8181818181818182
+TCGA test,"DE, one-vs-rest",UVM,1.0
+TCGA test,certified single genes,ACC,1.0
+TCGA test,certified single genes,BLCA,0.7654320987654321
+TCGA test,certified single genes,BRCA,0.9634703196347032
+TCGA test,certified single genes,CESC,0.8360655737704918
+TCGA test,certified single genes,CHOL,0.7142857142857143
+TCGA test,certified single genes,COAD,0.6521739130434783
+TCGA test,certified single genes,DLBC,1.0
+TCGA test,certified single genes,ESCA,0.6486486486486487
+TCGA test,certified single genes,GBM,0.875
+TCGA test,certified single genes,HNSC,0.8942307692307693
+TCGA test,certified single genes,KICH,0.8461538461538461
+TCGA test,certified single genes,KIRC,0.8867924528301887
+TCGA test,certified single genes,KIRP,0.8793103448275862
+TCGA test,certified single genes,LAML,1.0
+TCGA test,certified single genes,LGG,0.8543689320388349
+TCGA test,certified single genes,LIHC,0.9594594594594594
+TCGA test,certified single genes,LUAD,0.9134615384615384
+TCGA test,certified single genes,LUSC,0.78
+TCGA test,certified single genes,MESO,0.9411764705882353
+TCGA test,certified single genes,OV,0.9411764705882353
+TCGA test,certified single genes,PAAD,0.9142857142857143
+TCGA test,certified single genes,PCPG,1.0
+TCGA test,certified single genes,PRAD,1.0
+TCGA test,certified single genes,READ,0.6666666666666666
+TCGA test,certified single genes,SARC,0.8461538461538461
+TCGA test,certified single genes,SKCM,0.8936170212765957
+TCGA test,certified single genes,STAD,0.9024390243902439
+TCGA test,certified single genes,TGCT,1.0
+TCGA test,certified single genes,THCA,0.9900990099009901
+TCGA test,certified single genes,THYM,1.0
+TCGA test,certified single genes,UCEC,0.7889908256880734
+TCGA test,certified single genes,UCS,0.7272727272727273
+TCGA test,certified single genes,UVM,1.0
+TCGA test,up genes only,ACC,1.0
+TCGA test,up genes only,BLCA,0.8765432098765432
+TCGA test,up genes only,BRCA,0.9817351598173516
+TCGA test,up genes only,CESC,0.9836065573770492
+TCGA test,up genes only,CHOL,0.7142857142857143
+TCGA test,up genes only,COAD,0.7934782608695652
+TCGA test,up genes only,DLBC,1.0
+TCGA test,up genes only,ESCA,0.8108108108108109
+TCGA test,up genes only,GBM,0.9821428571428571
+TCGA test,up genes only,HNSC,0.9326923076923077
+TCGA test,up genes only,KICH,0.8461538461538461
+TCGA test,up genes only,KIRC,0.8962264150943396
+TCGA test,up genes only,KIRP,0.9137931034482759
+TCGA test,up genes only,LAML,1.0
+TCGA test,up genes only,LGG,0.9320388349514563
+TCGA test,up genes only,LIHC,0.9594594594594594
+TCGA test,up genes only,LUAD,0.9326923076923077
+TCGA test,up genes only,LUSC,0.92
+TCGA test,up genes only,MESO,1.0
+TCGA test,up genes only,OV,0.9764705882352941
+TCGA test,up genes only,PAAD,1.0
+TCGA test,up genes only,PCPG,1.0
+TCGA test,up genes only,PRAD,1.0
+TCGA test,up genes only,READ,0.5757575757575758
+TCGA test,up genes only,SARC,0.9423076923076923
+TCGA test,up genes only,SKCM,0.9574468085106383
+TCGA test,up genes only,STAD,0.8902439024390244
+TCGA test,up genes only,TGCT,1.0
+TCGA test,up genes only,THCA,0.9900990099009901
+TCGA test,up genes only,THYM,1.0
+TCGA test,up genes only,UCEC,0.926605504587156
+TCGA test,up genes only,UCS,0.8181818181818182
+TCGA test,up genes only,UVM,1.0
+TCGA test,"minimum AUC, same size",ACC,1.0
+TCGA test,"minimum AUC, same size",BLCA,0.8765432098765432
+TCGA test,"minimum AUC, same size",BRCA,0.9863013698630136
+TCGA test,"minimum AUC, same size",CESC,1.0
+TCGA test,"minimum AUC, same size",CHOL,0.7142857142857143
+TCGA test,"minimum AUC, same size",COAD,0.7717391304347826
+TCGA test,"minimum AUC, same size",DLBC,1.0
+TCGA test,"minimum AUC, same size",ESCA,0.8108108108108109
+TCGA test,"minimum AUC, same size",GBM,0.9464285714285714
+TCGA test,"minimum AUC, same size",HNSC,0.9423076923076923
+TCGA test,"minimum AUC, same size",KICH,0.8461538461538461
+TCGA test,"minimum AUC, same size",KIRC,0.9245283018867925
+TCGA test,"minimum AUC, same size",KIRP,0.9137931034482759
+TCGA test,"minimum AUC, same size",LAML,1.0
+TCGA test,"minimum AUC, same size",LGG,0.9029126213592233
+TCGA test,"minimum AUC, same size",LIHC,0.972972972972973
+TCGA test,"minimum AUC, same size",LUAD,0.9326923076923077
+TCGA test,"minimum AUC, same size",LUSC,0.95
+TCGA test,"minimum AUC, same size",MESO,1.0
+TCGA test,"minimum AUC, same size",OV,0.9647058823529412
+TCGA test,"minimum AUC, same size",PAAD,0.9714285714285714
+TCGA test,"minimum AUC, same size",PCPG,1.0
+TCGA test,"minimum AUC, same size",PRAD,1.0
+TCGA test,"minimum AUC, same size",READ,0.7878787878787878
+TCGA test,"minimum AUC, same size",SARC,0.9038461538461539
+TCGA test,"minimum AUC, same size",SKCM,0.9574468085106383
+TCGA test,"minimum AUC, same size",STAD,0.9024390243902439
+TCGA test,"minimum AUC, same size",TGCT,1.0
+TCGA test,"minimum AUC, same size",THCA,0.9900990099009901
+TCGA test,"minimum AUC, same size",THYM,1.0
+TCGA test,"minimum AUC, same size",UCEC,0.9357798165137615
+TCGA test,"minimum AUC, same size",UCS,0.7272727272727273
+TCGA test,"minimum AUC, same size",UVM,1.0
+TCGA test,no certification,ACC,1.0
+TCGA test,no certification,BLCA,0.9012345679012346
+TCGA test,no certification,BRCA,0.9863013698630136
+TCGA test,no certification,CESC,0.9836065573770492
+TCGA test,no certification,CHOL,0.7142857142857143
+TCGA test,no certification,COAD,0.8369565217391305
+TCGA test,no certification,DLBC,1.0
+TCGA test,no certification,ESCA,0.8648648648648649
+TCGA test,no certification,GBM,0.9464285714285714
+TCGA test,no certification,HNSC,0.9326923076923077
+TCGA test,no certification,KICH,0.8461538461538461
+TCGA test,no certification,KIRC,0.9245283018867925
+TCGA test,no certification,KIRP,0.896551724137931
+TCGA test,no certification,LAML,1.0
+TCGA test,no certification,LGG,0.9320388349514563
+TCGA test,no certification,LIHC,0.9594594594594594
+TCGA test,no certification,LUAD,0.9423076923076923
+TCGA test,no certification,LUSC,0.92
+TCGA test,no certification,MESO,1.0
+TCGA test,no certification,OV,0.9764705882352941
+TCGA test,no certification,PAAD,1.0
+TCGA test,no certification,PCPG,1.0
+TCGA test,no certification,PRAD,1.0
+TCGA test,no certification,READ,0.6666666666666666
+TCGA test,no certification,SARC,0.9230769230769231
+TCGA test,no certification,SKCM,0.9574468085106383
+TCGA test,no certification,STAD,0.926829268292683
+TCGA test,no certification,TGCT,1.0
+TCGA test,no certification,THCA,1.0
+TCGA test,no certification,THYM,1.0
+TCGA test,no certification,UCEC,0.9908256880733946
+TCGA test,no certification,UCS,0.8181818181818182
+TCGA test,no certification,UVM,1.0
+TCGA test,"our pipeline, others pooled",ACC,1.0
+TCGA test,"our pipeline, others pooled",BLCA,0.9259259259259259
+TCGA test,"our pipeline, others pooled",BRCA,0.9863013698630136
+TCGA test,"our pipeline, others pooled",CESC,0.9836065573770492
+TCGA test,"our pipeline, others pooled",CHOL,0.7142857142857143
+TCGA test,"our pipeline, others pooled",COAD,0.8260869565217391
+TCGA test,"our pipeline, others pooled",DLBC,1.0
+TCGA test,"our pipeline, others pooled",ESCA,0.8648648648648649
+TCGA test,"our pipeline, others pooled",GBM,0.9642857142857143
+TCGA test,"our pipeline, others pooled",HNSC,0.9615384615384616
+TCGA test,"our pipeline, others pooled",KICH,0.8461538461538461
+TCGA test,"our pipeline, others pooled",KIRC,0.9339622641509434
+TCGA test,"our pipeline, others pooled",KIRP,0.896551724137931
+TCGA test,"our pipeline, others pooled",LAML,1.0
+TCGA test,"our pipeline, others pooled",LGG,0.9320388349514563
+TCGA test,"our pipeline, others pooled",LIHC,0.9459459459459459
+TCGA test,"our pipeline, others pooled",LUAD,0.9423076923076923
+TCGA test,"our pipeline, others pooled",LUSC,0.9
+TCGA test,"our pipeline, others pooled",MESO,1.0
+TCGA test,"our pipeline, others pooled",OV,0.9764705882352941
+TCGA test,"our pipeline, others pooled",PAAD,0.9714285714285714
+TCGA test,"our pipeline, others pooled",PCPG,1.0
+TCGA test,"our pipeline, others pooled",PRAD,1.0
+TCGA test,"our pipeline, others pooled",READ,0.45454545454545453
+TCGA test,"our pipeline, others pooled",SARC,0.9423076923076923
+TCGA test,"our pipeline, others pooled",SKCM,0.9574468085106383
+TCGA test,"our pipeline, others pooled",STAD,0.9390243902439024
+TCGA test,"our pipeline, others pooled",TGCT,1.0
+TCGA test,"our pipeline, others pooled",THCA,1.0
+TCGA test,"our pipeline, others pooled",THYM,1.0
+TCGA test,"our pipeline, others pooled",UCEC,0.9724770642201835
+TCGA test,"our pipeline, others pooled",UCS,0.7272727272727273
+TCGA test,"our pipeline, others pooled",UVM,1.0

@@ -1,0 +1,35 @@
+{
+ "go": true,
+ "eligible": {
+  "3302000000": "pasture_meadow_grassland_grass",
+  "3301010101": "winter_common_soft_wheat",
+  "3301010500": "oats",
+  "3301010102": "spring_common_soft_wheat",
+  "3301110000": "fallow_land_not_crop",
+  "3301010402": "spring_barley",
+  "3301060401": "winter_rapeseed_rape",
+  "3301030000": "potatoes",
+  "3301090303": "clover",
+  "3301010300": "rye",
+  "3301150200": "buckwheat",
+  "3301020100": "beans",
+  "3301020600": "peas",
+  "3301010600": "grain_maize_corn_popcorn",
+  "3303010200": "apples",
+  "3301090301": "alfalfa_lucerne",
+  "3301010401": "winter_barley",
+  "3301010801": "winter_triticale",
+  "3301070000": "fresh_vegetables",
+  "3301130000": "strawberries",
+  "3303020800": "hippophae_sea_buckthorns_seaberry",
+  "3303020300": "blackcurrant_cassis",
+  "3301061200": "aromatic_medicinal_culinary_plants_spices_herbs"
+ },
+ "rule": [
+  400,
+  100,
+  30,
+  3,
+  10
+ ]
+}

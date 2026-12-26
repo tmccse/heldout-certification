@@ -1,0 +1,24 @@
+crop,panel,contrast,crops_beaten,hardest three (contrast),forest,forest_beats,hardest (forest),forest_recall
+winter_rapeseed_rape,3,0.915929203539823,22,"aromatic_medicinal_c 0.92, rye 0.92, winter_barley 0.92",0.948415622697126,22,peas,0.9152542372881356
+grain_maize_corn_popcorn,2,0.6733870967741935,22,"buckwheat 0.67, alfalfa_lucerne 0.69, oats 0.69",0.8363970588235294,22,buckwheat,0.78125
+buckwheat,1,0.575,22,"apples 0.57, potatoes 0.60, clover 0.63",0.7149489322191273,22,peas,0.7613741875580315
+winter_barley,0,0.40808823529411764,22,"winter_rapeseed_rape 0.41, rye 0.43, winter_common_soft_w 0.43",0.4608208955223881,22,rye,0.48134328358208955
+winter_common_soft_wheat,0,0.2948090107737512,15,"clover 0.29, winter_barley 0.33, spring_common_soft_w 0.33",0.3078034682080925,21,winter_triticale,0.733140655105973
+beans,0,0.25,14,"peas 0.25, potatoes 0.25, spring_common_soft_w 0.25",0.42191435768261965,22,peas,0.4168765743073048
+fallow_land_not_crop,0,0.19902439024390245,3,"spring_barley 0.20, winter_barley 0.20, strawberries 0.20",0.28796561604584525,13,blackcurrant_cassis,0.41212989493791785
+pasture_meadow_grassland_g,0,0.17898832684824903,14,"apples 0.18, hippophae_sea_buckth 0.18, blackcurrant_cassis 0.20",0.198046875,16,alfalfa_lucerne,0.716796875
+alfalfa_lucerne,0,0.1717171717171717,14,"pasture_meadow_grass 0.17, winter_rapeseed_rape 0.18, clover 0.19",0.23745819397993312,17,clover,0.18394648829431437
+peas,0,0.17090069284064666,4,"spring_barley 0.17, buckwheat 0.18, oats 0.19",0.42857142857142855,22,beans,0.5107142857142857
+spring_common_soft_wheat,0,0.15215215215215216,7,"grain_maize_corn_pop 0.15, spring_barley 0.15, oats 0.17",0.14456630109670987,19,oats,0.37886340977068794
+aromatic_medicinal_culinar,0,0.13286713286713286,7,"clover 0.13, blackcurrant_cassis 0.17, apples 0.17",0.1716171617161716,15,clover,0.0462046204620462
+hippophae_sea_buckthorns_s,0,0.12962962962962962,15,"pasture_meadow_grass 0.13, apples 0.14, alfalfa_lucerne 0.18",0.10429447852760736,16,apples,0.02147239263803681
+winter_triticale,0,0.10727969348659004,9,"winter_rapeseed_rape 0.11, winter_common_soft_w 0.11, spring_common_soft_w 0.12",0.0759493670886076,19,winter_common_soft_w,0.006329113924050633
+rye,0,0.10618066561014262,9,"winter_barley 0.11, winter_common_soft_w 0.11, winter_rapeseed_rape 0.11",0.31331793687451887,20,winter_triticale,0.6243264049268669
+potatoes,0,0.1019522776572668,7,"fallow_land_not_crop 0.10, grain_maize_corn_pop 0.10, beans 0.13",0.2486398258977149,21,fresh_vegetables,0.6360174102285092
+clover,0,0.10183875530410184,0,"aromatic_medicinal_c 0.10, alfalfa_lucerne 0.11, winter_rapeseed_rape 0.11",0.14366595895258316,15,aromatic_medicinal_c,0.27034677990092004
+oats,0,0.09784735812133072,8,"spring_common_soft_w 0.10, alfalfa_lucerne 0.11, spring_barley 0.11",0.11669921875,18,spring_common_soft_w,0.3662109375
+spring_barley,0,0.0967741935483871,1,"spring_common_soft_w 0.10, fallow_land_not_crop 0.12, oats 0.12",0.11668484187568157,18,spring_common_soft_w,0.3053435114503817
+apples,0,0.08368200836820083,6,"alfalfa_lucerne 0.08, aromatic_medicinal_c 0.10, clover 0.10",0.1452991452991453,19,hippophae_sea_buckth,0.49786324786324787
+strawberries,0,0.0755813953488372,0,"alfalfa_lucerne 0.08, buckwheat 0.08, grain_maize_corn_pop 0.08",0.13753581661891118,16,fresh_vegetables,0.12607449856733524
+fresh_vegetables,0,0.07317073170731707,2,"potatoes 0.07, strawberries 0.11, oats 0.20",0.08074534161490683,17,potatoes,0.09109730848861283
+blackcurrant_cassis,0,0.05847953216374269,0,"apples 0.06, aromatic_medicinal_c 0.06, beans 0.06",0.07530120481927711,13,hippophae_sea_buckth,0.012048192771084338

@@ -1,0 +1,355 @@
+cohort,type,n,references,method,rank,size,prevalence,hardest,min_auc,cut_sensitivity,cut_worst_fpr,rep_prev,rep_auc,rep_cut
+Portugal,alfalfa_lucerne,5,9,k-TSP (own search),1,2,0.0,apples,0.72,0.0,0.061224489795918366,False,False,False
+Portugal,alfalfa_lucerne,5,9,k-TSP (own search),2,2,0.0,apples,0.6890243902439025,0.0,0.04878048780487805,False,False,False
+Portugal,alfalfa_lucerne,5,9,k-TSP (own search),3,2,0.0,oats,0.5670731707317074,0.0,0.0040650406504065045,False,False,False
+Portugal,alfalfa_lucerne,5,9,k-TSP (own search),4,2,0.0,apples,0.6781065088757396,0.0,0.015779092702169626,False,False,False
+Portugal,alfalfa_lucerne,5,9,k-TSP (own search),5,2,0.0,oats,0.3597560975609756,0.0,0.0040650406504065045,False,False,False
+Portugal,alfalfa_lucerne,5,9,k-TSP (own search),6,2,0.0,pasture_meadow_grassland_grass,0.49387755102040815,0.0,0.015384615384615385,False,False,False
+Portugal,alfalfa_lucerne,5,9,k-TSP (own search),7,2,0.0,pasture_meadow_grassland_grass,0.6042857142857143,0.0,0.015384615384615385,False,False,False
+Portugal,alfalfa_lucerne,5,9,k-TSP (own search),8,2,0.0,apples,0.5432835820895522,0.0,0.061224489795918366,False,False,False
+Portugal,alfalfa_lucerne,5,9,"DE, one-vs-rest",1,1,0.2,apples,0.7292307692307693,0.0,0.0040650406504065045,False,False,False
+Portugal,alfalfa_lucerne,5,9,"DE, one-vs-rest",2,1,0.4,apples,0.7528571428571429,0.0,0.012195121951219513,True,False,False
+Portugal,alfalfa_lucerne,5,9,"DE, one-vs-rest",3,1,0.2,apples,0.7292307692307693,0.0,0.007142857142857143,False,False,False
+Portugal,alfalfa_lucerne,5,9,"DE, one-vs-rest",4,1,0.2,apples,0.7261538461538461,0.0,0.008130081300813009,False,False,False
+Portugal,alfalfa_lucerne,5,9,"DE, one-vs-rest",5,1,0.4,apples,0.7564285714285715,0.0,0.0,True,False,False
+Portugal,alfalfa_lucerne,5,9,"DE, one-vs-rest",6,1,0.2,grain_maize_corn_popcorn,0.7474402730375427,0.0,0.0,False,False,False
+Portugal,alfalfa_lucerne,5,9,"DE, one-vs-rest",7,1,0.4,apples,0.7559726962457338,0.0,0.0,True,False,False
+Portugal,alfalfa_lucerne,5,9,"DE, one-vs-rest",8,1,0.4,beans,0.81160409556314,0.0,0.0,True,True,False
+Portugal,alfalfa_lucerne,5,9,LASSO stability selection,1,1,0.2,apples,0.7292307692307693,0.0,0.0040650406504065045,False,False,False
+Portugal,alfalfa_lucerne,5,9,LASSO stability selection,2,1,0.0,apples,0.28915187376725837,0.0,0.04930966469428008,False,False,False
+Portugal,alfalfa_lucerne,5,9,LASSO stability selection,3,1,0.0,grain_maize_corn_popcorn,0.6252559726962457,0.0,0.013651877133105802,False,False,False
+Portugal,alfalfa_lucerne,5,9,LASSO stability selection,4,1,0.0,fresh_vegetables,0.657679180887372,0.0,0.007142857142857143,False,False,False
+Portugal,alfalfa_lucerne,5,9,LASSO stability selection,5,1,0.2,apples,0.3926829268292683,0.2,0.208955223880597,False,False,False
+Portugal,alfalfa_lucerne,5,9,LASSO stability selection,6,1,0.0,apples,0.4955223880597015,0.0,0.061224489795918366,False,False,False
+Portugal,alfalfa_lucerne,5,9,LASSO stability selection,7,1,0.0,apples,0.3573170731707317,0.0,0.013559322033898305,False,False,False
+Portugal,alfalfa_lucerne,5,9,LASSO stability selection,8,1,0.0,beans,0.6662116040955631,0.0,0.0,False,False,False
+Portugal,alfalfa_lucerne,5,9,no certification,1,4,0.0,pasture_meadow_grassland_grass,0.6962524654832347,0.0,0.04339250493096647,False,False,False
+Portugal,alfalfa_lucerne,5,9,no certification,2,3,0.0,apples,0.5428571428571429,0.0,0.10453648915187377,False,False,False
+Portugal,alfalfa_lucerne,5,9,no certification,3,4,0.0,fallow_land_not_crop,0.673170731707317,0.6,0.3597560975609756,False,False,False
+Portugal,alfalfa_lucerne,5,9,no certification,4,3,0.2,potatoes,0.7985714285714286,0.0,0.02857142857142857,False,False,False
+Portugal,alfalfa_lucerne,5,9,no certification,5,4,0.0,beans,0.7182926829268292,0.0,0.1203155818540434,False,False,False
+Portugal,alfalfa_lucerne,5,9,no certification,6,3,0.2,apples,0.6489795918367347,0.2,0.04878048780487805,False,False,False
+Portugal,alfalfa_lucerne,5,9,no certification,7,4,0.0,apples,0.6039447731755423,0.0,0.0650887573964497,False,False,False
+Portugal,alfalfa_lucerne,5,9,no certification,8,3,0.2,beans,0.6441814595660749,0.2,0.046153846153846156,False,False,False
+Portugal,apples,49,8,"DE, against every type",1,1,0.02040816326530612,grain_maize_corn_popcorn,0.33681519945256205,0.061224489795918366,0.1301775147928994,False,False,False
+Portugal,apples,49,8,"DE, against every type",2,1,0.02040816326530612,pasture_meadow_grassland_grass,0.38699029907821114,0.10204081632653061,0.10256410256410256,False,False,False
+Portugal,apples,49,8,k-TSP (own search),1,2,0.02040816326530612,pasture_meadow_grassland_grass,0.45155673190778023,0.0,0.015779092702169626,False,False,False
+Portugal,apples,49,8,k-TSP (own search),2,2,0.02040816326530612,beans,0.50932944606414,0.0,0.03076923076923077,False,False,False
+Portugal,apples,49,8,k-TSP (own search),3,2,0.061224489795918366,pasture_meadow_grassland_grass,0.46179563975760946,0.16326530612244897,0.17064846416382254,False,False,False
+Portugal,apples,49,8,k-TSP (own search),4,2,0.02040816326530612,pasture_meadow_grassland_grass,0.460974922513384,0.02040816326530612,0.03353057199211045,False,False,False
+Portugal,apples,49,8,k-TSP (own search),5,2,0.0,oats,0.39148830263812845,0.0,0.0040650406504065045,False,False,False
+Portugal,apples,49,8,k-TSP (own search),6,2,0.0,beans,0.34533676952009473,0.0,0.010238907849829351,False,False,False
+Portugal,apples,49,8,k-TSP (own search),7,2,0.0,fallow_land_not_crop,0.32483999516966544,0.14285714285714285,0.22879684418145957,False,False,False
+Portugal,apples,49,8,k-TSP (own search),8,2,0.02040816326530612,beans,0.4753608760577401,0.02040816326530612,0.046153846153846156,False,False,False
+Portugal,apples,49,8,"DE, one-vs-rest",1,1,0.04081632653061224,fallow_land_not_crop,0.40059574125508185,0.04081632653061224,0.07692307692307693,False,False,False
+Portugal,apples,49,8,"DE, one-vs-rest",2,1,0.02040816326530612,beans,0.4297903461725987,0.0,0.0,False,False,False
+Portugal,apples,49,8,"DE, one-vs-rest",3,1,0.02040816326530612,beans,0.4284669499198997,0.0,0.0,False,False,False
+Portugal,apples,49,8,"DE, one-vs-rest",4,1,0.02040816326530612,beans,0.40760604583130183,0.0,0.0,False,False,False
+Portugal,apples,49,8,"DE, one-vs-rest",5,1,0.0,fallow_land_not_crop,0.2774020850943928,0.0,0.0019723865877712033,False,False,False
+Portugal,apples,49,8,"DE, one-vs-rest",6,1,0.02040816326530612,grain_maize_corn_popcorn,0.33681519945256205,0.061224489795918366,0.1301775147928994,False,False,False
+Portugal,apples,49,8,"DE, one-vs-rest",7,1,0.04081632653061224,beans,0.43998616395710827,0.0,0.0,False,False,False
+Portugal,apples,49,8,"DE, one-vs-rest",8,1,0.02040816326530612,pasture_meadow_grassland_grass,0.38699029907821114,0.10204081632653061,0.10256410256410256,False,False,False
+Portugal,apples,49,8,LASSO stability selection,1,1,0.0,fallow_land_not_crop,0.2774020850943928,0.0,0.0019723865877712033,False,False,False
+Portugal,apples,49,8,LASSO stability selection,2,1,0.02040816326530612,grain_maize_corn_popcorn,0.33681519945256205,0.061224489795918366,0.1301775147928994,False,False,False
+Portugal,apples,49,8,LASSO stability selection,3,1,0.0,pasture_meadow_grassland_grass,0.38574246266553963,0.0,0.0670611439842209,False,False,False
+Portugal,apples,49,8,LASSO stability selection,4,1,0.0,pasture_meadow_grassland_grass,0.3031034899166767,0.08163265306122448,0.27416173570019725,False,False,False
+Portugal,apples,49,8,LASSO stability selection,5,1,0.02040816326530612,pasture_meadow_grassland_grass,0.4132753693193254,0.04081632653061224,0.08875739644970414,False,False,False
+Portugal,apples,49,8,LASSO stability selection,6,1,0.0,pasture_meadow_grassland_grass,0.40484241033691576,0.08163265306122448,0.14990138067061143,False,False,False
+Portugal,apples,49,8,LASSO stability selection,7,1,0.0,pasture_meadow_grassland_grass,0.2578794831542084,0.2653061224489796,0.6291913214990138,False,False,False
+Portugal,apples,49,8,LASSO stability selection,8,1,0.02040816326530612,beans,0.4144474863115977,0.04081632653061224,0.208955223880597,False,False,False
+Portugal,apples,49,8,no certification,1,4,0.0,pasture_meadow_grassland_grass,0.3945810406073691,0.0,0.055226824457593686,False,False,False
+Portugal,apples,49,8,no certification,2,2,0.04081632653061224,fallow_land_not_crop,0.4779883381924198,0.04081632653061224,0.05128205128205128,False,False,False
+Portugal,apples,49,8,no certification,3,3,0.02040816326530612,pasture_meadow_grassland_grass,0.3822807229400636,0.1836734693877551,0.2485207100591716,False,False,False
+Portugal,apples,49,8,no certification,4,4,0.0,pasture_meadow_grassland_grass,0.42378134685826985,0.12244897959183673,0.27416173570019725,False,False,False
+Portugal,apples,49,8,no certification,5,3,0.04081632653061224,pasture_meadow_grassland_grass,0.4533527696793003,0.04081632653061224,0.04142011834319527,False,False,False
+Portugal,apples,49,8,no certification,6,2,0.02040816326530612,grain_maize_corn_popcorn,0.3425512216721008,0.0,0.0,False,False,False
+Portugal,apples,49,8,no certification,7,4,0.08163265306122448,grain_maize_corn_popcorn,0.44445218360381694,0.08163265306122448,0.04778156996587031,False,False,False
+Portugal,apples,49,8,no certification,8,4,0.0,pasture_meadow_grassland_grass,0.40739708852824413,0.0,0.007889546351084813,False,False,False
+Portugal,beans,65,8,"DE, against every type",1,1,0.0,fallow_land_not_crop,0.2796995903504779,0.0,0.05325443786982249,False,False,False
+Portugal,beans,65,8,"DE, against every type",2,1,0.0,fallow_land_not_crop,0.3209072978303747,0.0,0.08678500986193294,False,False,False
+Portugal,beans,65,8,"DE, against every type",3,1,0.0,fallow_land_not_crop,0.2977241693218024,0.0,0.04142011834319527,False,False,False
+Portugal,beans,65,8,"DE, against every type",4,1,0.0,fallow_land_not_crop,0.3261568805947504,0.0,0.047337278106508875,False,False,False
+Portugal,beans,65,8,"DE, against every type",5,1,0.0,fallow_land_not_crop,0.3041268396297982,0.0,0.04142011834319527,False,False,False
+Portugal,beans,65,8,"DE, against every type",6,1,0.0,fallow_land_not_crop,0.34626865671641793,0.0,0.09270216962524655,False,False,False
+Portugal,beans,65,8,"DE, against every type",7,1,0.0,fallow_land_not_crop,0.32055109070034443,0.0,0.07692307692307693,False,False,False
+Portugal,beans,65,8,"DE, against every type",8,1,0.046153846153846156,fresh_vegetables,0.49436766623207296,0.046153846153846156,0.051194539249146756,False,False,False
+Portugal,beans,65,8,k-TSP (own search),1,2,0.015384615384615385,rye,0.44301412872841445,0.1076923076923077,0.16417910447761194,False,False,False
+Portugal,beans,65,8,k-TSP (own search),2,2,0.0,grain_maize_corn_popcorn,0.3643475977946968,0.0,0.027303754266211604,False,False,False
+Portugal,beans,65,8,k-TSP (own search),3,2,0.0,grain_maize_corn_popcorn,0.34439485429246525,0.015384615384615385,0.08191126279863481,False,False,False
+Portugal,beans,65,8,k-TSP (own search),4,2,0.015384615384615385,grain_maize_corn_popcorn,0.4481877444589309,0.0,0.04081632653061224,False,False,False
+Portugal,beans,65,8,k-TSP (own search),5,2,0.03076923076923077,fresh_vegetables,0.47885267275097787,0.015384615384615385,0.03754266211604096,False,False,False
+Portugal,beans,65,8,k-TSP (own search),6,2,0.0,grain_maize_corn_popcorn,0.3840378051982148,0.0,0.034129692832764506,False,False,False
+Portugal,beans,65,8,k-TSP (own search),7,2,0.09230769230769231,potatoes,0.49480925578486545,0.015384615384615385,0.03571428571428571,False,False,False
+Portugal,beans,65,8,k-TSP (own search),8,2,0.046153846153846156,potatoes,0.5159340659340659,0.0,0.014925373134328358,False,False,False
+Portugal,beans,65,8,"DE, one-vs-rest",1,1,0.015384615384615385,apples,0.42740876870569705,0.015384615384615385,0.061224489795918366,False,False,False
+Portugal,beans,65,8,"DE, one-vs-rest",2,1,0.07692307692307693,apples,0.46082961407193496,0.06153846153846154,0.023890784982935155,False,False,False
+Portugal,beans,65,8,"DE, one-vs-rest",3,1,0.015384615384615385,apples,0.45544762404830663,0.015384615384615385,0.04778156996587031,False,False,False
+Portugal,beans,65,8,"DE, one-vs-rest",4,1,0.0,grain_maize_corn_popcorn,0.46962457337883956,0.0,0.03754266211604096,False,False,False
+Portugal,beans,65,8,"DE, one-vs-rest",5,1,0.0,fallow_land_not_crop,0.34626865671641793,0.0,0.09270216962524655,False,False,False
+Portugal,beans,65,8,"DE, one-vs-rest",6,1,0.0,fallow_land_not_crop,0.32055109070034443,0.0,0.07692307692307693,False,False,False
+Portugal,beans,65,8,"DE, one-vs-rest",7,1,0.0,fallow_land_not_crop,0.3126291618828932,0.0,0.07462686567164178,False,False,False
+Portugal,beans,65,8,"DE, one-vs-rest",8,1,0.03076923076923077,grain_maize_corn_popcorn,0.4659490679968495,0.0,0.017064846416382253,False,False,False
+Portugal,beans,65,8,LASSO stability selection,1,1,0.015384615384615385,apples,0.42740876870569705,0.015384615384615385,0.061224489795918366,False,False,False
+Portugal,beans,65,8,LASSO stability selection,2,1,0.07692307692307693,apples,0.46082961407193496,0.06153846153846154,0.023890784982935155,False,False,False
+Portugal,beans,65,8,LASSO stability selection,3,1,0.0,fallow_land_not_crop,0.3126291618828932,0.0,0.07462686567164178,False,False,False
+Portugal,beans,65,8,LASSO stability selection,4,1,0.046153846153846156,fresh_vegetables,0.49436766623207296,0.046153846153846156,0.051194539249146756,False,False,False
+Portugal,beans,65,8,LASSO stability selection,5,1,0.07692307692307693,fallow_land_not_crop,0.3794489092996556,0.03076923076923077,0.03571428571428571,False,False,False
+Portugal,beans,65,8,LASSO stability selection,6,1,0.0,grain_maize_corn_popcorn,0.36923076923076925,0.03076923076923077,0.126232741617357,False,False,False
+Portugal,beans,65,8,LASSO stability selection,7,1,0.0,pasture_meadow_grassland_grass,0.312683962979821,0.2,0.4260355029585799,False,False,False
+Portugal,beans,65,8,LASSO stability selection,8,1,0.0,apples,0.30078895463510846,0.0,0.02040816326530612,False,False,False
+Portugal,beans,65,8,no certification,1,4,0.046153846153846156,grain_maize_corn_popcorn,0.5043843528485167,0.03076923076923077,0.03754266211604096,False,False,False
+Portugal,beans,65,8,no certification,2,3,0.015384615384615385,grain_maize_corn_popcorn,0.4985714285714286,0.0,0.017064846416382253,False,False,False
+Portugal,beans,65,8,no certification,3,4,0.1076923076923077,grain_maize_corn_popcorn,0.47818325019690205,0.015384615384615385,0.02142857142857143,False,False,False
+Portugal,beans,65,8,no certification,4,4,0.046153846153846156,grain_maize_corn_popcorn,0.44720399054870047,0.015384615384615385,0.034129692832764506,False,False,False
+Portugal,beans,65,8,no certification,5,4,0.0,rye,0.4498277841561424,0.015384615384615385,0.05970149253731343,False,False,False
+Portugal,beans,65,8,no certification,6,4,0.015384615384615385,grain_maize_corn_popcorn,0.4344447361512208,0.0,0.003389830508474576,False,False,False
+Portugal,beans,65,8,no certification,7,3,0.0,pasture_meadow_grassland_grass,0.4006888633754305,0.0,0.016260162601626018,False,False,False
+Portugal,beans,65,8,no certification,8,2,0.03076923076923077,grain_maize_corn_popcorn,0.4867944342347072,0.015384615384615385,0.0039447731755424065,False,False,False
+Portugal,fallow_land_not_crop,246,8,k-TSP (own search),1,2,0.008130081300813009,rye,0.4484892610120131,0.3252032520325203,0.3880597014925373,False,False,False
+Portugal,fallow_land_not_crop,246,8,k-TSP (own search),2,2,0.07317073170731707,oats,0.45843950976823206,0.15040650406504066,0.13432835820895522,False,False,False
+Portugal,fallow_land_not_crop,246,8,k-TSP (own search),3,2,0.028455284552845527,rye,0.47461423593827773,0.34146341463414637,0.31097560975609756,False,False,False
+Portugal,fallow_land_not_crop,246,8,k-TSP (own search),4,2,0.052845528455284556,pasture_meadow_grassland_grass,0.48669496933877193,0.044715447154471545,0.04930966469428008,False,False,False
+Portugal,fallow_land_not_crop,246,8,k-TSP (own search),5,2,0.036585365853658534,beans,0.4145102121752925,0.1910569105691057,0.29850746268656714,False,False,False
+Portugal,fallow_land_not_crop,246,8,k-TSP (own search),6,2,0.052845528455284556,rye,0.5413163517300702,0.0040650406504065045,0.014925373134328358,False,False,False
+Portugal,fallow_land_not_crop,246,8,k-TSP (own search),7,2,0.07723577235772358,rye,0.4799174857420216,0.0040650406504065045,0.006825938566552901,False,False,False
+Portugal,fallow_land_not_crop,246,8,k-TSP (own search),8,2,0.008130081300813009,rye,0.2908627593738624,0.06504065040650407,0.2537313432835821,False,False,False
+Portugal,fallow_land_not_crop,246,8,"DE, one-vs-rest",1,1,0.02032520325203252,beans,0.37636022514071305,0.056910569105691054,0.12307692307692308,False,False,False
+Portugal,fallow_land_not_crop,246,8,"DE, one-vs-rest",2,1,0.04065040650406504,beans,0.391260162601626,0.12601626016260162,0.208955223880597,False,False,False
+Portugal,fallow_land_not_crop,246,8,"DE, one-vs-rest",3,1,0.012195121951219513,rye,0.32332241232860087,0.04878048780487805,0.12804878048780488,False,False,False
+Portugal,fallow_land_not_crop,246,8,"DE, one-vs-rest",4,1,0.036585365853658534,apples,0.4119819551854055,0.22764227642276422,0.29850746268656714,False,False,False
+Portugal,fallow_land_not_crop,246,8,"DE, one-vs-rest",5,1,0.044715447154471545,pasture_meadow_grassland_grass,0.4466387574323505,0.18699186991869918,0.2781065088757396,False,False,False
+Portugal,fallow_land_not_crop,246,8,"DE, one-vs-rest",6,1,0.04878048780487805,pasture_meadow_grassland_grass,0.4547081664846499,0.14634146341463414,0.2406311637080868,False,False,False
+Portugal,fallow_land_not_crop,246,8,"DE, one-vs-rest",7,1,0.04065040650406504,pasture_meadow_grassland_grass,0.4490656473728916,0.16666666666666666,0.26865671641791045,False,False,False
+Portugal,fallow_land_not_crop,246,8,"DE, one-vs-rest",8,1,0.016260162601626018,grain_maize_corn_popcorn,0.3294756927161108,0.032520325203252036,0.12244897959183673,False,False,False
+Portugal,fallow_land_not_crop,246,8,LASSO stability selection,1,1,0.04065040650406504,beans,0.391260162601626,0.12601626016260162,0.208955223880597,False,False,False
+Portugal,fallow_land_not_crop,246,8,LASSO stability selection,2,1,0.016260162601626018,grain_maize_corn_popcorn,0.3294756927161108,0.032520325203252036,0.12244897959183673,False,False,False
+Portugal,fallow_land_not_crop,246,8,LASSO stability selection,3,1,0.02032520325203252,grain_maize_corn_popcorn,0.3299319727891156,0.016260162601626018,0.040955631399317405,False,False,False
+Portugal,fallow_land_not_crop,246,8,LASSO stability selection,4,1,0.016260162601626018,fresh_vegetables,0.33029972090765686,0.04065040650406504,0.12307692307692308,False,False,False
+Portugal,fallow_land_not_crop,246,8,LASSO stability selection,5,1,0.012195121951219513,fresh_vegetables,0.33501742160278747,0.024390243902439025,0.08532423208191127,False,False,False
+Portugal,fallow_land_not_crop,246,8,LASSO stability selection,6,1,0.012195121951219513,grain_maize_corn_popcorn,0.2931893226782097,0.012195121951219513,0.03754266211604096,False,False,False
+Portugal,fallow_land_not_crop,246,8,LASSO stability selection,7,1,0.04878048780487805,pasture_meadow_grassland_grass,0.4547081664846499,0.14634146341463414,0.2406311637080868,False,False,False
+Portugal,fallow_land_not_crop,246,8,LASSO stability selection,8,1,0.04065040650406504,pasture_meadow_grassland_grass,0.4981238273921201,0.056910569105691054,0.07100591715976332,False,False,False
+Portugal,fallow_land_not_crop,246,8,no certification,1,4,0.028455284552845527,rye,0.38514743356388786,0.4146341463414634,0.5671641791044776,False,False,False
+Portugal,fallow_land_not_crop,246,8,no certification,2,4,0.06504065040650407,rye,0.40753549326538036,0.540650406504065,0.5970149253731343,False,False,False
+Portugal,fallow_land_not_crop,246,8,no certification,3,4,0.016260162601626018,rye,0.34698458924887754,0.35772357723577236,0.5970149253731343,False,False,False
+Portugal,fallow_land_not_crop,246,8,no certification,4,3,0.032520325203252036,apples,0.3921247421429438,0.24390243902439024,0.417910447761194,False,False,False
+Portugal,fallow_land_not_crop,246,8,no certification,5,3,0.036585365853658534,oats,0.3829632326174008,0.5365853658536586,0.6567164179104478,False,False,False
+Portugal,fallow_land_not_crop,246,8,no certification,6,3,0.036585365853658534,rye,0.393520203858755,0.3699186991869919,0.5671641791044776,False,False,False
+Portugal,fallow_land_not_crop,246,8,no certification,7,2,0.028455284552845527,pasture_meadow_grassland_grass,0.4236060999663251,0.06504065040650407,0.14990138067061143,False,False,False
+Portugal,fallow_land_not_crop,246,8,no certification,8,2,0.04878048780487805,pasture_meadow_grassland_grass,0.4264045625530882,0.052845528455284556,0.061224489795918366,False,False,False
+Portugal,fresh_vegetables,295,8,k-TSP (own search),1,2,0.003389830508474576,grain_maize_corn_popcorn,0.39374096141609305,0.0711864406779661,0.21843003412969283,False,False,False
+Portugal,fresh_vegetables,295,8,k-TSP (own search),2,2,0.04067796610169491,oats,0.48197602315006205,0.04406779661016949,0.06153846153846154,False,False,False
+Portugal,fresh_vegetables,295,8,k-TSP (own search),3,2,0.03728813559322034,grain_maize_corn_popcorn,0.38666049632671956,0.003389830508474576,0.006825938566552901,False,False,False
+Portugal,fresh_vegetables,295,8,k-TSP (own search),4,2,0.0,grain_maize_corn_popcorn,0.4093249262451554,0.0,0.06143344709897611,False,False,False
+Portugal,fresh_vegetables,295,8,k-TSP (own search),5,2,0.01694915254237288,apples,0.43741539885463065,0.01694915254237288,0.029850746268656716,False,False,False
+Portugal,fresh_vegetables,295,8,k-TSP (own search),6,2,0.030508474576271188,grain_maize_corn_popcorn,0.3913229594492971,0.0,0.006825938566552901,False,False,False
+Portugal,fresh_vegetables,295,8,k-TSP (own search),7,2,0.020338983050847456,pasture_meadow_grassland_grass,0.4807822685788788,0.003389830508474576,0.02040816326530612,False,False,False
+Portugal,fresh_vegetables,295,8,k-TSP (own search),8,2,0.01694915254237288,grain_maize_corn_popcorn,0.3766992537745126,0.010169491525423728,0.020477815699658702,False,False,False
+Portugal,fresh_vegetables,295,8,"DE, one-vs-rest",1,1,0.006779661016949152,grain_maize_corn_popcorn,0.44606930063053163,0.006779661016949152,0.04778156996587031,False,False,False
+Portugal,fresh_vegetables,295,8,"DE, one-vs-rest",2,1,0.01694915254237288,beans,0.45838331160365064,0.03728813559322034,0.12307692307692308,False,False,False
+Portugal,fresh_vegetables,295,8,"DE, one-vs-rest",3,1,0.006779661016949152,grain_maize_corn_popcorn,0.4382483947474981,0.04406779661016949,0.12244897959183673,False,False,False
+Portugal,fresh_vegetables,295,8,"DE, one-vs-rest",4,1,0.010169491525423728,beans,0.4404195948739149,0.0711864406779661,0.208955223880597,False,False,False
+Portugal,fresh_vegetables,295,8,"DE, one-vs-rest",5,1,0.020338983050847456,grain_maize_corn_popcorn,0.43459825302250243,0.023728813559322035,0.061224489795918366,False,False,False
+Portugal,fresh_vegetables,295,8,"DE, one-vs-rest",6,1,0.013559322033898305,rye,0.36352137616999747,0.04406779661016949,0.12804878048780488,False,False,False
+Portugal,fresh_vegetables,295,8,"DE, one-vs-rest",7,1,0.03389830508474576,grain_maize_corn_popcorn,0.44169028749927686,0.03389830508474576,0.03754266211604096,False,False,False
+Portugal,fresh_vegetables,295,8,"DE, one-vs-rest",8,1,0.02711864406779661,apples,0.4472299519352391,0.030508474576271188,0.061224489795918366,False,False,False
+Portugal,fresh_vegetables,295,8,LASSO stability selection,1,1,0.006779661016949152,grain_maize_corn_popcorn,0.44606930063053163,0.006779661016949152,0.04778156996587031,False,False,False
+Portugal,fresh_vegetables,295,8,LASSO stability selection,2,1,0.01694915254237288,beans,0.45838331160365064,0.03728813559322034,0.12307692307692308,False,False,False
+Portugal,fresh_vegetables,295,8,LASSO stability selection,3,1,0.013559322033898305,pasture_meadow_grassland_grass,0.21557182495904792,0.023728813559322035,0.08678500986193294,False,False,False
+Portugal,fresh_vegetables,295,8,LASSO stability selection,4,1,0.01694915254237288,pasture_meadow_grassland_grass,0.40495771069434694,0.023728813559322035,0.08875739644970414,False,False,False
+Portugal,fresh_vegetables,295,8,LASSO stability selection,5,1,0.003389830508474576,pasture_meadow_grassland_grass,0.1976297930665597,0.02711864406779661,0.23076923076923078,False,False,False
+Portugal,fresh_vegetables,295,8,LASSO stability selection,6,1,0.003389830508474576,pasture_meadow_grassland_grass,0.3840671280045465,0.020338983050847456,0.14990138067061143,False,False,False
+Portugal,fresh_vegetables,295,8,LASSO stability selection,7,1,0.01694915254237288,apples,0.44588919807740957,0.03728813559322034,0.0975609756097561,False,False,False
+Portugal,fresh_vegetables,295,8,LASSO stability selection,8,1,0.030508474576271188,beans,0.4921038930988604,0.0,0.0,False,False,False
+Portugal,fresh_vegetables,295,8,no certification,1,2,0.05423728813559322,grain_maize_corn_popcorn,0.48839011974315966,0.03389830508474576,0.03076923076923077,False,False,False
+Portugal,fresh_vegetables,295,8,no certification,2,3,0.02711864406779661,oats,0.3130280799392866,0.02711864406779661,0.08955223880597014,False,False,False
+Portugal,fresh_vegetables,295,8,no certification,3,3,0.020338983050847456,oats,0.322095907399752,0.04406779661016949,0.0975609756097561,False,False,False
+Portugal,fresh_vegetables,295,8,no certification,4,3,0.0,grain_maize_corn_popcorn,0.3397466304159195,0.0,0.030716723549488054,False,False,False
+Portugal,fresh_vegetables,295,8,no certification,5,3,0.013559322033898305,oats,0.26815077156589934,0.3152542372881356,0.6567164179104478,False,False,False
+Portugal,fresh_vegetables,295,8,no certification,6,4,0.020338983050847456,apples,0.45454044370952196,0.04745762711864407,0.11940298507462686,False,False,False
+Portugal,fresh_vegetables,295,8,no certification,7,4,0.02711864406779661,grain_maize_corn_popcorn,0.438122555410691,0.0,0.0034129692832764505,False,False,False
+Portugal,fresh_vegetables,295,8,no certification,8,2,0.05084745762711865,apples,0.48524119947848754,0.0,0.0040650406504065045,False,False,False
+Portugal,grain_maize_corn_popcorn,293,8,revised,1,4,0.1945392491467577,beans,0.6376583559900503,0.14334470989761092,0.015384615384615385,False,False,False
+Portugal,grain_maize_corn_popcorn,293,8,revised,2,4,0.18771331058020477,potatoes,0.5986626732604305,0.23890784982935154,0.07142857142857142,False,False,False
+Portugal,grain_maize_corn_popcorn,293,8,current version,1,4,0.1945392491467577,beans,0.6376583559900503,0.14334470989761092,0.015384615384615385,False,False,False
+Portugal,grain_maize_corn_popcorn,293,8,current version,2,4,0.18771331058020477,potatoes,0.5986626732604305,0.23890784982935154,0.07142857142857142,False,False,False
+Portugal,grain_maize_corn_popcorn,293,8,"DE, against every type",1,1,0.06825938566552901,apples,0.5445523759516934,0.09215017064846416,0.061224489795918366,False,False,False
+Portugal,grain_maize_corn_popcorn,293,8,"DE, against every type",2,1,0.05802047781569966,apples,0.5480617390861393,0.09556313993174062,0.08163265306122448,False,False,False
+Portugal,grain_maize_corn_popcorn,293,8,"DE, against every type",3,1,0.010238907849829351,pasture_meadow_grassland_grass,0.37790388486109144,0.15699658703071673,0.2938856015779093,False,False,False
+Portugal,grain_maize_corn_popcorn,293,8,"DE, against every type",4,1,0.08532423208191127,pasture_meadow_grassland_grass,0.5115785151227525,0.017064846416382253,0.006097560975609756,False,False,False
+Portugal,grain_maize_corn_popcorn,293,8,"DE, against every type",5,1,0.027303754266211604,rye,0.30895012989659215,0.05802047781569966,0.12804878048780488,False,False,False
+Portugal,grain_maize_corn_popcorn,293,8,"DE, against every type",6,1,0.030716723549488054,beans,0.38385402992911527,0.07508532423208192,0.12307692307692308,False,False,False
+Portugal,grain_maize_corn_popcorn,293,8,"DE, against every type",7,1,0.06825938566552901,pasture_meadow_grassland_grass,0.5149813868637707,0.0,0.006097560975609756,False,False,False
+Portugal,grain_maize_corn_popcorn,293,8,"DE, against every type",8,1,0.06484641638225255,pasture_meadow_grassland_grass,0.4779200409287047,0.0,0.0,False,False,False
+Portugal,grain_maize_corn_popcorn,293,8,k-TSP (own search),1,2,0.15358361774744028,apples,0.5455875182837641,0.06484641638225255,0.029850746268656716,False,False,False
+Portugal,grain_maize_corn_popcorn,293,8,k-TSP (own search),2,2,0.23890784982935154,potatoes,0.6154071184787908,0.11945392491467577,0.015384615384615385,False,False,False
+Portugal,grain_maize_corn_popcorn,293,8,k-TSP (own search),3,2,0.12286689419795221,oats,0.6050211141320068,0.006825938566552901,0.0,False,False,False
+Portugal,grain_maize_corn_popcorn,293,8,k-TSP (own search),4,2,0.09556313993174062,pasture_meadow_grassland_grass,0.5449980141500226,0.17064846416382254,0.11045364891518737,False,False,False
+Portugal,grain_maize_corn_popcorn,293,8,k-TSP (own search),5,2,0.11604095563139932,fresh_vegetables,0.6008214265054664,0.006825938566552901,0.006779661016949152,False,False,False
+Portugal,grain_maize_corn_popcorn,293,8,k-TSP (own search),6,2,0.10238907849829351,oats,0.599282697981142,0.006825938566552901,0.0,False,False,False
+Portugal,grain_maize_corn_popcorn,293,8,k-TSP (own search),7,2,0.07508532423208192,pasture_meadow_grassland_grass,0.5868217594204918,0.10580204778156997,0.07495069033530571,False,False,False
+Portugal,grain_maize_corn_popcorn,293,8,k-TSP (own search),8,2,0.12627986348122866,beans,0.5497666643449188,0.03754266211604096,0.015384615384615385,False,False,False
+Portugal,grain_maize_corn_popcorn,293,8,"DE, one-vs-rest",1,1,0.05802047781569966,apples,0.5480617390861393,0.09556313993174062,0.08163265306122448,False,False,False
+Portugal,grain_maize_corn_popcorn,293,8,"DE, one-vs-rest",2,1,0.08191126279863481,fresh_vegetables,0.5303754266211604,0.07849829351535836,0.04406779661016949,False,False,False
+Portugal,grain_maize_corn_popcorn,293,8,"DE, one-vs-rest",3,1,0.06825938566552901,apples,0.5445523759516934,0.09215017064846416,0.061224489795918366,False,False,False
+Portugal,grain_maize_corn_popcorn,293,8,"DE, one-vs-rest",4,1,0.034129692832764506,fallow_land_not_crop,0.4767117017051382,0.034129692832764506,0.052845528455284556,False,False,False
+Portugal,grain_maize_corn_popcorn,293,8,"DE, one-vs-rest",5,1,0.027303754266211604,pasture_meadow_grassland_grass,0.4521814057125163,0.027303754266211604,0.05719921104536489,False,False,False
+Portugal,grain_maize_corn_popcorn,293,8,"DE, one-vs-rest",6,1,0.034129692832764506,fallow_land_not_crop,0.465658258779813,0.034129692832764506,0.05128205128205128,False,False,False
+Portugal,grain_maize_corn_popcorn,293,8,"DE, one-vs-rest",7,1,0.030716723549488054,beans,0.38385402992911527,0.07508532423208192,0.12307692307692308,False,False,False
+Portugal,grain_maize_corn_popcorn,293,8,"DE, one-vs-rest",8,1,0.07849829351535836,fresh_vegetables,0.531555504136056,0.017064846416382253,0.014285714285714285,False,False,False
+Portugal,grain_maize_corn_popcorn,293,8,LASSO stability selection,1,1,0.12286689419795221,potatoes,0.5926881471626078,0.0,0.0,False,False,False
+Portugal,grain_maize_corn_popcorn,293,8,LASSO stability selection,2,1,0.010238907849829351,pasture_meadow_grassland_grass,0.37790388486109144,0.15699658703071673,0.2938856015779093,False,False,False
+Portugal,grain_maize_corn_popcorn,293,8,LASSO stability selection,3,1,0.08532423208191127,pasture_meadow_grassland_grass,0.5115785151227525,0.017064846416382253,0.006097560975609756,False,False,False
+Portugal,grain_maize_corn_popcorn,293,8,LASSO stability selection,4,1,0.06143344709897611,pasture_meadow_grassland_grass,0.47570531332673627,0.16382252559726962,0.16765285996055226,False,False,False
+Portugal,grain_maize_corn_popcorn,293,8,LASSO stability selection,5,1,0.010238907849829351,beans,0.4226733228057664,0.017064846416382253,0.06153846153846154,False,False,False
+Portugal,grain_maize_corn_popcorn,293,8,LASSO stability selection,6,1,0.0034129692832764505,pasture_meadow_grassland_grass,0.44446351757982105,0.006825938566552901,0.08875739644970414,False,False,False
+Portugal,grain_maize_corn_popcorn,293,8,LASSO stability selection,7,1,0.030716723549488054,fresh_vegetables,0.39868731950643216,0.013651877133105802,0.03076923076923077,False,False,False
+Portugal,grain_maize_corn_popcorn,293,8,LASSO stability selection,8,1,0.06484641638225255,pasture_meadow_grassland_grass,0.4779200409287047,0.0,0.0,False,False,False
+Portugal,grain_maize_corn_popcorn,293,8,"minimum AUC, same size",1,4,0.20136518771331058,potatoes,0.6095284530194329,0.1945392491467577,0.03571428571428571,False,False,False
+Portugal,grain_maize_corn_popcorn,293,8,"minimum AUC, same size",2,4,0.26621160409556316,fresh_vegetables,0.6259269971655,0.13993174061433447,0.015384615384615385,False,False,False
+Portugal,grain_maize_corn_popcorn,293,8,no certification,1,4,0.1945392491467577,beans,0.6376583559900503,0.14334470989761092,0.015384615384615385,False,False,False
+Portugal,grain_maize_corn_popcorn,293,8,no certification,2,4,0.18771331058020477,potatoes,0.5986626732604305,0.23890784982935154,0.07142857142857142,False,False,False
+Portugal,grain_maize_corn_popcorn,293,8,no certification,3,3,0.1945392491467577,potatoes,0.6079285901811499,0.1945392491467577,0.05,False,False,False
+Portugal,grain_maize_corn_popcorn,293,8,no certification,4,4,0.14334470989761092,pasture_meadow_grassland_grass,0.5993901084476038,0.08532423208191127,0.029850746268656716,False,False,False
+Portugal,grain_maize_corn_popcorn,293,8,no certification,5,3,0.2901023890784983,potatoes,0.6641113153058545,0.13651877133105803,0.02857142857142857,False,False,False
+Portugal,grain_maize_corn_popcorn,293,8,no certification,6,3,0.10580204778156997,apples,0.5081506334239602,0.09215017064846416,0.061224489795918366,False,False,False
+Portugal,grain_maize_corn_popcorn,293,8,no certification,7,2,0.10238907849829351,pasture_meadow_grassland_grass,0.5621604701415676,0.04436860068259386,0.014285714285714285,False,False,False
+Portugal,grain_maize_corn_popcorn,293,8,no certification,8,2,0.06825938566552901,fallow_land_not_crop,0.5051194539249146,0.06825938566552901,0.06504065040650407,False,False,False
+Portugal,grain_maize_corn_popcorn,293,8,"our pipeline, others pooled",1,4,0.18088737201365188,beans,0.6356524022053033,0.10238907849829351,0.029850746268656716,False,False,False
+Portugal,grain_maize_corn_popcorn,293,8,"our pipeline, others pooled",2,3,0.22184300341296928,potatoes,0.6033642125792296,0.3174061433447099,0.1076923076923077,False,False,False
+Portugal,grain_maize_corn_popcorn,293,8,"our pipeline, others pooled",3,3,0.17406143344709898,potatoes,0.5807619976318174,0.2150170648464164,0.09285714285714286,False,False,False
+Portugal,grain_maize_corn_popcorn,293,8,"our pipeline, others pooled",4,4,0.20136518771331058,potatoes,0.5979661489169047,0.2525597269624573,0.06428571428571428,False,False,False
+Portugal,grain_maize_corn_popcorn,293,8,"our pipeline, others pooled",5,4,0.1945392491467577,apples,0.5592526175738994,0.06484641638225255,0.007142857142857143,False,False,False
+Portugal,grain_maize_corn_popcorn,293,8,"our pipeline, others pooled",6,3,0.19795221843003413,potatoes,0.5994636762554851,0.3242320819112628,0.12142857142857143,False,False,False
+Portugal,grain_maize_corn_popcorn,293,8,"our pipeline, others pooled",7,2,0.09556313993174062,potatoes,0.5406387128230132,0.17406143344709898,0.1357142857142857,False,False,False
+Portugal,grain_maize_corn_popcorn,293,8,"our pipeline, others pooled",8,2,0.06143344709897611,rye,0.48005705262085474,0.09897610921501707,0.11940298507462686,False,False,False
+Portugal,oats,164,8,k-TSP (own search),1,2,0.006097560975609756,grain_maize_corn_popcorn,0.2876808598594461,0.0,0.04081632653061224,False,False,False
+Portugal,oats,164,8,k-TSP (own search),2,2,0.012195121951219513,fresh_vegetables,0.3021496486151302,0.012195121951219513,0.03754266211604096,False,False,False
+Portugal,oats,164,8,k-TSP (own search),3,2,0.006097560975609756,fresh_vegetables,0.34635394988762175,0.0,0.02040816326530612,False,False,False
+Portugal,oats,164,8,k-TSP (own search),4,2,0.006097560975609756,grain_maize_corn_popcorn,0.2397819029384833,0.006097560975609756,0.034129692832764506,False,False,False
+Portugal,oats,164,8,k-TSP (own search),5,2,0.012195121951219513,grain_maize_corn_popcorn,0.3132647964704903,0.0,0.0040650406504065045,False,False,False
+Portugal,oats,164,8,k-TSP (own search),6,2,0.0,apples,0.30192228193468373,0.0,0.014925373134328358,False,False,False
+Portugal,oats,164,8,k-TSP (own search),7,2,0.018292682926829267,apples,0.3182513435303845,0.0,0.014925373134328358,False,False,False
+Portugal,oats,164,8,k-TSP (own search),8,2,0.042682926829268296,fresh_vegetables,0.2856280695912761,0.006097560975609756,0.003389830508474576,False,False,False
+Portugal,oats,164,8,"DE, one-vs-rest",1,1,0.0,grain_maize_corn_popcorn,0.36898662625679507,0.0,0.014925373134328358,False,False,False
+Portugal,oats,164,8,"DE, one-vs-rest",2,1,0.0,pasture_meadow_grassland_grass,0.3643760925663864,0.0,0.014925373134328358,False,False,False
+Portugal,oats,164,8,"DE, one-vs-rest",3,1,0.0,fresh_vegetables,0.36445855582816183,0.0,0.014925373134328358,False,False,False
+Portugal,oats,164,8,"DE, one-vs-rest",4,1,0.0,apples,0.3730757204021744,0.0,0.014925373134328358,False,False,False
+Portugal,oats,164,8,"DE, one-vs-rest",5,1,0.0,pasture_meadow_grassland_grass,0.41854885264828984,0.0,0.006825938566552901,False,False,False
+Portugal,oats,164,8,"DE, one-vs-rest",6,1,0.018292682926829267,beans,0.32942437359527177,0.018292682926829267,0.02040816326530612,False,False,False
+Portugal,oats,164,8,"DE, one-vs-rest",7,1,0.006097560975609756,grain_maize_corn_popcorn,0.3903687671689003,0.0,0.006825938566552901,False,False,False
+Portugal,oats,164,8,"DE, one-vs-rest",8,1,0.0,pasture_meadow_grassland_grass,0.4214653389137441,0.0,0.006825938566552901,False,False,False
+Portugal,oats,164,8,LASSO stability selection,1,1,0.018292682926829267,beans,0.32942437359527177,0.018292682926829267,0.02040816326530612,False,False,False
+Portugal,oats,164,8,LASSO stability selection,2,1,0.018292682926829267,fresh_vegetables,0.29606003752345217,0.012195121951219513,0.03389830508474576,False,False,False
+Portugal,oats,164,8,LASSO stability selection,3,1,0.006097560975609756,apples,0.22762423630153464,0.006097560975609756,0.04081632653061224,False,False,False
+Portugal,oats,164,8,LASSO stability selection,4,1,0.0,grain_maize_corn_popcorn,0.2875835858950305,0.0,0.015384615384615385,False,False,False
+Portugal,oats,164,8,LASSO stability selection,5,1,0.0,pasture_meadow_grassland_grass,0.34783400072806697,0.0,0.029850746268656716,False,False,False
+Portugal,oats,164,8,LASSO stability selection,6,1,0.0,grain_maize_corn_popcorn,0.23111800644633665,0.0,0.04436860068259386,False,False,False
+Portugal,oats,164,8,LASSO stability selection,7,1,0.0,apples,0.21761196901909846,0.012195121951219513,0.2958579881656805,False,False,False
+Portugal,oats,164,8,LASSO stability selection,8,1,0.006097560975609756,pasture_meadow_grassland_grass,0.3157382017607159,0.08536585365853659,0.2702169625246548,False,False,False
+Portugal,oats,164,8,no certification,1,4,0.006097560975609756,fresh_vegetables,0.22552707730467134,0.0,0.006825938566552901,False,False,False
+Portugal,oats,164,8,no certification,2,4,0.0,apples,0.21192135390741662,0.0,0.04081632653061224,False,False,False
+Portugal,oats,164,8,no certification,3,4,0.006097560975609756,fresh_vegetables,0.21772246732706235,0.0,0.014925373134328358,False,False,False
+Portugal,oats,164,8,no certification,4,4,0.0,beans,0.3085801393728223,0.0,0.006825938566552901,False,False,False
+Portugal,oats,164,8,no certification,5,2,0.012195121951219513,apples,0.30334849111202977,0.0,0.005917159763313609,False,False,False
+Portugal,oats,164,8,no certification,6,2,0.006097560975609756,grain_maize_corn_popcorn,0.3000291351036377,0.0,0.023890784982935155,False,False,False
+Portugal,oats,164,8,no certification,7,4,0.012195121951219513,apples,0.3456800330715172,0.10975609756097561,0.23728813559322035,False,False,False
+Portugal,oats,164,8,no certification,8,3,0.024390243902439025,fallow_land_not_crop,0.3907229965156794,0.0,0.014285714285714285,False,False,False
+Portugal,pasture_meadow_grassland_grass,507,8,k-TSP (own search),1,2,0.03353057199211045,beans,0.4113834883065652,0.007889546351084813,0.03076923076923077,False,False,False
+Portugal,pasture_meadow_grassland_grass,507,8,k-TSP (own search),2,2,0.015779092702169626,apples,0.472401307074097,0.015779092702169626,0.061224489795918366,False,False,False
+Portugal,pasture_meadow_grassland_grass,507,8,k-TSP (own search),3,2,0.09664694280078895,grain_maize_corn_popcorn,0.4972198100315717,0.015779092702169626,0.014925373134328358,False,False,False
+Portugal,pasture_meadow_grassland_grass,507,8,k-TSP (own search),4,2,0.0650887573964497,fallow_land_not_crop,0.45855582816183194,0.0039447731755424065,0.012195121951219513,False,False,False
+Portugal,pasture_meadow_grassland_grass,507,8,k-TSP (own search),5,2,0.05719921104536489,beans,0.48946886446886445,0.009861932938856016,0.015384615384615385,False,False,False
+Portugal,pasture_meadow_grassland_grass,507,8,k-TSP (own search),6,2,0.05128205128205128,grain_maize_corn_popcorn,0.4286608639457156,0.0,0.0,False,False,False
+Portugal,pasture_meadow_grassland_grass,507,8,k-TSP (own search),7,2,0.04142011834319527,oats,0.4624524943474287,0.01972386587771203,0.046153846153846156,False,False,False
+Portugal,pasture_meadow_grassland_grass,507,8,k-TSP (own search),8,2,0.03155818540433925,oats,0.4450257372396209,0.005917159763313609,0.015384615384615385,False,False,False
+Portugal,pasture_meadow_grassland_grass,507,8,"DE, one-vs-rest",1,1,0.015779092702169626,potatoes,0.296971216527931,0.0019723865877712033,0.0040650406504065045,False,False,False
+Portugal,pasture_meadow_grassland_grass,507,8,"DE, one-vs-rest",2,1,0.01775147928994083,apples,0.30113412228796843,0.0019723865877712033,0.003389830508474576,False,False,False
+Portugal,pasture_meadow_grassland_grass,507,8,"DE, one-vs-rest",3,1,0.015779092702169626,grain_maize_corn_popcorn,0.3042490457822566,0.0,0.0,False,False,False
+Portugal,pasture_meadow_grassland_grass,507,8,"DE, one-vs-rest",4,1,0.013806706114398421,beans,0.29246970977740205,0.0019723865877712033,0.0040650406504065045,False,False,False
+Portugal,pasture_meadow_grassland_grass,507,8,"DE, one-vs-rest",5,1,0.03155818540433925,grain_maize_corn_popcorn,0.3126030790772193,0.0,0.0,False,False,False
+Portugal,pasture_meadow_grassland_grass,507,8,"DE, one-vs-rest",6,1,0.021696252465483234,potatoes,0.3034143156222442,0.0,0.0,False,False,False
+Portugal,pasture_meadow_grassland_grass,507,8,"DE, one-vs-rest",7,1,0.011834319526627219,apples,0.277548223180557,0.0019723865877712033,0.003389830508474576,False,False,False
+Portugal,pasture_meadow_grassland_grass,507,8,"DE, one-vs-rest",8,1,0.03944773175542406,beans,0.29681075117841743,0.0,0.0,False,False,False
+Portugal,pasture_meadow_grassland_grass,507,8,LASSO stability selection,1,1,0.015779092702169626,potatoes,0.296971216527931,0.0019723865877712033,0.0040650406504065045,False,False,False
+Portugal,pasture_meadow_grassland_grass,507,8,LASSO stability selection,2,1,0.015779092702169626,grain_maize_corn_popcorn,0.3042490457822566,0.0,0.0,False,False,False
+Portugal,pasture_meadow_grassland_grass,507,8,LASSO stability selection,3,1,0.1873767258382643,fallow_land_not_crop,0.6354959143420682,0.0019723865877712033,0.0,False,False,False
+Portugal,pasture_meadow_grassland_grass,507,8,LASSO stability selection,4,1,0.0650887573964497,oats,0.3700149131668832,0.07297830374753451,0.08536585365853659,False,False,False
+Portugal,pasture_meadow_grassland_grass,507,8,LASSO stability selection,5,1,0.09467455621301775,grain_maize_corn_popcorn,0.5604910098215428,0.07692307692307693,0.04081632653061224,False,False,False
+Portugal,pasture_meadow_grassland_grass,507,8,LASSO stability selection,6,1,0.027613412228796843,potatoes,0.3140039447731755,0.0,0.007142857142857143,False,False,False
+Portugal,pasture_meadow_grassland_grass,507,8,LASSO stability selection,7,1,0.15976331360946747,fallow_land_not_crop,0.5933260878315824,0.1854043392504931,0.06153846153846154,False,False,False
+Portugal,pasture_meadow_grassland_grass,507,8,LASSO stability selection,8,1,0.015779092702169626,grain_maize_corn_popcorn,0.344241593303507,0.2958579881656805,0.4573170731707317,False,False,False
+Portugal,pasture_meadow_grassland_grass,507,8,no certification,1,4,0.011834319526627219,potatoes,0.2911031276415892,0.0,0.0,False,False,False
+Portugal,pasture_meadow_grassland_grass,507,8,no certification,2,3,0.023668639053254437,fresh_vegetables,0.3227317554240631,0.0019723865877712033,0.003389830508474576,False,False,False
+Portugal,pasture_meadow_grassland_grass,507,8,no certification,3,4,0.0019723865877712033,apples,0.26268969126111985,0.07495069033530571,0.4489795918367347,False,False,False
+Portugal,pasture_meadow_grassland_grass,507,8,no certification,4,4,0.09270216962524655,fallow_land_not_crop,0.4554451958298112,0.0039447731755424065,0.0,False,False,False
+Portugal,pasture_meadow_grassland_grass,507,8,no certification,5,3,0.021696252465483234,rye,0.40760693573552353,0.34122287968441817,0.4925373134328358,False,False,False
+Portugal,pasture_meadow_grassland_grass,507,8,no certification,6,4,0.08875739644970414,fallow_land_not_crop,0.4702733164271626,0.02564102564102564,0.016260162601626018,False,False,False
+Portugal,pasture_meadow_grassland_grass,507,8,no certification,7,2,0.03155818540433925,apples,0.4300205289216278,0.009861932938856016,0.02040816326530612,False,False,False
+Portugal,pasture_meadow_grassland_grass,507,8,no certification,8,3,0.009861932938856016,rye,0.4025434955400512,0.005917159763313609,0.04477611940298507,False,False,False
+Portugal,potatoes,140,8,k-TSP (own search),1,2,0.014285714285714285,grain_maize_corn_popcorn,0.3777425646026329,0.014285714285714285,0.030716723549488054,False,False,False
+Portugal,potatoes,140,8,k-TSP (own search),2,2,0.0,grain_maize_corn_popcorn,0.2979278400780107,0.0,0.006825938566552901,False,False,False
+Portugal,potatoes,140,8,k-TSP (own search),3,2,0.007142857142857143,grain_maize_corn_popcorn,0.2924183325207216,0.007142857142857143,0.08191126279863481,False,False,False
+Portugal,potatoes,140,8,k-TSP (own search),4,2,0.02857142857142857,beans,0.38483516483516483,0.02857142857142857,0.06484641638225255,False,False,False
+Portugal,potatoes,140,8,k-TSP (own search),5,2,0.0,grain_maize_corn_popcorn,0.3139200390053632,0.0,0.006825938566552901,False,False,False
+Portugal,potatoes,140,8,k-TSP (own search),6,2,0.0,grain_maize_corn_popcorn,0.30243783520234035,0.0,0.006825938566552901,False,False,False
+Portugal,potatoes,140,8,k-TSP (own search),7,2,0.03571428571428571,fallow_land_not_crop,0.45219780219780226,0.014285714285714285,0.02040816326530612,False,False,False
+Portugal,potatoes,140,8,k-TSP (own search),8,2,0.0,fallow_land_not_crop,0.38904193076548027,0.0,0.044715447154471545,False,False,False
+Portugal,potatoes,140,8,"DE, one-vs-rest",1,1,0.02142857142857143,apples,0.38317893710385176,0.02142857142857143,0.04778156996587031,False,False,False
+Portugal,potatoes,140,8,"DE, one-vs-rest",2,1,0.014285714285714285,apples,0.31961238420282795,0.014285714285714285,0.061224489795918366,False,False,False
+Portugal,potatoes,140,8,"DE, one-vs-rest",3,1,0.014285714285714285,beans,0.39263736263736265,0.03571428571428571,0.12307692307692308,False,False,False
+Portugal,potatoes,140,8,"DE, one-vs-rest",4,1,0.02142857142857143,grain_maize_corn_popcorn,0.4059766763848396,0.05,0.12244897959183673,False,False,False
+Portugal,potatoes,140,8,"DE, one-vs-rest",5,1,0.03571428571428571,grain_maize_corn_popcorn,0.3551560214529498,0.02857142857142857,0.03754266211604096,False,False,False
+Portugal,potatoes,140,8,"DE, one-vs-rest",6,1,0.0,fallow_land_not_crop,0.2978425158459288,0.0,0.03048780487804878,False,False,False
+Portugal,potatoes,140,8,"DE, one-vs-rest",7,1,0.007142857142857143,grain_maize_corn_popcorn,0.28208955223880594,0.014285714285714285,0.12804878048780488,False,False,False
+Portugal,potatoes,140,8,"DE, one-vs-rest",8,1,0.014285714285714285,beans,0.39941202090592337,0.05714285714285714,0.208955223880597,False,False,False
+Portugal,potatoes,140,8,LASSO stability selection,1,1,0.02142857142857143,apples,0.38317893710385176,0.02142857142857143,0.04778156996587031,False,False,False
+Portugal,potatoes,140,8,LASSO stability selection,2,1,0.014285714285714285,apples,0.31961238420282795,0.014285714285714285,0.061224489795918366,False,False,False
+Portugal,potatoes,140,8,LASSO stability selection,3,1,0.014285714285714285,beans,0.39263736263736265,0.03571428571428571,0.12307692307692308,False,False,False
+Portugal,potatoes,140,8,LASSO stability selection,4,1,0.05714285714285714,beans,0.43795709410043876,0.0,0.0,False,False,False
+Portugal,potatoes,140,8,LASSO stability selection,5,1,0.014285714285714285,beans,0.35287846481876334,0.014285714285714285,0.06153846153846154,False,False,False
+Portugal,potatoes,140,8,LASSO stability selection,6,1,0.04285714285714286,fresh_vegetables,0.46493174061433445,0.007142857142857143,0.0,False,False,False
+Portugal,potatoes,140,8,LASSO stability selection,7,1,0.007142857142857143,fallow_land_not_crop,0.30096506058044514,0.007142857142857143,0.047337278106508875,False,False,False
+Portugal,potatoes,140,8,LASSO stability selection,8,1,0.0,fallow_land_not_crop,0.22238805970149253,0.007142857142857143,0.1854043392504931,False,False,False
+Portugal,potatoes,140,8,no certification,1,4,0.0,fallow_land_not_crop,0.30597014925373134,0.0,0.07462686567164178,False,False,False
+Portugal,potatoes,140,8,no certification,2,4,0.007142857142857143,apples,0.21631130063965887,0.17142857142857143,0.5970149253731343,False,False,False
+Portugal,potatoes,140,8,no certification,3,3,0.02142857142857143,apples,0.46109890109890117,0.007142857142857143,0.04081632653061224,False,False,False
+Portugal,potatoes,140,8,no certification,4,4,0.0,oats,0.25586353944562895,0.007142857142857143,0.14925373134328357,False,False,False
+Portugal,potatoes,140,8,no certification,5,4,0.0,rye,0.23742004264392316,0.0,0.04477611940298507,False,False,False
+Portugal,potatoes,140,8,no certification,6,2,0.03571428571428571,beans,0.4463736263736265,0.014285714285714285,0.013806706114398421,False,False,False
+Portugal,potatoes,140,8,no certification,7,3,0.014285714285714285,grain_maize_corn_popcorn,0.40309605070697224,0.0,0.0040650406504065045,False,False,False
+Portugal,potatoes,140,8,no certification,8,3,0.02142857142857143,rye,0.3947299651567944,0.0,0.0040650406504065045,False,False,False
+Portugal,rye,67,8,"DE, against every type",1,1,0.014925373134328358,fallow_land_not_crop,0.502384527068798,0.08955223880597014,0.20710059171597633,False,False,False
+Portugal,rye,67,8,"DE, against every type",2,1,0.0,pasture_meadow_grassland_grass,0.3710883452559687,0.4925373134328358,0.6785009861932939,False,False,False
+Portugal,rye,67,8,k-TSP (own search),1,2,0.0,oats,0.5517837641062977,0.0,0.0,False,False,False
+Portugal,rye,67,8,k-TSP (own search),2,2,0.029850746268656716,fallow_land_not_crop,0.41484883275928053,0.5223880597014925,0.5976331360946746,False,False,False
+Portugal,rye,67,8,k-TSP (own search),3,2,0.0,fallow_land_not_crop,0.2506697282816686,0.0,0.0,False,False,False
+Portugal,rye,67,8,k-TSP (own search),4,2,0.029850746268656716,oats,0.5870040043684019,0.0,0.006779661016949152,False,False,False
+Portugal,rye,67,8,k-TSP (own search),5,2,0.029850746268656716,oats,0.5420458682198762,0.0,0.003389830508474576,False,False,False
+Portugal,rye,67,8,k-TSP (own search),6,2,0.05970149253731343,oats,0.5730797233345468,0.22388059701492538,0.15853658536585366,False,False,False
+Portugal,rye,67,8,k-TSP (own search),7,2,0.014925373134328358,oats,0.44976337823079715,0.0,0.003389830508474576,False,False,False
+Portugal,rye,67,8,k-TSP (own search),8,2,0.014925373134328358,apples,0.5402257007644703,0.07462686567164178,0.08163265306122448,False,False,False
+Portugal,rye,67,8,"DE, one-vs-rest",1,1,0.014925373134328358,fallow_land_not_crop,0.3592981836380229,0.0,0.006097560975609756,False,False,False
+Portugal,rye,67,8,"DE, one-vs-rest",2,1,0.0,pasture_meadow_grassland_grass,0.36029909623480233,0.0,0.0019723865877712033,False,False,False
+Portugal,rye,67,8,"DE, one-vs-rest",3,1,0.0,pasture_meadow_grassland_grass,0.26452059230474845,0.0,0.0019723865877712033,False,False,False
+Portugal,rye,67,8,"DE, one-vs-rest",4,1,0.0,apples,0.24960993847331392,0.0,0.009861932938856016,False,False,False
+Portugal,rye,67,8,"DE, one-vs-rest",5,1,0.0,apples,0.21185492655067859,0.0,0.0039447731755424065,False,False,False
+Portugal,rye,67,8,"DE, one-vs-rest",6,1,0.014925373134328358,fallow_land_not_crop,0.502384527068798,0.08955223880597014,0.20710059171597633,False,False,False
+Portugal,rye,67,8,"DE, one-vs-rest",7,1,0.014925373134328358,apples,0.319438311401572,0.014925373134328358,0.02040816326530612,False,False,False
+Portugal,rye,67,8,"DE, one-vs-rest",8,1,0.014925373134328358,fallow_land_not_crop,0.5351349760075362,0.19402985074626866,0.23274161735700197,False,False,False
+Portugal,rye,67,8,LASSO stability selection,1,1,0.014925373134328358,fallow_land_not_crop,0.3592981836380229,0.0,0.006097560975609756,False,False,False
+Portugal,rye,67,8,LASSO stability selection,2,1,0.0,oats,0.4111690070358268,0.19402985074626866,0.3155818540433925,False,False,False
+Portugal,rye,67,8,LASSO stability selection,3,1,0.014925373134328358,fallow_land_not_crop,0.5351349760075362,0.19402985074626866,0.23274161735700197,False,False,False
+Portugal,rye,67,8,LASSO stability selection,4,1,0.05970149253731343,oats,0.5278940662540955,0.11940298507462686,0.13414634146341464,False,False,False
+Portugal,rye,67,8,LASSO stability selection,5,1,0.0,pasture_meadow_grassland_grass,0.3710883452559687,0.4925373134328358,0.6785009861932939,False,False,False
+Portugal,rye,67,8,LASSO stability selection,6,1,0.0,fallow_land_not_crop,0.29811004150843406,0.0,0.04142011834319527,False,False,False
+Portugal,rye,67,8,LASSO stability selection,7,1,0.08955223880597014,oats,0.628412813978886,0.3283582089552239,0.10975609756097561,False,False,False
+Portugal,rye,67,8,LASSO stability selection,8,1,0.029850746268656716,beans,0.5841827448125227,0.13432835820895522,0.12307692307692308,False,False,False
+Portugal,rye,67,8,no certification,1,4,0.029850746268656716,oats,0.5424099017109575,0.44776119402985076,0.38414634146341464,False,False,False
+Portugal,rye,67,8,no certification,2,4,0.07462686567164178,oats,0.5546960320349472,0.5522388059701493,0.4634146341463415,False,False,False
+Portugal,rye,67,8,no certification,3,4,0.029850746268656716,oats,0.5467783036039315,0.582089552238806,0.5304878048780488,False,False,False
+Portugal,rye,67,8,no certification,4,2,0.029850746268656716,oats,0.48880597014925375,0.3880597014925373,0.45121951219512196,False,False,False
+Portugal,rye,67,8,no certification,5,4,0.1044776119402985,oats,0.615398616672734,0.014925373134328358,0.006097560975609756,False,False,False
+Portugal,rye,67,8,no certification,6,3,0.1044776119402985,oats,0.5798143429195486,0.2537313432835821,0.14634146341463414,False,False,False
+Portugal,rye,67,8,no certification,7,2,0.05970149253731343,oats,0.5326720058245358,0.029850746268656716,0.036585365853658534,False,False,False
+Portugal,rye,67,8,no certification,8,3,0.014925373134328358,beans,0.4969967236985802,0.08955223880597014,0.10365853658536585,False,False,False

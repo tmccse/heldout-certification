@@ -1,0 +1,49 @@
+cohort,comparator,set,outcome,types,final,other,difference,low,high
+Portugal,current version,all types,rep_prev,1,0.0,0.0,0.0,0.0,0.0
+Portugal,current version,all types,rep_auc,1,0.0,0.0,0.0,0.0,0.0
+Portugal,current version,all types,rep_cut,1,0.0,0.0,0.0,0.0,0.0
+Portugal,current version,"same types, same size",rep_prev,1,0.0,0.0,0.0,0.0,0.0
+Portugal,current version,"same types, same size",rep_auc,1,0.0,0.0,0.0,0.0,0.0
+Portugal,current version,"same types, same size",rep_cut,1,0.0,0.0,0.0,0.0,0.0
+Portugal,"DE, against every type",all types,rep_prev,4,0.0,0.0,0.0,0.0,0.0
+Portugal,"DE, against every type",all types,rep_auc,4,0.0,0.0,0.0,0.0,0.0
+Portugal,"DE, against every type",all types,rep_cut,4,0.0,0.0,0.0,0.0,0.0
+Portugal,"DE, against every type","same types, same size",rep_prev,1,0.0,0.0,0.0,0.0,0.0
+Portugal,"DE, against every type","same types, same size",rep_auc,1,0.0,0.0,0.0,0.0,0.0
+Portugal,"DE, against every type","same types, same size",rep_cut,1,0.0,0.0,0.0,0.0,0.0
+Portugal,k-TSP (own search),all types,rep_prev,10,0.0,0.0,0.0,0.0,0.0
+Portugal,k-TSP (own search),all types,rep_auc,10,0.0,0.0,0.0,0.0,0.0
+Portugal,k-TSP (own search),all types,rep_cut,10,0.0,0.0,0.0,0.0,0.0
+Portugal,k-TSP (own search),"same types, same size",rep_prev,1,0.0,0.0,0.0,0.0,0.0
+Portugal,k-TSP (own search),"same types, same size",rep_auc,1,0.0,0.0,0.0,0.0,0.0
+Portugal,k-TSP (own search),"same types, same size",rep_cut,1,0.0,0.0,0.0,0.0,0.0
+Portugal,"DE, one-vs-rest",all types,rep_prev,10,0.0,0.05,-0.05,-0.15,0.0
+Portugal,"DE, one-vs-rest",all types,rep_auc,10,0.0,0.0125,-0.0125,-0.0375,0.0
+Portugal,"DE, one-vs-rest",all types,rep_cut,10,0.0,0.0,0.0,0.0,0.0
+Portugal,"DE, one-vs-rest","same types, same size",rep_prev,1,0.0,0.0,0.0,0.0,0.0
+Portugal,"DE, one-vs-rest","same types, same size",rep_auc,1,0.0,0.0,0.0,0.0,0.0
+Portugal,"DE, one-vs-rest","same types, same size",rep_cut,1,0.0,0.0,0.0,0.0,0.0
+Portugal,LASSO stability selection,all types,rep_prev,10,0.0,0.0,0.0,0.0,0.0
+Portugal,LASSO stability selection,all types,rep_auc,10,0.0,0.0,0.0,0.0,0.0
+Portugal,LASSO stability selection,all types,rep_cut,10,0.0,0.0,0.0,0.0,0.0
+Portugal,LASSO stability selection,"same types, same size",rep_prev,1,0.0,0.0,0.0,0.0,0.0
+Portugal,LASSO stability selection,"same types, same size",rep_auc,1,0.0,0.0,0.0,0.0,0.0
+Portugal,LASSO stability selection,"same types, same size",rep_cut,1,0.0,0.0,0.0,0.0,0.0
+Portugal,"minimum AUC, same size",all types,rep_prev,1,0.0,0.0,0.0,0.0,0.0
+Portugal,"minimum AUC, same size",all types,rep_auc,1,0.0,0.0,0.0,0.0,0.0
+Portugal,"minimum AUC, same size",all types,rep_cut,1,0.0,0.0,0.0,0.0,0.0
+Portugal,"minimum AUC, same size","same types, same size",rep_prev,1,0.0,0.0,0.0,0.0,0.0
+Portugal,"minimum AUC, same size","same types, same size",rep_auc,1,0.0,0.0,0.0,0.0,0.0
+Portugal,"minimum AUC, same size","same types, same size",rep_cut,1,0.0,0.0,0.0,0.0,0.0
+Portugal,no certification,all types,rep_prev,10,0.0,0.0,0.0,0.0,0.0
+Portugal,no certification,all types,rep_auc,10,0.0,0.0,0.0,0.0,0.0
+Portugal,no certification,all types,rep_cut,10,0.0,0.0,0.0,0.0,0.0
+Portugal,no certification,"same types, same size",rep_prev,1,0.0,0.0,0.0,0.0,0.0
+Portugal,no certification,"same types, same size",rep_auc,1,0.0,0.0,0.0,0.0,0.0
+Portugal,no certification,"same types, same size",rep_cut,1,0.0,0.0,0.0,0.0,0.0
+Portugal,"our pipeline, others pooled",all types,rep_prev,1,0.0,0.0,0.0,0.0,0.0
+Portugal,"our pipeline, others pooled",all types,rep_auc,1,0.0,0.0,0.0,0.0,0.0
+Portugal,"our pipeline, others pooled",all types,rep_cut,1,0.0,0.0,0.0,0.0,0.0
+Portugal,"our pipeline, others pooled","same types, same size",rep_prev,1,0.0,0.0,0.0,0.0,0.0
+Portugal,"our pipeline, others pooled","same types, same size",rep_auc,1,0.0,0.0,0.0,0.0,0.0
+Portugal,"our pipeline, others pooled","same types, same size",rep_cut,1,0.0,0.0,0.0,0.0,0.0

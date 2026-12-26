@@ -1,0 +1,231 @@
+cohort,method,type,recall
+CPTAC,final method,BRCA,0.9743589743589743
+CPTAC,final method,COAD,0.6952380952380952
+CPTAC,final method,GBM,0.983957219251337
+CPTAC,final method,HNSC,0.7592592592592593
+CPTAC,final method,KIRP,1.0
+CPTAC,final method,LAML,1.0
+CPTAC,final method,LUAD,0.9736842105263158
+CPTAC,final method,LUSC,0.8623853211009175
+CPTAC,final method,OV,0.9702970297029703
+CPTAC,final method,PAAD,0.9440993788819876
+CPTAC,final method,SKCM,0.9936305732484076
+CPTAC,final method,STAD,0.6026490066225165
+CPTAC,final method,UCEC,0.9125
+CPTAC,"multiclassPairs, one-vs-rest",BRCA,0.9658119658119658
+CPTAC,"multiclassPairs, one-vs-rest",COAD,0.6952380952380952
+CPTAC,"multiclassPairs, one-vs-rest",GBM,0.9893048128342246
+CPTAC,"multiclassPairs, one-vs-rest",HNSC,0.8888888888888888
+CPTAC,"multiclassPairs, one-vs-rest",KIRP,1.0
+CPTAC,"multiclassPairs, one-vs-rest",LAML,1.0
+CPTAC,"multiclassPairs, one-vs-rest",LUAD,0.9956140350877193
+CPTAC,"multiclassPairs, one-vs-rest",LUSC,0.7614678899082569
+CPTAC,"multiclassPairs, one-vs-rest",OV,0.9108910891089109
+CPTAC,"multiclassPairs, one-vs-rest",PAAD,0.9254658385093167
+CPTAC,"multiclassPairs, one-vs-rest",SKCM,0.9936305732484076
+CPTAC,"multiclassPairs, one-vs-rest",STAD,0.3509933774834437
+CPTAC,"multiclassPairs, one-vs-rest",UCEC,0.9166666666666666
+CPTAC,"multiclassPairs, one-vs-one",BRCA,0.9658119658119658
+CPTAC,"multiclassPairs, one-vs-one",COAD,0.6476190476190476
+CPTAC,"multiclassPairs, one-vs-one",GBM,0.9732620320855615
+CPTAC,"multiclassPairs, one-vs-one",HNSC,0.8981481481481481
+CPTAC,"multiclassPairs, one-vs-one",KIRP,1.0
+CPTAC,"multiclassPairs, one-vs-one",LAML,1.0
+CPTAC,"multiclassPairs, one-vs-one",LUAD,0.9736842105263158
+CPTAC,"multiclassPairs, one-vs-one",LUSC,0.8899082568807339
+CPTAC,"multiclassPairs, one-vs-one",OV,0.9108910891089109
+CPTAC,"multiclassPairs, one-vs-one",PAAD,0.9440993788819876
+CPTAC,"multiclassPairs, one-vs-one",SKCM,0.9936305732484076
+CPTAC,"multiclassPairs, one-vs-one",STAD,0.3973509933774834
+CPTAC,"multiclassPairs, one-vs-one",UCEC,0.9458333333333333
+CPTAC,LASSO stability selection,BRCA,0.9658119658119658
+CPTAC,LASSO stability selection,COAD,0.8
+CPTAC,LASSO stability selection,GBM,0.9786096256684492
+CPTAC,LASSO stability selection,HNSC,0.6574074074074074
+CPTAC,LASSO stability selection,KIRP,0.8888888888888888
+CPTAC,LASSO stability selection,LAML,0.9933774834437086
+CPTAC,LASSO stability selection,LUAD,0.9736842105263158
+CPTAC,LASSO stability selection,LUSC,0.8532110091743119
+CPTAC,LASSO stability selection,OV,0.7722772277227723
+CPTAC,LASSO stability selection,PAAD,0.9440993788819876
+CPTAC,LASSO stability selection,SKCM,0.9936305732484076
+CPTAC,LASSO stability selection,STAD,0.5894039735099338
+CPTAC,LASSO stability selection,UCEC,0.9291666666666667
+CPTAC,Boruta,BRCA,0.9658119658119658
+CPTAC,Boruta,COAD,0.819047619047619
+CPTAC,Boruta,GBM,0.9946524064171123
+CPTAC,Boruta,HNSC,0.7129629629629629
+CPTAC,Boruta,KIRP,1.0
+CPTAC,Boruta,LAML,0.9933774834437086
+CPTAC,Boruta,LUAD,0.9473684210526315
+CPTAC,Boruta,LUSC,0.8715596330275229
+CPTAC,Boruta,OV,0.9405940594059405
+CPTAC,Boruta,PAAD,0.9006211180124224
+CPTAC,Boruta,SKCM,0.9936305732484076
+CPTAC,Boruta,STAD,0.5364238410596026
+CPTAC,Boruta,UCEC,0.95
+TCGA test,final method,ACC,1.0
+TCGA test,final method,BLCA,0.8888888888888888
+TCGA test,final method,BRCA,0.9863013698630136
+TCGA test,final method,CESC,0.9836065573770492
+TCGA test,final method,CHOL,0.7142857142857143
+TCGA test,final method,COAD,0.782608695652174
+TCGA test,final method,DLBC,1.0
+TCGA test,final method,ESCA,0.8108108108108109
+TCGA test,final method,GBM,0.9285714285714286
+TCGA test,final method,HNSC,0.9134615384615384
+TCGA test,final method,KICH,0.8461538461538461
+TCGA test,final method,KIRC,0.9150943396226415
+TCGA test,final method,KIRP,0.8793103448275862
+TCGA test,final method,LAML,1.0
+TCGA test,final method,LGG,0.9320388349514563
+TCGA test,final method,LIHC,0.972972972972973
+TCGA test,final method,LUAD,0.9326923076923077
+TCGA test,final method,LUSC,0.94
+TCGA test,final method,MESO,1.0
+TCGA test,final method,OV,0.9647058823529412
+TCGA test,final method,PAAD,1.0
+TCGA test,final method,PCPG,1.0
+TCGA test,final method,PRAD,1.0
+TCGA test,final method,READ,0.8181818181818182
+TCGA test,final method,SARC,0.8846153846153846
+TCGA test,final method,SKCM,0.9574468085106383
+TCGA test,final method,STAD,0.9024390243902439
+TCGA test,final method,TGCT,1.0
+TCGA test,final method,THCA,1.0
+TCGA test,final method,THYM,1.0
+TCGA test,final method,UCEC,0.9724770642201835
+TCGA test,final method,UCS,0.8181818181818182
+TCGA test,final method,UVM,1.0
+TCGA test,"multiclassPairs, one-vs-rest",ACC,1.0
+TCGA test,"multiclassPairs, one-vs-rest",BLCA,0.8765432098765432
+TCGA test,"multiclassPairs, one-vs-rest",BRCA,0.9817351598173516
+TCGA test,"multiclassPairs, one-vs-rest",CESC,0.8524590163934426
+TCGA test,"multiclassPairs, one-vs-rest",CHOL,0.7142857142857143
+TCGA test,"multiclassPairs, one-vs-rest",COAD,0.8260869565217391
+TCGA test,"multiclassPairs, one-vs-rest",DLBC,1.0
+TCGA test,"multiclassPairs, one-vs-rest",ESCA,0.7837837837837838
+TCGA test,"multiclassPairs, one-vs-rest",GBM,0.9285714285714286
+TCGA test,"multiclassPairs, one-vs-rest",HNSC,0.9326923076923077
+TCGA test,"multiclassPairs, one-vs-rest",KICH,0.8461538461538461
+TCGA test,"multiclassPairs, one-vs-rest",KIRC,0.9339622641509434
+TCGA test,"multiclassPairs, one-vs-rest",KIRP,0.9137931034482759
+TCGA test,"multiclassPairs, one-vs-rest",LAML,1.0
+TCGA test,"multiclassPairs, one-vs-rest",LGG,0.9029126213592233
+TCGA test,"multiclassPairs, one-vs-rest",LIHC,0.9594594594594594
+TCGA test,"multiclassPairs, one-vs-rest",LUAD,0.9423076923076923
+TCGA test,"multiclassPairs, one-vs-rest",LUSC,0.91
+TCGA test,"multiclassPairs, one-vs-rest",MESO,1.0
+TCGA test,"multiclassPairs, one-vs-rest",OV,0.9529411764705882
+TCGA test,"multiclassPairs, one-vs-rest",PAAD,0.9714285714285714
+TCGA test,"multiclassPairs, one-vs-rest",PCPG,1.0
+TCGA test,"multiclassPairs, one-vs-rest",PRAD,1.0
+TCGA test,"multiclassPairs, one-vs-rest",READ,0.6666666666666666
+TCGA test,"multiclassPairs, one-vs-rest",SARC,0.9230769230769231
+TCGA test,"multiclassPairs, one-vs-rest",SKCM,0.9574468085106383
+TCGA test,"multiclassPairs, one-vs-rest",STAD,0.926829268292683
+TCGA test,"multiclassPairs, one-vs-rest",TGCT,1.0
+TCGA test,"multiclassPairs, one-vs-rest",THCA,0.9900990099009901
+TCGA test,"multiclassPairs, one-vs-rest",THYM,1.0
+TCGA test,"multiclassPairs, one-vs-rest",UCEC,0.926605504587156
+TCGA test,"multiclassPairs, one-vs-rest",UCS,0.5454545454545454
+TCGA test,"multiclassPairs, one-vs-rest",UVM,1.0
+TCGA test,"multiclassPairs, one-vs-one",ACC,1.0
+TCGA test,"multiclassPairs, one-vs-one",BLCA,0.9259259259259259
+TCGA test,"multiclassPairs, one-vs-one",BRCA,0.9771689497716894
+TCGA test,"multiclassPairs, one-vs-one",CESC,0.9016393442622951
+TCGA test,"multiclassPairs, one-vs-one",CHOL,0.7142857142857143
+TCGA test,"multiclassPairs, one-vs-one",COAD,0.6630434782608695
+TCGA test,"multiclassPairs, one-vs-one",DLBC,1.0
+TCGA test,"multiclassPairs, one-vs-one",ESCA,0.7837837837837838
+TCGA test,"multiclassPairs, one-vs-one",GBM,0.9464285714285714
+TCGA test,"multiclassPairs, one-vs-one",HNSC,0.9423076923076923
+TCGA test,"multiclassPairs, one-vs-one",KICH,0.8461538461538461
+TCGA test,"multiclassPairs, one-vs-one",KIRC,0.9056603773584906
+TCGA test,"multiclassPairs, one-vs-one",KIRP,0.9137931034482759
+TCGA test,"multiclassPairs, one-vs-one",LAML,1.0
+TCGA test,"multiclassPairs, one-vs-one",LGG,0.9320388349514563
+TCGA test,"multiclassPairs, one-vs-one",LIHC,0.972972972972973
+TCGA test,"multiclassPairs, one-vs-one",LUAD,0.9326923076923077
+TCGA test,"multiclassPairs, one-vs-one",LUSC,0.88
+TCGA test,"multiclassPairs, one-vs-one",MESO,1.0
+TCGA test,"multiclassPairs, one-vs-one",OV,0.9764705882352941
+TCGA test,"multiclassPairs, one-vs-one",PAAD,0.9714285714285714
+TCGA test,"multiclassPairs, one-vs-one",PCPG,1.0
+TCGA test,"multiclassPairs, one-vs-one",PRAD,1.0
+TCGA test,"multiclassPairs, one-vs-one",READ,0.6666666666666666
+TCGA test,"multiclassPairs, one-vs-one",SARC,0.9615384615384616
+TCGA test,"multiclassPairs, one-vs-one",SKCM,0.9574468085106383
+TCGA test,"multiclassPairs, one-vs-one",STAD,0.9512195121951219
+TCGA test,"multiclassPairs, one-vs-one",TGCT,1.0
+TCGA test,"multiclassPairs, one-vs-one",THCA,1.0
+TCGA test,"multiclassPairs, one-vs-one",THYM,1.0
+TCGA test,"multiclassPairs, one-vs-one",UCEC,0.9724770642201835
+TCGA test,"multiclassPairs, one-vs-one",UCS,0.7272727272727273
+TCGA test,"multiclassPairs, one-vs-one",UVM,1.0
+TCGA test,LASSO stability selection,ACC,1.0
+TCGA test,LASSO stability selection,BLCA,0.9135802469135802
+TCGA test,LASSO stability selection,BRCA,0.9863013698630136
+TCGA test,LASSO stability selection,CESC,0.9672131147540983
+TCGA test,LASSO stability selection,CHOL,0.7142857142857143
+TCGA test,LASSO stability selection,COAD,0.7717391304347826
+TCGA test,LASSO stability selection,DLBC,1.0
+TCGA test,LASSO stability selection,ESCA,0.7567567567567568
+TCGA test,LASSO stability selection,GBM,0.9642857142857143
+TCGA test,LASSO stability selection,HNSC,0.9519230769230769
+TCGA test,LASSO stability selection,KICH,0.8461538461538461
+TCGA test,LASSO stability selection,KIRC,0.9245283018867925
+TCGA test,LASSO stability selection,KIRP,0.9137931034482759
+TCGA test,LASSO stability selection,LAML,1.0
+TCGA test,LASSO stability selection,LGG,0.9223300970873787
+TCGA test,LASSO stability selection,LIHC,0.972972972972973
+TCGA test,LASSO stability selection,LUAD,0.9423076923076923
+TCGA test,LASSO stability selection,LUSC,0.92
+TCGA test,LASSO stability selection,MESO,1.0
+TCGA test,LASSO stability selection,OV,0.9647058823529412
+TCGA test,LASSO stability selection,PAAD,0.9428571428571428
+TCGA test,LASSO stability selection,PCPG,1.0
+TCGA test,LASSO stability selection,PRAD,1.0
+TCGA test,LASSO stability selection,READ,0.6666666666666666
+TCGA test,LASSO stability selection,SARC,0.9423076923076923
+TCGA test,LASSO stability selection,SKCM,0.9574468085106383
+TCGA test,LASSO stability selection,STAD,0.9146341463414634
+TCGA test,LASSO stability selection,TGCT,1.0
+TCGA test,LASSO stability selection,THCA,0.9900990099009901
+TCGA test,LASSO stability selection,THYM,1.0
+TCGA test,LASSO stability selection,UCEC,0.963302752293578
+TCGA test,LASSO stability selection,UCS,0.7272727272727273
+TCGA test,LASSO stability selection,UVM,1.0
+TCGA test,Boruta,ACC,1.0
+TCGA test,Boruta,BLCA,0.8888888888888888
+TCGA test,Boruta,BRCA,0.9817351598173516
+TCGA test,Boruta,CESC,0.9016393442622951
+TCGA test,Boruta,CHOL,0.7142857142857143
+TCGA test,Boruta,COAD,0.782608695652174
+TCGA test,Boruta,DLBC,1.0
+TCGA test,Boruta,ESCA,0.7837837837837838
+TCGA test,Boruta,GBM,0.9464285714285714
+TCGA test,Boruta,HNSC,0.9423076923076923
+TCGA test,Boruta,KICH,0.8461538461538461
+TCGA test,Boruta,KIRC,0.9056603773584906
+TCGA test,Boruta,KIRP,0.9482758620689655
+TCGA test,Boruta,LAML,1.0
+TCGA test,Boruta,LGG,0.9029126213592233
+TCGA test,Boruta,LIHC,0.9594594594594594
+TCGA test,Boruta,LUAD,0.9423076923076923
+TCGA test,Boruta,LUSC,0.88
+TCGA test,Boruta,MESO,1.0
+TCGA test,Boruta,OV,0.9529411764705882
+TCGA test,Boruta,PAAD,0.9428571428571428
+TCGA test,Boruta,PCPG,1.0
+TCGA test,Boruta,PRAD,1.0
+TCGA test,Boruta,READ,0.6666666666666666
+TCGA test,Boruta,SARC,0.9038461538461539
+TCGA test,Boruta,SKCM,0.9574468085106383
+TCGA test,Boruta,STAD,0.8902439024390244
+TCGA test,Boruta,TGCT,1.0
+TCGA test,Boruta,THCA,0.9900990099009901
+TCGA test,Boruta,THYM,1.0
+TCGA test,Boruta,UCEC,0.944954128440367
+TCGA test,Boruta,UCS,0.7272727272727273
+TCGA test,Boruta,UVM,1.0

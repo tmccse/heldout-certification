@@ -1,0 +1,1038 @@
+cohort,method,type,recall
+CPTAC,final method,BRCA,0.9743589743589743
+CPTAC,final method,COAD,0.6952380952380952
+CPTAC,final method,GBM,0.983957219251337
+CPTAC,final method,HNSC,0.7592592592592593
+CPTAC,final method,KIRC,0.9953051643192489
+CPTAC,final method,KIRP,1.0
+CPTAC,final method,LAML,1.0
+CPTAC,final method,LUAD,0.9736842105263158
+CPTAC,final method,LUSC,0.8623853211009175
+CPTAC,final method,OV,0.9702970297029703
+CPTAC,final method,PAAD,0.9440993788819876
+CPTAC,final method,SKCM,0.9936305732484076
+CPTAC,final method,STAD,0.6026490066225165
+CPTAC,final method,UCEC,0.9125
+CPTAC,"DE, against every type",BRCA,0.9743589743589743
+CPTAC,"DE, against every type",COAD,0.6857142857142857
+CPTAC,"DE, against every type",GBM,0.9679144385026738
+CPTAC,"DE, against every type",HNSC,0.7962962962962963
+CPTAC,"DE, against every type",KIRC,0.9859154929577465
+CPTAC,"DE, against every type",KIRP,1.0
+CPTAC,"DE, against every type",LAML,1.0
+CPTAC,"DE, against every type",LUAD,0.9824561403508771
+CPTAC,"DE, against every type",LUSC,0.8165137614678899
+CPTAC,"DE, against every type",OV,0.9405940594059405
+CPTAC,"DE, against every type",PAAD,0.9565217391304348
+CPTAC,"DE, against every type",SKCM,0.9872611464968153
+CPTAC,"DE, against every type",STAD,0.6357615894039735
+CPTAC,"DE, against every type",UCEC,0.9125
+CPTAC,k-TSP (own search),BRCA,0.9658119658119658
+CPTAC,k-TSP (own search),COAD,0.7142857142857143
+CPTAC,k-TSP (own search),GBM,0.9946524064171123
+CPTAC,k-TSP (own search),HNSC,0.9166666666666666
+CPTAC,k-TSP (own search),KIRC,0.9906103286384976
+CPTAC,k-TSP (own search),KIRP,1.0
+CPTAC,k-TSP (own search),LAML,1.0
+CPTAC,k-TSP (own search),LUAD,0.9956140350877193
+CPTAC,k-TSP (own search),LUSC,0.8256880733944955
+CPTAC,k-TSP (own search),OV,0.8415841584158416
+CPTAC,k-TSP (own search),PAAD,0.9627329192546584
+CPTAC,k-TSP (own search),SKCM,0.9936305732484076
+CPTAC,k-TSP (own search),STAD,0.11258278145695365
+CPTAC,k-TSP (own search),UCEC,0.7625
+CPTAC,"DE, one-vs-rest",BRCA,0.9658119658119658
+CPTAC,"DE, one-vs-rest",COAD,0.7619047619047619
+CPTAC,"DE, one-vs-rest",GBM,0.9946524064171123
+CPTAC,"DE, one-vs-rest",HNSC,0.9074074074074074
+CPTAC,"DE, one-vs-rest",KIRC,0.9812206572769953
+CPTAC,"DE, one-vs-rest",KIRP,1.0
+CPTAC,"DE, one-vs-rest",LAML,0.9933774834437086
+CPTAC,"DE, one-vs-rest",LUAD,0.9780701754385965
+CPTAC,"DE, one-vs-rest",LUSC,0.8715596330275229
+CPTAC,"DE, one-vs-rest",OV,0.9603960396039604
+CPTAC,"DE, one-vs-rest",PAAD,0.9751552795031055
+CPTAC,"DE, one-vs-rest",SKCM,0.9936305732484076
+CPTAC,"DE, one-vs-rest",STAD,0.1986754966887417
+CPTAC,"DE, one-vs-rest",UCEC,0.9583333333333334
+CPTAC,certified single genes,BRCA,0.9316239316239316
+CPTAC,certified single genes,COAD,0.49523809523809526
+CPTAC,certified single genes,GBM,0.9732620320855615
+CPTAC,certified single genes,HNSC,0.037037037037037035
+CPTAC,certified single genes,KIRC,0.9906103286384976
+CPTAC,certified single genes,KIRP,1.0
+CPTAC,certified single genes,LAML,0.9867549668874173
+CPTAC,certified single genes,LUAD,0.8947368421052632
+CPTAC,certified single genes,LUSC,0.8899082568807339
+CPTAC,certified single genes,OV,0.900990099009901
+CPTAC,certified single genes,PAAD,0.7950310559006211
+CPTAC,certified single genes,SKCM,0.9235668789808917
+CPTAC,certified single genes,STAD,0.08609271523178808
+CPTAC,certified single genes,UCEC,0.7125
+CPTAC,up genes only,BRCA,0.9658119658119658
+CPTAC,up genes only,COAD,0.5714285714285714
+CPTAC,up genes only,GBM,0.9893048128342246
+CPTAC,up genes only,HNSC,0.49074074074074076
+CPTAC,up genes only,KIRC,0.9953051643192489
+CPTAC,up genes only,KIRP,1.0
+CPTAC,up genes only,LAML,1.0
+CPTAC,up genes only,LUAD,0.9868421052631579
+CPTAC,up genes only,LUSC,0.7064220183486238
+CPTAC,up genes only,OV,0.9603960396039604
+CPTAC,up genes only,PAAD,0.8695652173913043
+CPTAC,up genes only,SKCM,0.9872611464968153
+CPTAC,up genes only,STAD,0.4503311258278146
+CPTAC,up genes only,UCEC,0.9125
+CPTAC,"minimum AUC, same size",BRCA,0.9743589743589743
+CPTAC,"minimum AUC, same size",COAD,0.6095238095238096
+CPTAC,"minimum AUC, same size",GBM,0.9786096256684492
+CPTAC,"minimum AUC, same size",HNSC,0.8611111111111112
+CPTAC,"minimum AUC, same size",KIRC,1.0
+CPTAC,"minimum AUC, same size",KIRP,1.0
+CPTAC,"minimum AUC, same size",LAML,1.0
+CPTAC,"minimum AUC, same size",LUAD,0.9824561403508771
+CPTAC,"minimum AUC, same size",LUSC,0.8990825688073395
+CPTAC,"minimum AUC, same size",OV,0.9702970297029703
+CPTAC,"minimum AUC, same size",PAAD,0.9751552795031055
+CPTAC,"minimum AUC, same size",SKCM,0.9936305732484076
+CPTAC,"minimum AUC, same size",STAD,0.2582781456953642
+CPTAC,"minimum AUC, same size",UCEC,0.9541666666666667
+CPTAC,no certification,BRCA,0.9658119658119658
+CPTAC,no certification,COAD,0.8571428571428571
+CPTAC,no certification,GBM,0.983957219251337
+CPTAC,no certification,HNSC,0.8240740740740741
+CPTAC,no certification,KIRC,0.9953051643192489
+CPTAC,no certification,KIRP,1.0
+CPTAC,no certification,LAML,1.0
+CPTAC,no certification,LUAD,0.9912280701754386
+CPTAC,no certification,LUSC,0.8348623853211009
+CPTAC,no certification,OV,0.9504950495049505
+CPTAC,no certification,PAAD,0.9440993788819876
+CPTAC,no certification,SKCM,0.9936305732484076
+CPTAC,no certification,STAD,0.7350993377483444
+CPTAC,no certification,UCEC,0.9
+CPTAC,"our pipeline, others pooled",BRCA,0.9743589743589743
+CPTAC,"our pipeline, others pooled",COAD,0.780952380952381
+CPTAC,"our pipeline, others pooled",GBM,0.983957219251337
+CPTAC,"our pipeline, others pooled",HNSC,0.7870370370370371
+CPTAC,"our pipeline, others pooled",KIRC,0.9953051643192489
+CPTAC,"our pipeline, others pooled",KIRP,1.0
+CPTAC,"our pipeline, others pooled",LAML,1.0
+CPTAC,"our pipeline, others pooled",LUAD,1.0
+CPTAC,"our pipeline, others pooled",LUSC,0.8073394495412844
+CPTAC,"our pipeline, others pooled",OV,0.9504950495049505
+CPTAC,"our pipeline, others pooled",PAAD,0.8944099378881988
+CPTAC,"our pipeline, others pooled",SKCM,0.9936305732484076
+CPTAC,"our pipeline, others pooled",STAD,0.33774834437086093
+CPTAC,"our pipeline, others pooled",UCEC,0.7166666666666667
+CPTAC,"multiclassPairs, one-vs-rest",BRCA,0.9658119658119658
+CPTAC,"multiclassPairs, one-vs-rest",COAD,0.6952380952380952
+CPTAC,"multiclassPairs, one-vs-rest",GBM,0.9893048128342246
+CPTAC,"multiclassPairs, one-vs-rest",HNSC,0.8888888888888888
+CPTAC,"multiclassPairs, one-vs-rest",KIRC,0.9906103286384976
+CPTAC,"multiclassPairs, one-vs-rest",KIRP,1.0
+CPTAC,"multiclassPairs, one-vs-rest",LAML,1.0
+CPTAC,"multiclassPairs, one-vs-rest",LUAD,0.9956140350877193
+CPTAC,"multiclassPairs, one-vs-rest",LUSC,0.7614678899082569
+CPTAC,"multiclassPairs, one-vs-rest",OV,0.9108910891089109
+CPTAC,"multiclassPairs, one-vs-rest",PAAD,0.9254658385093167
+CPTAC,"multiclassPairs, one-vs-rest",SKCM,0.9936305732484076
+CPTAC,"multiclassPairs, one-vs-rest",STAD,0.3509933774834437
+CPTAC,"multiclassPairs, one-vs-rest",UCEC,0.9166666666666666
+CPTAC,"multiclassPairs, one-vs-one",BRCA,0.9658119658119658
+CPTAC,"multiclassPairs, one-vs-one",COAD,0.6476190476190476
+CPTAC,"multiclassPairs, one-vs-one",GBM,0.9732620320855615
+CPTAC,"multiclassPairs, one-vs-one",HNSC,0.8981481481481481
+CPTAC,"multiclassPairs, one-vs-one",KIRC,0.9906103286384976
+CPTAC,"multiclassPairs, one-vs-one",KIRP,1.0
+CPTAC,"multiclassPairs, one-vs-one",LAML,1.0
+CPTAC,"multiclassPairs, one-vs-one",LUAD,0.9736842105263158
+CPTAC,"multiclassPairs, one-vs-one",LUSC,0.8899082568807339
+CPTAC,"multiclassPairs, one-vs-one",OV,0.9108910891089109
+CPTAC,"multiclassPairs, one-vs-one",PAAD,0.9440993788819876
+CPTAC,"multiclassPairs, one-vs-one",SKCM,0.9936305732484076
+CPTAC,"multiclassPairs, one-vs-one",STAD,0.3973509933774834
+CPTAC,"multiclassPairs, one-vs-one",UCEC,0.9458333333333333
+CPTAC,LASSO stability selection,BRCA,0.9658119658119658
+CPTAC,LASSO stability selection,COAD,0.8
+CPTAC,LASSO stability selection,GBM,0.9786096256684492
+CPTAC,LASSO stability selection,HNSC,0.6574074074074074
+CPTAC,LASSO stability selection,KIRC,0.9953051643192489
+CPTAC,LASSO stability selection,KIRP,0.8888888888888888
+CPTAC,LASSO stability selection,LAML,0.9933774834437086
+CPTAC,LASSO stability selection,LUAD,0.9736842105263158
+CPTAC,LASSO stability selection,LUSC,0.8532110091743119
+CPTAC,LASSO stability selection,OV,0.7722772277227723
+CPTAC,LASSO stability selection,PAAD,0.9440993788819876
+CPTAC,LASSO stability selection,SKCM,0.9936305732484076
+CPTAC,LASSO stability selection,STAD,0.5894039735099338
+CPTAC,LASSO stability selection,UCEC,0.9291666666666667
+CPTAC,Boruta,BRCA,0.9658119658119658
+CPTAC,Boruta,COAD,0.819047619047619
+CPTAC,Boruta,GBM,0.9946524064171123
+CPTAC,Boruta,HNSC,0.7129629629629629
+CPTAC,Boruta,KIRC,0.9906103286384976
+CPTAC,Boruta,KIRP,1.0
+CPTAC,Boruta,LAML,0.9933774834437086
+CPTAC,Boruta,LUAD,0.9473684210526315
+CPTAC,Boruta,LUSC,0.8715596330275229
+CPTAC,Boruta,OV,0.9405940594059405
+CPTAC,Boruta,PAAD,0.9006211180124224
+CPTAC,Boruta,SKCM,0.9936305732484076
+CPTAC,Boruta,STAD,0.5364238410596026
+CPTAC,Boruta,UCEC,0.95
+CPTAC,OVESEG-test,BRCA,0.9743589743589743
+CPTAC,OVESEG-test,COAD,0.819047619047619
+CPTAC,OVESEG-test,GBM,0.9786096256684492
+CPTAC,OVESEG-test,HNSC,0.7592592592592593
+CPTAC,OVESEG-test,KIRC,0.9906103286384976
+CPTAC,OVESEG-test,KIRP,1.0
+CPTAC,OVESEG-test,LAML,0.9933774834437086
+CPTAC,OVESEG-test,LUAD,0.9649122807017544
+CPTAC,OVESEG-test,LUSC,0.8348623853211009
+CPTAC,OVESEG-test,OV,0.9108910891089109
+CPTAC,OVESEG-test,PAAD,0.9565217391304348
+CPTAC,OVESEG-test,SKCM,0.9872611464968153
+CPTAC,OVESEG-test,STAD,0.31125827814569534
+CPTAC,OVESEG-test,UCEC,0.9041666666666667
+CPTAC,OVE fold change,BRCA,0.9743589743589743
+CPTAC,OVE fold change,COAD,0.8666666666666667
+CPTAC,OVE fold change,GBM,0.9786096256684492
+CPTAC,OVE fold change,HNSC,0.8333333333333334
+CPTAC,OVE fold change,KIRC,0.9906103286384976
+CPTAC,OVE fold change,KIRP,1.0
+CPTAC,OVE fold change,LAML,0.9933774834437086
+CPTAC,OVE fold change,LUAD,0.9692982456140351
+CPTAC,OVE fold change,LUSC,0.8165137614678899
+CPTAC,OVE fold change,OV,0.9207920792079208
+CPTAC,OVE fold change,PAAD,0.9565217391304348
+CPTAC,OVE fold change,SKCM,0.9936305732484076
+CPTAC,OVE fold change,STAD,0.4768211920529801
+CPTAC,OVE fold change,UCEC,0.8625
+CPTAC,"OVESEG-test, all genes",BRCA,0.9487179487179487
+CPTAC,"OVESEG-test, all genes",COAD,0.780952380952381
+CPTAC,"OVESEG-test, all genes",GBM,0.9786096256684492
+CPTAC,"OVESEG-test, all genes",HNSC,0.05555555555555555
+CPTAC,"OVESEG-test, all genes",KIRC,0.9765258215962441
+CPTAC,"OVESEG-test, all genes",KIRP,1.0
+CPTAC,"OVESEG-test, all genes",LAML,1.0
+CPTAC,"OVESEG-test, all genes",LUAD,0.8991228070175439
+CPTAC,"OVESEG-test, all genes",LUSC,0.09174311926605505
+CPTAC,"OVESEG-test, all genes",OV,0.9504950495049505
+CPTAC,"OVESEG-test, all genes",PAAD,0.7391304347826086
+CPTAC,"OVESEG-test, all genes",SKCM,0.9171974522292994
+CPTAC,"OVESEG-test, all genes",STAD,0.31788079470198677
+CPTAC,"OVESEG-test, all genes",UCEC,0.65
+CPTAC,"OVE fold change, all genes",BRCA,0.9743589743589743
+CPTAC,"OVE fold change, all genes",COAD,0.7428571428571429
+CPTAC,"OVE fold change, all genes",GBM,0.983957219251337
+CPTAC,"OVE fold change, all genes",HNSC,0.8240740740740741
+CPTAC,"OVE fold change, all genes",KIRC,0.9859154929577465
+CPTAC,"OVE fold change, all genes",KIRP,1.0
+CPTAC,"OVE fold change, all genes",LAML,1.0
+CPTAC,"OVE fold change, all genes",LUAD,0.9605263157894737
+CPTAC,"OVE fold change, all genes",LUSC,0.8348623853211009
+CPTAC,"OVE fold change, all genes",OV,0.9504950495049505
+CPTAC,"OVE fold change, all genes",PAAD,0.9565217391304348
+CPTAC,"OVE fold change, all genes",SKCM,0.9936305732484076
+CPTAC,"OVE fold change, all genes",STAD,0.7152317880794702
+CPTAC,"OVE fold change, all genes",UCEC,0.8791666666666667
+GDC external,final method,BRCA,0.9576271186440678
+GDC external,final method,CESC,0.7560975609756098
+GDC external,final method,COAD,0.6206896551724138
+GDC external,final method,DLBC,0.9460869565217391
+GDC external,final method,ESCA,0.4166666666666667
+GDC external,final method,GBM,1.0
+GDC external,final method,LAML,1.0
+GDC external,final method,LUAD,0.9609375
+GDC external,final method,LUSC,0.5
+GDC external,final method,OV,0.8571428571428571
+GDC external,final method,PAAD,0.9180327868852459
+GDC external,final method,READ,0.75
+GDC external,final method,SKCM,1.0
+GDC external,final method,THCA,0.9976635514018691
+GDC external,"DE, against every type",BRCA,0.9661016949152542
+GDC external,"DE, against every type",CESC,0.8617886178861789
+GDC external,"DE, against every type",COAD,0.41379310344827586
+GDC external,"DE, against every type",DLBC,0.9460869565217391
+GDC external,"DE, against every type",ESCA,0.6666666666666666
+GDC external,"DE, against every type",GBM,0.9565217391304348
+GDC external,"DE, against every type",LAML,1.0
+GDC external,"DE, against every type",LUAD,0.9453125
+GDC external,"DE, against every type",LUSC,0.5
+GDC external,"DE, against every type",OV,0.8775510204081632
+GDC external,"DE, against every type",PAAD,0.9016393442622951
+GDC external,"DE, against every type",READ,0.6875
+GDC external,"DE, against every type",SKCM,0.9230769230769231
+GDC external,"DE, against every type",THCA,0.9953271028037384
+GDC external,k-TSP (own search),BRCA,0.9830508474576272
+GDC external,k-TSP (own search),CESC,0.7642276422764228
+GDC external,k-TSP (own search),COAD,0.46551724137931033
+GDC external,k-TSP (own search),DLBC,0.928695652173913
+GDC external,k-TSP (own search),ESCA,0.4583333333333333
+GDC external,k-TSP (own search),GBM,1.0
+GDC external,k-TSP (own search),LAML,1.0
+GDC external,k-TSP (own search),LUAD,0.9375
+GDC external,k-TSP (own search),LUSC,0.1875
+GDC external,k-TSP (own search),OV,0.8163265306122449
+GDC external,k-TSP (own search),PAAD,0.9672131147540983
+GDC external,k-TSP (own search),READ,0.6875
+GDC external,k-TSP (own search),SKCM,0.9615384615384616
+GDC external,k-TSP (own search),THCA,0.9976635514018691
+GDC external,"DE, one-vs-rest",BRCA,0.9745762711864406
+GDC external,"DE, one-vs-rest",CESC,0.7398373983739838
+GDC external,"DE, one-vs-rest",COAD,0.7586206896551724
+GDC external,"DE, one-vs-rest",DLBC,0.92
+GDC external,"DE, one-vs-rest",ESCA,0.2916666666666667
+GDC external,"DE, one-vs-rest",GBM,0.9130434782608695
+GDC external,"DE, one-vs-rest",LAML,1.0
+GDC external,"DE, one-vs-rest",LUAD,0.953125
+GDC external,"DE, one-vs-rest",LUSC,0.4375
+GDC external,"DE, one-vs-rest",OV,0.8979591836734694
+GDC external,"DE, one-vs-rest",PAAD,0.9508196721311475
+GDC external,"DE, one-vs-rest",READ,0.5
+GDC external,"DE, one-vs-rest",SKCM,0.9230769230769231
+GDC external,"DE, one-vs-rest",THCA,1.0
+GDC external,certified single genes,BRCA,0.8983050847457628
+GDC external,certified single genes,CESC,0.6178861788617886
+GDC external,certified single genes,COAD,0.41379310344827586
+GDC external,certified single genes,DLBC,0.9356521739130435
+GDC external,certified single genes,ESCA,0.8333333333333334
+GDC external,certified single genes,GBM,0.9130434782608695
+GDC external,certified single genes,LAML,1.0
+GDC external,certified single genes,LUAD,0.8125
+GDC external,certified single genes,LUSC,0.6875
+GDC external,certified single genes,OV,0.7755102040816326
+GDC external,certified single genes,PAAD,0.6885245901639344
+GDC external,certified single genes,READ,0.8125
+GDC external,certified single genes,SKCM,0.7692307692307693
+GDC external,certified single genes,THCA,0.9953271028037384
+GDC external,up genes only,BRCA,0.9491525423728814
+GDC external,up genes only,CESC,0.7723577235772358
+GDC external,up genes only,COAD,0.3620689655172414
+GDC external,up genes only,DLBC,0.9269565217391305
+GDC external,up genes only,ESCA,0.8333333333333334
+GDC external,up genes only,GBM,0.9130434782608695
+GDC external,up genes only,LAML,1.0
+GDC external,up genes only,LUAD,0.9375
+GDC external,up genes only,LUSC,0.4375
+GDC external,up genes only,OV,0.8367346938775511
+GDC external,up genes only,PAAD,0.8032786885245902
+GDC external,up genes only,READ,0.625
+GDC external,up genes only,SKCM,0.9615384615384616
+GDC external,up genes only,THCA,0.9906542056074766
+GDC external,"minimum AUC, same size",BRCA,0.9745762711864406
+GDC external,"minimum AUC, same size",CESC,0.7886178861788617
+GDC external,"minimum AUC, same size",COAD,0.39655172413793105
+GDC external,"minimum AUC, same size",DLBC,0.9565217391304348
+GDC external,"minimum AUC, same size",ESCA,0.4166666666666667
+GDC external,"minimum AUC, same size",GBM,0.9565217391304348
+GDC external,"minimum AUC, same size",LAML,1.0
+GDC external,"minimum AUC, same size",LUAD,0.9453125
+GDC external,"minimum AUC, same size",LUSC,0.5625
+GDC external,"minimum AUC, same size",OV,0.8571428571428571
+GDC external,"minimum AUC, same size",PAAD,0.9508196721311475
+GDC external,"minimum AUC, same size",READ,0.875
+GDC external,"minimum AUC, same size",SKCM,0.9615384615384616
+GDC external,"minimum AUC, same size",THCA,0.9953271028037384
+GDC external,no certification,BRCA,0.9661016949152542
+GDC external,no certification,CESC,0.7804878048780488
+GDC external,no certification,COAD,0.7241379310344828
+GDC external,no certification,DLBC,0.9373913043478261
+GDC external,no certification,ESCA,0.4166666666666667
+GDC external,no certification,GBM,1.0
+GDC external,no certification,LAML,1.0
+GDC external,no certification,LUAD,0.953125
+GDC external,no certification,LUSC,0.375
+GDC external,no certification,OV,0.8979591836734694
+GDC external,no certification,PAAD,0.9016393442622951
+GDC external,no certification,READ,0.6875
+GDC external,no certification,SKCM,1.0
+GDC external,no certification,THCA,1.0
+GDC external,"our pipeline, others pooled",BRCA,0.9830508474576272
+GDC external,"our pipeline, others pooled",CESC,0.7804878048780488
+GDC external,"our pipeline, others pooled",COAD,0.5862068965517241
+GDC external,"our pipeline, others pooled",DLBC,0.9304347826086956
+GDC external,"our pipeline, others pooled",ESCA,0.625
+GDC external,"our pipeline, others pooled",GBM,0.9130434782608695
+GDC external,"our pipeline, others pooled",LAML,1.0
+GDC external,"our pipeline, others pooled",LUAD,0.953125
+GDC external,"our pipeline, others pooled",LUSC,0.3125
+GDC external,"our pipeline, others pooled",OV,0.8571428571428571
+GDC external,"our pipeline, others pooled",PAAD,0.9508196721311475
+GDC external,"our pipeline, others pooled",READ,0.8125
+GDC external,"our pipeline, others pooled",SKCM,0.9615384615384616
+GDC external,"our pipeline, others pooled",THCA,1.0
+GDC external,"multiclassPairs, one-vs-rest",BRCA,0.9745762711864406
+GDC external,"multiclassPairs, one-vs-rest",CESC,0.6585365853658537
+GDC external,"multiclassPairs, one-vs-rest",COAD,0.6206896551724138
+GDC external,"multiclassPairs, one-vs-rest",DLBC,0.928695652173913
+GDC external,"multiclassPairs, one-vs-rest",ESCA,0.5833333333333334
+GDC external,"multiclassPairs, one-vs-rest",GBM,0.9565217391304348
+GDC external,"multiclassPairs, one-vs-rest",LAML,1.0
+GDC external,"multiclassPairs, one-vs-rest",LUAD,0.9609375
+GDC external,"multiclassPairs, one-vs-rest",LUSC,0.375
+GDC external,"multiclassPairs, one-vs-rest",OV,0.7551020408163265
+GDC external,"multiclassPairs, one-vs-rest",PAAD,0.9508196721311475
+GDC external,"multiclassPairs, one-vs-rest",READ,0.5
+GDC external,"multiclassPairs, one-vs-rest",SKCM,0.9230769230769231
+GDC external,"multiclassPairs, one-vs-rest",THCA,1.0
+GDC external,"multiclassPairs, one-vs-one",BRCA,0.9661016949152542
+GDC external,"multiclassPairs, one-vs-one",CESC,0.7073170731707317
+GDC external,"multiclassPairs, one-vs-one",COAD,0.6551724137931034
+GDC external,"multiclassPairs, one-vs-one",DLBC,0.9304347826086956
+GDC external,"multiclassPairs, one-vs-one",ESCA,0.2916666666666667
+GDC external,"multiclassPairs, one-vs-one",GBM,0.9565217391304348
+GDC external,"multiclassPairs, one-vs-one",LAML,1.0
+GDC external,"multiclassPairs, one-vs-one",LUAD,0.9296875
+GDC external,"multiclassPairs, one-vs-one",LUSC,0.4375
+GDC external,"multiclassPairs, one-vs-one",OV,0.673469387755102
+GDC external,"multiclassPairs, one-vs-one",PAAD,0.9672131147540983
+GDC external,"multiclassPairs, one-vs-one",READ,0.375
+GDC external,"multiclassPairs, one-vs-one",SKCM,0.9230769230769231
+GDC external,"multiclassPairs, one-vs-one",THCA,1.0
+GDC external,LASSO stability selection,BRCA,0.923728813559322
+GDC external,LASSO stability selection,CESC,0.6991869918699187
+GDC external,LASSO stability selection,COAD,0.6896551724137931
+GDC external,LASSO stability selection,DLBC,0.9113043478260869
+GDC external,LASSO stability selection,ESCA,0.5416666666666666
+GDC external,LASSO stability selection,GBM,0.9565217391304348
+GDC external,LASSO stability selection,LAML,0.9970845481049563
+GDC external,LASSO stability selection,LUAD,0.9375
+GDC external,LASSO stability selection,LUSC,0.3125
+GDC external,LASSO stability selection,OV,0.8367346938775511
+GDC external,LASSO stability selection,PAAD,0.9016393442622951
+GDC external,LASSO stability selection,READ,0.375
+GDC external,LASSO stability selection,SKCM,0.9230769230769231
+GDC external,LASSO stability selection,THCA,0.9953271028037384
+GDC external,Boruta,BRCA,0.9491525423728814
+GDC external,Boruta,CESC,0.6260162601626016
+GDC external,Boruta,COAD,0.6379310344827587
+GDC external,Boruta,DLBC,0.9356521739130435
+GDC external,Boruta,ESCA,0.5833333333333334
+GDC external,Boruta,GBM,0.8695652173913043
+GDC external,Boruta,LAML,0.9941690962099126
+GDC external,Boruta,LUAD,0.9296875
+GDC external,Boruta,LUSC,0.5
+GDC external,Boruta,OV,0.8571428571428571
+GDC external,Boruta,PAAD,0.9344262295081968
+GDC external,Boruta,READ,0.6875
+GDC external,Boruta,SKCM,0.9230769230769231
+GDC external,Boruta,THCA,0.9953271028037384
+GDC external,OVESEG-test,BRCA,0.9576271186440678
+GDC external,OVESEG-test,CESC,0.6504065040650406
+GDC external,OVESEG-test,COAD,0.8103448275862069
+GDC external,OVESEG-test,DLBC,0.92
+GDC external,OVESEG-test,ESCA,0.5833333333333334
+GDC external,OVESEG-test,GBM,0.8260869565217391
+GDC external,OVESEG-test,LAML,0.9941690962099126
+GDC external,OVESEG-test,LUAD,0.9296875
+GDC external,OVESEG-test,LUSC,0.5
+GDC external,OVESEG-test,OV,0.8571428571428571
+GDC external,OVESEG-test,PAAD,0.9344262295081968
+GDC external,OVESEG-test,READ,0.1875
+GDC external,OVESEG-test,SKCM,0.8846153846153846
+GDC external,OVESEG-test,THCA,0.9953271028037384
+GDC external,OVE fold change,BRCA,0.9491525423728814
+GDC external,OVE fold change,CESC,0.6829268292682927
+GDC external,OVE fold change,COAD,0.7931034482758621
+GDC external,OVE fold change,DLBC,0.9217391304347826
+GDC external,OVE fold change,ESCA,0.75
+GDC external,OVE fold change,GBM,0.8695652173913043
+GDC external,OVE fold change,LAML,0.9970845481049563
+GDC external,OVE fold change,LUAD,0.921875
+GDC external,OVE fold change,LUSC,0.4375
+GDC external,OVE fold change,OV,0.8367346938775511
+GDC external,OVE fold change,PAAD,0.9344262295081968
+GDC external,OVE fold change,READ,0.3125
+GDC external,OVE fold change,SKCM,0.9230769230769231
+GDC external,OVE fold change,THCA,0.9883177570093458
+GDC external,"OVESEG-test, all genes",BRCA,0.8050847457627118
+GDC external,"OVESEG-test, all genes",CESC,0.7073170731707317
+GDC external,"OVESEG-test, all genes",COAD,0.4827586206896552
+GDC external,"OVESEG-test, all genes",DLBC,0.9165217391304348
+GDC external,"OVESEG-test, all genes",ESCA,0.75
+GDC external,"OVESEG-test, all genes",GBM,0.9130434782608695
+GDC external,"OVESEG-test, all genes",LAML,1.0
+GDC external,"OVESEG-test, all genes",LUAD,0.8984375
+GDC external,"OVESEG-test, all genes",LUSC,0.0
+GDC external,"OVESEG-test, all genes",OV,0.8163265306122449
+GDC external,"OVESEG-test, all genes",PAAD,0.7540983606557377
+GDC external,"OVESEG-test, all genes",READ,0.75
+GDC external,"OVESEG-test, all genes",SKCM,0.8461538461538461
+GDC external,"OVESEG-test, all genes",THCA,0.9929906542056075
+GDC external,"OVE fold change, all genes",BRCA,0.9661016949152542
+GDC external,"OVE fold change, all genes",CESC,0.8536585365853658
+GDC external,"OVE fold change, all genes",COAD,0.6896551724137931
+GDC external,"OVE fold change, all genes",DLBC,0.9443478260869566
+GDC external,"OVE fold change, all genes",ESCA,0.6666666666666666
+GDC external,"OVE fold change, all genes",GBM,1.0
+GDC external,"OVE fold change, all genes",LAML,1.0
+GDC external,"OVE fold change, all genes",LUAD,0.9609375
+GDC external,"OVE fold change, all genes",LUSC,0.5
+GDC external,"OVE fold change, all genes",OV,0.8571428571428571
+GDC external,"OVE fold change, all genes",PAAD,0.8688524590163934
+GDC external,"OVE fold change, all genes",READ,0.625
+GDC external,"OVE fold change, all genes",SKCM,0.9230769230769231
+GDC external,"OVE fold change, all genes",THCA,0.9953271028037384
+TCGA test,final method,ACC,1.0
+TCGA test,final method,BLCA,0.8888888888888888
+TCGA test,final method,BRCA,0.9863013698630136
+TCGA test,final method,CESC,0.9836065573770492
+TCGA test,final method,CHOL,0.7142857142857143
+TCGA test,final method,COAD,0.782608695652174
+TCGA test,final method,DLBC,1.0
+TCGA test,final method,ESCA,0.8108108108108109
+TCGA test,final method,GBM,0.9285714285714286
+TCGA test,final method,HNSC,0.9134615384615384
+TCGA test,final method,KICH,0.8461538461538461
+TCGA test,final method,KIRC,0.9150943396226415
+TCGA test,final method,KIRP,0.8793103448275862
+TCGA test,final method,LAML,1.0
+TCGA test,final method,LGG,0.9320388349514563
+TCGA test,final method,LIHC,0.972972972972973
+TCGA test,final method,LUAD,0.9326923076923077
+TCGA test,final method,LUSC,0.94
+TCGA test,final method,MESO,1.0
+TCGA test,final method,OV,0.9647058823529412
+TCGA test,final method,PAAD,1.0
+TCGA test,final method,PCPG,1.0
+TCGA test,final method,PRAD,1.0
+TCGA test,final method,READ,0.8181818181818182
+TCGA test,final method,SARC,0.8846153846153846
+TCGA test,final method,SKCM,0.9574468085106383
+TCGA test,final method,STAD,0.9024390243902439
+TCGA test,final method,TGCT,1.0
+TCGA test,final method,THCA,1.0
+TCGA test,final method,THYM,1.0
+TCGA test,final method,UCEC,0.9724770642201835
+TCGA test,final method,UCS,0.8181818181818182
+TCGA test,final method,UVM,1.0
+TCGA test,"DE, against every type",ACC,1.0
+TCGA test,"DE, against every type",BLCA,0.9012345679012346
+TCGA test,"DE, against every type",BRCA,0.9771689497716894
+TCGA test,"DE, against every type",CESC,0.9836065573770492
+TCGA test,"DE, against every type",CHOL,0.7142857142857143
+TCGA test,"DE, against every type",COAD,0.782608695652174
+TCGA test,"DE, against every type",DLBC,0.9
+TCGA test,"DE, against every type",ESCA,0.8108108108108109
+TCGA test,"DE, against every type",GBM,0.9464285714285714
+TCGA test,"DE, against every type",HNSC,0.9038461538461539
+TCGA test,"DE, against every type",KICH,0.8461538461538461
+TCGA test,"DE, against every type",KIRC,0.9245283018867925
+TCGA test,"DE, against every type",KIRP,0.9310344827586207
+TCGA test,"DE, against every type",LAML,1.0
+TCGA test,"DE, against every type",LGG,0.912621359223301
+TCGA test,"DE, against every type",LIHC,0.9459459459459459
+TCGA test,"DE, against every type",LUAD,0.9326923076923077
+TCGA test,"DE, against every type",LUSC,0.87
+TCGA test,"DE, against every type",MESO,1.0
+TCGA test,"DE, against every type",OV,0.9764705882352941
+TCGA test,"DE, against every type",PAAD,0.9142857142857143
+TCGA test,"DE, against every type",PCPG,1.0
+TCGA test,"DE, against every type",PRAD,1.0
+TCGA test,"DE, against every type",READ,0.5151515151515151
+TCGA test,"DE, against every type",SARC,0.9230769230769231
+TCGA test,"DE, against every type",SKCM,0.9468085106382979
+TCGA test,"DE, against every type",STAD,0.8902439024390244
+TCGA test,"DE, against every type",TGCT,1.0
+TCGA test,"DE, against every type",THCA,0.9801980198019802
+TCGA test,"DE, against every type",THYM,1.0
+TCGA test,"DE, against every type",UCEC,0.9174311926605505
+TCGA test,"DE, against every type",UCS,0.8181818181818182
+TCGA test,"DE, against every type",UVM,1.0
+TCGA test,k-TSP (own search),ACC,1.0
+TCGA test,k-TSP (own search),BLCA,0.9012345679012346
+TCGA test,k-TSP (own search),BRCA,0.9863013698630136
+TCGA test,k-TSP (own search),CESC,0.9836065573770492
+TCGA test,k-TSP (own search),CHOL,0.7142857142857143
+TCGA test,k-TSP (own search),COAD,0.8369565217391305
+TCGA test,k-TSP (own search),DLBC,1.0
+TCGA test,k-TSP (own search),ESCA,0.7837837837837838
+TCGA test,k-TSP (own search),GBM,0.9642857142857143
+TCGA test,k-TSP (own search),HNSC,0.9711538461538461
+TCGA test,k-TSP (own search),KICH,0.8461538461538461
+TCGA test,k-TSP (own search),KIRC,0.9245283018867925
+TCGA test,k-TSP (own search),KIRP,0.896551724137931
+TCGA test,k-TSP (own search),LAML,1.0
+TCGA test,k-TSP (own search),LGG,0.9223300970873787
+TCGA test,k-TSP (own search),LIHC,0.9594594594594594
+TCGA test,k-TSP (own search),LUAD,0.9519230769230769
+TCGA test,k-TSP (own search),LUSC,0.93
+TCGA test,k-TSP (own search),MESO,1.0
+TCGA test,k-TSP (own search),OV,0.9764705882352941
+TCGA test,k-TSP (own search),PAAD,1.0
+TCGA test,k-TSP (own search),PCPG,1.0
+TCGA test,k-TSP (own search),PRAD,1.0
+TCGA test,k-TSP (own search),READ,0.6666666666666666
+TCGA test,k-TSP (own search),SARC,0.9230769230769231
+TCGA test,k-TSP (own search),SKCM,0.9680851063829787
+TCGA test,k-TSP (own search),STAD,0.9390243902439024
+TCGA test,k-TSP (own search),TGCT,1.0
+TCGA test,k-TSP (own search),THCA,1.0
+TCGA test,k-TSP (own search),THYM,1.0
+TCGA test,k-TSP (own search),UCEC,0.963302752293578
+TCGA test,k-TSP (own search),UCS,0.9090909090909091
+TCGA test,k-TSP (own search),UVM,1.0
+TCGA test,"DE, one-vs-rest",ACC,1.0
+TCGA test,"DE, one-vs-rest",BLCA,0.8765432098765432
+TCGA test,"DE, one-vs-rest",BRCA,0.9863013698630136
+TCGA test,"DE, one-vs-rest",CESC,0.9508196721311475
+TCGA test,"DE, one-vs-rest",CHOL,0.7142857142857143
+TCGA test,"DE, one-vs-rest",COAD,0.7717391304347826
+TCGA test,"DE, one-vs-rest",DLBC,1.0
+TCGA test,"DE, one-vs-rest",ESCA,0.8108108108108109
+TCGA test,"DE, one-vs-rest",GBM,0.9285714285714286
+TCGA test,"DE, one-vs-rest",HNSC,0.9134615384615384
+TCGA test,"DE, one-vs-rest",KICH,0.7692307692307693
+TCGA test,"DE, one-vs-rest",KIRC,0.9339622641509434
+TCGA test,"DE, one-vs-rest",KIRP,0.896551724137931
+TCGA test,"DE, one-vs-rest",LAML,1.0
+TCGA test,"DE, one-vs-rest",LGG,0.883495145631068
+TCGA test,"DE, one-vs-rest",LIHC,0.9459459459459459
+TCGA test,"DE, one-vs-rest",LUAD,0.9519230769230769
+TCGA test,"DE, one-vs-rest",LUSC,0.93
+TCGA test,"DE, one-vs-rest",MESO,1.0
+TCGA test,"DE, one-vs-rest",OV,0.9647058823529412
+TCGA test,"DE, one-vs-rest",PAAD,1.0
+TCGA test,"DE, one-vs-rest",PCPG,1.0
+TCGA test,"DE, one-vs-rest",PRAD,1.0
+TCGA test,"DE, one-vs-rest",READ,0.5757575757575758
+TCGA test,"DE, one-vs-rest",SARC,0.9230769230769231
+TCGA test,"DE, one-vs-rest",SKCM,0.9574468085106383
+TCGA test,"DE, one-vs-rest",STAD,0.9390243902439024
+TCGA test,"DE, one-vs-rest",TGCT,1.0
+TCGA test,"DE, one-vs-rest",THCA,1.0
+TCGA test,"DE, one-vs-rest",THYM,1.0
+TCGA test,"DE, one-vs-rest",UCEC,0.9174311926605505
+TCGA test,"DE, one-vs-rest",UCS,0.8181818181818182
+TCGA test,"DE, one-vs-rest",UVM,1.0
+TCGA test,certified single genes,ACC,1.0
+TCGA test,certified single genes,BLCA,0.7654320987654321
+TCGA test,certified single genes,BRCA,0.9634703196347032
+TCGA test,certified single genes,CESC,0.8360655737704918
+TCGA test,certified single genes,CHOL,0.7142857142857143
+TCGA test,certified single genes,COAD,0.6521739130434783
+TCGA test,certified single genes,DLBC,1.0
+TCGA test,certified single genes,ESCA,0.6486486486486487
+TCGA test,certified single genes,GBM,0.875
+TCGA test,certified single genes,HNSC,0.8942307692307693
+TCGA test,certified single genes,KICH,0.8461538461538461
+TCGA test,certified single genes,KIRC,0.8867924528301887
+TCGA test,certified single genes,KIRP,0.8793103448275862
+TCGA test,certified single genes,LAML,1.0
+TCGA test,certified single genes,LGG,0.8543689320388349
+TCGA test,certified single genes,LIHC,0.9594594594594594
+TCGA test,certified single genes,LUAD,0.9134615384615384
+TCGA test,certified single genes,LUSC,0.78
+TCGA test,certified single genes,MESO,0.9411764705882353
+TCGA test,certified single genes,OV,0.9411764705882353
+TCGA test,certified single genes,PAAD,0.9142857142857143
+TCGA test,certified single genes,PCPG,1.0
+TCGA test,certified single genes,PRAD,1.0
+TCGA test,certified single genes,READ,0.6666666666666666
+TCGA test,certified single genes,SARC,0.8461538461538461
+TCGA test,certified single genes,SKCM,0.8936170212765957
+TCGA test,certified single genes,STAD,0.9024390243902439
+TCGA test,certified single genes,TGCT,1.0
+TCGA test,certified single genes,THCA,0.9900990099009901
+TCGA test,certified single genes,THYM,1.0
+TCGA test,certified single genes,UCEC,0.7889908256880734
+TCGA test,certified single genes,UCS,0.7272727272727273
+TCGA test,certified single genes,UVM,1.0
+TCGA test,up genes only,ACC,1.0
+TCGA test,up genes only,BLCA,0.8765432098765432
+TCGA test,up genes only,BRCA,0.9817351598173516
+TCGA test,up genes only,CESC,0.9836065573770492
+TCGA test,up genes only,CHOL,0.7142857142857143
+TCGA test,up genes only,COAD,0.7934782608695652
+TCGA test,up genes only,DLBC,1.0
+TCGA test,up genes only,ESCA,0.8108108108108109
+TCGA test,up genes only,GBM,0.9821428571428571
+TCGA test,up genes only,HNSC,0.9326923076923077
+TCGA test,up genes only,KICH,0.8461538461538461
+TCGA test,up genes only,KIRC,0.8962264150943396
+TCGA test,up genes only,KIRP,0.9137931034482759
+TCGA test,up genes only,LAML,1.0
+TCGA test,up genes only,LGG,0.9320388349514563
+TCGA test,up genes only,LIHC,0.9594594594594594
+TCGA test,up genes only,LUAD,0.9326923076923077
+TCGA test,up genes only,LUSC,0.92
+TCGA test,up genes only,MESO,1.0
+TCGA test,up genes only,OV,0.9764705882352941
+TCGA test,up genes only,PAAD,1.0
+TCGA test,up genes only,PCPG,1.0
+TCGA test,up genes only,PRAD,1.0
+TCGA test,up genes only,READ,0.5757575757575758
+TCGA test,up genes only,SARC,0.9423076923076923
+TCGA test,up genes only,SKCM,0.9574468085106383
+TCGA test,up genes only,STAD,0.8902439024390244
+TCGA test,up genes only,TGCT,1.0
+TCGA test,up genes only,THCA,0.9900990099009901
+TCGA test,up genes only,THYM,1.0
+TCGA test,up genes only,UCEC,0.926605504587156
+TCGA test,up genes only,UCS,0.8181818181818182
+TCGA test,up genes only,UVM,1.0
+TCGA test,"minimum AUC, same size",ACC,1.0
+TCGA test,"minimum AUC, same size",BLCA,0.8765432098765432
+TCGA test,"minimum AUC, same size",BRCA,0.9863013698630136
+TCGA test,"minimum AUC, same size",CESC,1.0
+TCGA test,"minimum AUC, same size",CHOL,0.7142857142857143
+TCGA test,"minimum AUC, same size",COAD,0.7717391304347826
+TCGA test,"minimum AUC, same size",DLBC,1.0
+TCGA test,"minimum AUC, same size",ESCA,0.8108108108108109
+TCGA test,"minimum AUC, same size",GBM,0.9464285714285714
+TCGA test,"minimum AUC, same size",HNSC,0.9423076923076923
+TCGA test,"minimum AUC, same size",KICH,0.8461538461538461
+TCGA test,"minimum AUC, same size",KIRC,0.9245283018867925
+TCGA test,"minimum AUC, same size",KIRP,0.9137931034482759
+TCGA test,"minimum AUC, same size",LAML,1.0
+TCGA test,"minimum AUC, same size",LGG,0.9029126213592233
+TCGA test,"minimum AUC, same size",LIHC,0.972972972972973
+TCGA test,"minimum AUC, same size",LUAD,0.9326923076923077
+TCGA test,"minimum AUC, same size",LUSC,0.95
+TCGA test,"minimum AUC, same size",MESO,1.0
+TCGA test,"minimum AUC, same size",OV,0.9647058823529412
+TCGA test,"minimum AUC, same size",PAAD,0.9714285714285714
+TCGA test,"minimum AUC, same size",PCPG,1.0
+TCGA test,"minimum AUC, same size",PRAD,1.0
+TCGA test,"minimum AUC, same size",READ,0.7878787878787878
+TCGA test,"minimum AUC, same size",SARC,0.9038461538461539
+TCGA test,"minimum AUC, same size",SKCM,0.9574468085106383
+TCGA test,"minimum AUC, same size",STAD,0.9024390243902439
+TCGA test,"minimum AUC, same size",TGCT,1.0
+TCGA test,"minimum AUC, same size",THCA,0.9900990099009901
+TCGA test,"minimum AUC, same size",THYM,1.0
+TCGA test,"minimum AUC, same size",UCEC,0.9357798165137615
+TCGA test,"minimum AUC, same size",UCS,0.7272727272727273
+TCGA test,"minimum AUC, same size",UVM,1.0
+TCGA test,no certification,ACC,1.0
+TCGA test,no certification,BLCA,0.9012345679012346
+TCGA test,no certification,BRCA,0.9863013698630136
+TCGA test,no certification,CESC,0.9836065573770492
+TCGA test,no certification,CHOL,0.7142857142857143
+TCGA test,no certification,COAD,0.8369565217391305
+TCGA test,no certification,DLBC,1.0
+TCGA test,no certification,ESCA,0.8648648648648649
+TCGA test,no certification,GBM,0.9464285714285714
+TCGA test,no certification,HNSC,0.9326923076923077
+TCGA test,no certification,KICH,0.8461538461538461
+TCGA test,no certification,KIRC,0.9245283018867925
+TCGA test,no certification,KIRP,0.896551724137931
+TCGA test,no certification,LAML,1.0
+TCGA test,no certification,LGG,0.9320388349514563
+TCGA test,no certification,LIHC,0.9594594594594594
+TCGA test,no certification,LUAD,0.9423076923076923
+TCGA test,no certification,LUSC,0.92
+TCGA test,no certification,MESO,1.0
+TCGA test,no certification,OV,0.9764705882352941
+TCGA test,no certification,PAAD,1.0
+TCGA test,no certification,PCPG,1.0
+TCGA test,no certification,PRAD,1.0
+TCGA test,no certification,READ,0.6666666666666666
+TCGA test,no certification,SARC,0.9230769230769231
+TCGA test,no certification,SKCM,0.9574468085106383
+TCGA test,no certification,STAD,0.926829268292683
+TCGA test,no certification,TGCT,1.0
+TCGA test,no certification,THCA,1.0
+TCGA test,no certification,THYM,1.0
+TCGA test,no certification,UCEC,0.9908256880733946
+TCGA test,no certification,UCS,0.8181818181818182
+TCGA test,no certification,UVM,1.0
+TCGA test,"our pipeline, others pooled",ACC,1.0
+TCGA test,"our pipeline, others pooled",BLCA,0.9259259259259259
+TCGA test,"our pipeline, others pooled",BRCA,0.9863013698630136
+TCGA test,"our pipeline, others pooled",CESC,0.9836065573770492
+TCGA test,"our pipeline, others pooled",CHOL,0.7142857142857143
+TCGA test,"our pipeline, others pooled",COAD,0.8260869565217391
+TCGA test,"our pipeline, others pooled",DLBC,1.0
+TCGA test,"our pipeline, others pooled",ESCA,0.8648648648648649
+TCGA test,"our pipeline, others pooled",GBM,0.9642857142857143
+TCGA test,"our pipeline, others pooled",HNSC,0.9615384615384616
+TCGA test,"our pipeline, others pooled",KICH,0.8461538461538461
+TCGA test,"our pipeline, others pooled",KIRC,0.9339622641509434
+TCGA test,"our pipeline, others pooled",KIRP,0.896551724137931
+TCGA test,"our pipeline, others pooled",LAML,1.0
+TCGA test,"our pipeline, others pooled",LGG,0.9320388349514563
+TCGA test,"our pipeline, others pooled",LIHC,0.9459459459459459
+TCGA test,"our pipeline, others pooled",LUAD,0.9423076923076923
+TCGA test,"our pipeline, others pooled",LUSC,0.9
+TCGA test,"our pipeline, others pooled",MESO,1.0
+TCGA test,"our pipeline, others pooled",OV,0.9764705882352941
+TCGA test,"our pipeline, others pooled",PAAD,0.9714285714285714
+TCGA test,"our pipeline, others pooled",PCPG,1.0
+TCGA test,"our pipeline, others pooled",PRAD,1.0
+TCGA test,"our pipeline, others pooled",READ,0.45454545454545453
+TCGA test,"our pipeline, others pooled",SARC,0.9423076923076923
+TCGA test,"our pipeline, others pooled",SKCM,0.9574468085106383
+TCGA test,"our pipeline, others pooled",STAD,0.9390243902439024
+TCGA test,"our pipeline, others pooled",TGCT,1.0
+TCGA test,"our pipeline, others pooled",THCA,1.0
+TCGA test,"our pipeline, others pooled",THYM,1.0
+TCGA test,"our pipeline, others pooled",UCEC,0.9724770642201835
+TCGA test,"our pipeline, others pooled",UCS,0.7272727272727273
+TCGA test,"our pipeline, others pooled",UVM,1.0
+TCGA test,"multiclassPairs, one-vs-rest",ACC,1.0
+TCGA test,"multiclassPairs, one-vs-rest",BLCA,0.8765432098765432
+TCGA test,"multiclassPairs, one-vs-rest",BRCA,0.9817351598173516
+TCGA test,"multiclassPairs, one-vs-rest",CESC,0.8524590163934426
+TCGA test,"multiclassPairs, one-vs-rest",CHOL,0.7142857142857143
+TCGA test,"multiclassPairs, one-vs-rest",COAD,0.8260869565217391
+TCGA test,"multiclassPairs, one-vs-rest",DLBC,1.0
+TCGA test,"multiclassPairs, one-vs-rest",ESCA,0.7837837837837838
+TCGA test,"multiclassPairs, one-vs-rest",GBM,0.9285714285714286
+TCGA test,"multiclassPairs, one-vs-rest",HNSC,0.9326923076923077
+TCGA test,"multiclassPairs, one-vs-rest",KICH,0.8461538461538461
+TCGA test,"multiclassPairs, one-vs-rest",KIRC,0.9339622641509434
+TCGA test,"multiclassPairs, one-vs-rest",KIRP,0.9137931034482759
+TCGA test,"multiclassPairs, one-vs-rest",LAML,1.0
+TCGA test,"multiclassPairs, one-vs-rest",LGG,0.9029126213592233
+TCGA test,"multiclassPairs, one-vs-rest",LIHC,0.9594594594594594
+TCGA test,"multiclassPairs, one-vs-rest",LUAD,0.9423076923076923
+TCGA test,"multiclassPairs, one-vs-rest",LUSC,0.91
+TCGA test,"multiclassPairs, one-vs-rest",MESO,1.0
+TCGA test,"multiclassPairs, one-vs-rest",OV,0.9529411764705882
+TCGA test,"multiclassPairs, one-vs-rest",PAAD,0.9714285714285714
+TCGA test,"multiclassPairs, one-vs-rest",PCPG,1.0
+TCGA test,"multiclassPairs, one-vs-rest",PRAD,1.0
+TCGA test,"multiclassPairs, one-vs-rest",READ,0.6666666666666666
+TCGA test,"multiclassPairs, one-vs-rest",SARC,0.9230769230769231
+TCGA test,"multiclassPairs, one-vs-rest",SKCM,0.9574468085106383
+TCGA test,"multiclassPairs, one-vs-rest",STAD,0.926829268292683
+TCGA test,"multiclassPairs, one-vs-rest",TGCT,1.0
+TCGA test,"multiclassPairs, one-vs-rest",THCA,0.9900990099009901
+TCGA test,"multiclassPairs, one-vs-rest",THYM,1.0
+TCGA test,"multiclassPairs, one-vs-rest",UCEC,0.926605504587156
+TCGA test,"multiclassPairs, one-vs-rest",UCS,0.5454545454545454
+TCGA test,"multiclassPairs, one-vs-rest",UVM,1.0
+TCGA test,"multiclassPairs, one-vs-one",ACC,1.0
+TCGA test,"multiclassPairs, one-vs-one",BLCA,0.9259259259259259
+TCGA test,"multiclassPairs, one-vs-one",BRCA,0.9771689497716894
+TCGA test,"multiclassPairs, one-vs-one",CESC,0.9016393442622951
+TCGA test,"multiclassPairs, one-vs-one",CHOL,0.7142857142857143
+TCGA test,"multiclassPairs, one-vs-one",COAD,0.6630434782608695
+TCGA test,"multiclassPairs, one-vs-one",DLBC,1.0
+TCGA test,"multiclassPairs, one-vs-one",ESCA,0.7837837837837838
+TCGA test,"multiclassPairs, one-vs-one",GBM,0.9464285714285714
+TCGA test,"multiclassPairs, one-vs-one",HNSC,0.9423076923076923
+TCGA test,"multiclassPairs, one-vs-one",KICH,0.8461538461538461
+TCGA test,"multiclassPairs, one-vs-one",KIRC,0.9056603773584906
+TCGA test,"multiclassPairs, one-vs-one",KIRP,0.9137931034482759
+TCGA test,"multiclassPairs, one-vs-one",LAML,1.0
+TCGA test,"multiclassPairs, one-vs-one",LGG,0.9320388349514563
+TCGA test,"multiclassPairs, one-vs-one",LIHC,0.972972972972973
+TCGA test,"multiclassPairs, one-vs-one",LUAD,0.9326923076923077
+TCGA test,"multiclassPairs, one-vs-one",LUSC,0.88
+TCGA test,"multiclassPairs, one-vs-one",MESO,1.0
+TCGA test,"multiclassPairs, one-vs-one",OV,0.9764705882352941
+TCGA test,"multiclassPairs, one-vs-one",PAAD,0.9714285714285714
+TCGA test,"multiclassPairs, one-vs-one",PCPG,1.0
+TCGA test,"multiclassPairs, one-vs-one",PRAD,1.0
+TCGA test,"multiclassPairs, one-vs-one",READ,0.6666666666666666
+TCGA test,"multiclassPairs, one-vs-one",SARC,0.9615384615384616
+TCGA test,"multiclassPairs, one-vs-one",SKCM,0.9574468085106383
+TCGA test,"multiclassPairs, one-vs-one",STAD,0.9512195121951219
+TCGA test,"multiclassPairs, one-vs-one",TGCT,1.0
+TCGA test,"multiclassPairs, one-vs-one",THCA,1.0
+TCGA test,"multiclassPairs, one-vs-one",THYM,1.0
+TCGA test,"multiclassPairs, one-vs-one",UCEC,0.9724770642201835
+TCGA test,"multiclassPairs, one-vs-one",UCS,0.7272727272727273
+TCGA test,"multiclassPairs, one-vs-one",UVM,1.0
+TCGA test,LASSO stability selection,ACC,1.0
+TCGA test,LASSO stability selection,BLCA,0.9135802469135802
+TCGA test,LASSO stability selection,BRCA,0.9863013698630136
+TCGA test,LASSO stability selection,CESC,0.9672131147540983
+TCGA test,LASSO stability selection,CHOL,0.7142857142857143
+TCGA test,LASSO stability selection,COAD,0.7717391304347826
+TCGA test,LASSO stability selection,DLBC,1.0
+TCGA test,LASSO stability selection,ESCA,0.7567567567567568
+TCGA test,LASSO stability selection,GBM,0.9642857142857143
+TCGA test,LASSO stability selection,HNSC,0.9519230769230769
+TCGA test,LASSO stability selection,KICH,0.8461538461538461
+TCGA test,LASSO stability selection,KIRC,0.9245283018867925
+TCGA test,LASSO stability selection,KIRP,0.9137931034482759
+TCGA test,LASSO stability selection,LAML,1.0
+TCGA test,LASSO stability selection,LGG,0.9223300970873787
+TCGA test,LASSO stability selection,LIHC,0.972972972972973
+TCGA test,LASSO stability selection,LUAD,0.9423076923076923
+TCGA test,LASSO stability selection,LUSC,0.92
+TCGA test,LASSO stability selection,MESO,1.0
+TCGA test,LASSO stability selection,OV,0.9647058823529412
+TCGA test,LASSO stability selection,PAAD,0.9428571428571428
+TCGA test,LASSO stability selection,PCPG,1.0
+TCGA test,LASSO stability selection,PRAD,1.0
+TCGA test,LASSO stability selection,READ,0.6666666666666666
+TCGA test,LASSO stability selection,SARC,0.9423076923076923
+TCGA test,LASSO stability selection,SKCM,0.9574468085106383
+TCGA test,LASSO stability selection,STAD,0.9146341463414634
+TCGA test,LASSO stability selection,TGCT,1.0
+TCGA test,LASSO stability selection,THCA,0.9900990099009901
+TCGA test,LASSO stability selection,THYM,1.0
+TCGA test,LASSO stability selection,UCEC,0.963302752293578
+TCGA test,LASSO stability selection,UCS,0.7272727272727273
+TCGA test,LASSO stability selection,UVM,1.0
+TCGA test,Boruta,ACC,1.0
+TCGA test,Boruta,BLCA,0.8888888888888888
+TCGA test,Boruta,BRCA,0.9817351598173516
+TCGA test,Boruta,CESC,0.9016393442622951
+TCGA test,Boruta,CHOL,0.7142857142857143
+TCGA test,Boruta,COAD,0.782608695652174
+TCGA test,Boruta,DLBC,1.0
+TCGA test,Boruta,ESCA,0.7837837837837838
+TCGA test,Boruta,GBM,0.9464285714285714
+TCGA test,Boruta,HNSC,0.9423076923076923
+TCGA test,Boruta,KICH,0.8461538461538461
+TCGA test,Boruta,KIRC,0.9056603773584906
+TCGA test,Boruta,KIRP,0.9482758620689655
+TCGA test,Boruta,LAML,1.0
+TCGA test,Boruta,LGG,0.9029126213592233
+TCGA test,Boruta,LIHC,0.9594594594594594
+TCGA test,Boruta,LUAD,0.9423076923076923
+TCGA test,Boruta,LUSC,0.88
+TCGA test,Boruta,MESO,1.0
+TCGA test,Boruta,OV,0.9529411764705882
+TCGA test,Boruta,PAAD,0.9428571428571428
+TCGA test,Boruta,PCPG,1.0
+TCGA test,Boruta,PRAD,1.0
+TCGA test,Boruta,READ,0.6666666666666666
+TCGA test,Boruta,SARC,0.9038461538461539
+TCGA test,Boruta,SKCM,0.9574468085106383
+TCGA test,Boruta,STAD,0.8902439024390244
+TCGA test,Boruta,TGCT,1.0
+TCGA test,Boruta,THCA,0.9900990099009901
+TCGA test,Boruta,THYM,1.0
+TCGA test,Boruta,UCEC,0.944954128440367
+TCGA test,Boruta,UCS,0.7272727272727273
+TCGA test,Boruta,UVM,1.0
+TCGA test,OVESEG-test,ACC,1.0
+TCGA test,OVESEG-test,BLCA,0.8148148148148148
+TCGA test,OVESEG-test,BRCA,0.9817351598173516
+TCGA test,OVESEG-test,CESC,0.9180327868852459
+TCGA test,OVESEG-test,CHOL,0.7142857142857143
+TCGA test,OVESEG-test,COAD,0.7608695652173914
+TCGA test,OVESEG-test,DLBC,1.0
+TCGA test,OVESEG-test,ESCA,0.8378378378378378
+TCGA test,OVESEG-test,GBM,0.8928571428571429
+TCGA test,OVESEG-test,HNSC,0.9326923076923077
+TCGA test,OVESEG-test,KICH,0.8461538461538461
+TCGA test,OVESEG-test,KIRC,0.8962264150943396
+TCGA test,OVESEG-test,KIRP,0.896551724137931
+TCGA test,OVESEG-test,LAML,1.0
+TCGA test,OVESEG-test,LGG,0.9029126213592233
+TCGA test,OVESEG-test,LIHC,0.9459459459459459
+TCGA test,OVESEG-test,LUAD,0.9423076923076923
+TCGA test,OVESEG-test,LUSC,0.9
+TCGA test,OVESEG-test,MESO,1.0
+TCGA test,OVESEG-test,OV,0.9647058823529412
+TCGA test,OVESEG-test,PAAD,0.9428571428571428
+TCGA test,OVESEG-test,PCPG,1.0
+TCGA test,OVESEG-test,PRAD,1.0
+TCGA test,OVESEG-test,READ,0.6060606060606061
+TCGA test,OVESEG-test,SARC,0.9423076923076923
+TCGA test,OVESEG-test,SKCM,0.9574468085106383
+TCGA test,OVESEG-test,STAD,0.8902439024390244
+TCGA test,OVESEG-test,TGCT,1.0
+TCGA test,OVESEG-test,THCA,0.9801980198019802
+TCGA test,OVESEG-test,THYM,1.0
+TCGA test,OVESEG-test,UCEC,0.9357798165137615
+TCGA test,OVESEG-test,UCS,0.8181818181818182
+TCGA test,OVESEG-test,UVM,1.0
+TCGA test,OVE fold change,ACC,1.0
+TCGA test,OVE fold change,BLCA,0.8148148148148148
+TCGA test,OVE fold change,BRCA,0.9817351598173516
+TCGA test,OVE fold change,CESC,0.9344262295081968
+TCGA test,OVE fold change,CHOL,0.7142857142857143
+TCGA test,OVE fold change,COAD,0.7608695652173914
+TCGA test,OVE fold change,DLBC,1.0
+TCGA test,OVE fold change,ESCA,0.7837837837837838
+TCGA test,OVE fold change,GBM,0.9107142857142857
+TCGA test,OVE fold change,HNSC,0.8942307692307693
+TCGA test,OVE fold change,KICH,0.8461538461538461
+TCGA test,OVE fold change,KIRC,0.8962264150943396
+TCGA test,OVE fold change,KIRP,0.9137931034482759
+TCGA test,OVE fold change,LAML,1.0
+TCGA test,OVE fold change,LGG,0.883495145631068
+TCGA test,OVE fold change,LIHC,0.9459459459459459
+TCGA test,OVE fold change,LUAD,0.9519230769230769
+TCGA test,OVE fold change,LUSC,0.89
+TCGA test,OVE fold change,MESO,1.0
+TCGA test,OVE fold change,OV,0.9647058823529412
+TCGA test,OVE fold change,PAAD,0.9428571428571428
+TCGA test,OVE fold change,PCPG,1.0
+TCGA test,OVE fold change,PRAD,1.0
+TCGA test,OVE fold change,READ,0.48484848484848486
+TCGA test,OVE fold change,SARC,0.9230769230769231
+TCGA test,OVE fold change,SKCM,0.9574468085106383
+TCGA test,OVE fold change,STAD,0.8780487804878049
+TCGA test,OVE fold change,TGCT,1.0
+TCGA test,OVE fold change,THCA,0.9801980198019802
+TCGA test,OVE fold change,THYM,1.0
+TCGA test,OVE fold change,UCEC,0.926605504587156
+TCGA test,OVE fold change,UCS,0.8181818181818182
+TCGA test,OVE fold change,UVM,1.0
+TCGA test,"OVESEG-test, all genes",ACC,1.0
+TCGA test,"OVESEG-test, all genes",BLCA,0.9135802469135802
+TCGA test,"OVESEG-test, all genes",BRCA,0.9863013698630136
+TCGA test,"OVESEG-test, all genes",CESC,0.9508196721311475
+TCGA test,"OVESEG-test, all genes",CHOL,0.5714285714285714
+TCGA test,"OVESEG-test, all genes",COAD,0.8478260869565217
+TCGA test,"OVESEG-test, all genes",DLBC,1.0
+TCGA test,"OVESEG-test, all genes",ESCA,0.8648648648648649
+TCGA test,"OVESEG-test, all genes",GBM,0.9285714285714286
+TCGA test,"OVESEG-test, all genes",HNSC,0.9423076923076923
+TCGA test,"OVESEG-test, all genes",KICH,0.8461538461538461
+TCGA test,"OVESEG-test, all genes",KIRC,0.9150943396226415
+TCGA test,"OVESEG-test, all genes",KIRP,0.9137931034482759
+TCGA test,"OVESEG-test, all genes",LAML,1.0
+TCGA test,"OVESEG-test, all genes",LGG,0.9223300970873787
+TCGA test,"OVESEG-test, all genes",LIHC,0.9324324324324325
+TCGA test,"OVESEG-test, all genes",LUAD,0.9326923076923077
+TCGA test,"OVESEG-test, all genes",LUSC,0.88
+TCGA test,"OVESEG-test, all genes",MESO,1.0
+TCGA test,"OVESEG-test, all genes",OV,0.9764705882352941
+TCGA test,"OVESEG-test, all genes",PAAD,0.9142857142857143
+TCGA test,"OVESEG-test, all genes",PCPG,1.0
+TCGA test,"OVESEG-test, all genes",PRAD,1.0
+TCGA test,"OVESEG-test, all genes",READ,0.6060606060606061
+TCGA test,"OVESEG-test, all genes",SARC,0.9423076923076923
+TCGA test,"OVESEG-test, all genes",SKCM,0.9468085106382979
+TCGA test,"OVESEG-test, all genes",STAD,0.8780487804878049
+TCGA test,"OVESEG-test, all genes",TGCT,1.0
+TCGA test,"OVESEG-test, all genes",THCA,0.9900990099009901
+TCGA test,"OVESEG-test, all genes",THYM,1.0
+TCGA test,"OVESEG-test, all genes",UCEC,0.9357798165137615
+TCGA test,"OVESEG-test, all genes",UCS,0.7272727272727273
+TCGA test,"OVESEG-test, all genes",UVM,1.0
+TCGA test,"OVE fold change, all genes",ACC,1.0
+TCGA test,"OVE fold change, all genes",BLCA,0.9012345679012346
+TCGA test,"OVE fold change, all genes",BRCA,0.9817351598173516
+TCGA test,"OVE fold change, all genes",CESC,0.9836065573770492
+TCGA test,"OVE fold change, all genes",CHOL,0.8571428571428571
+TCGA test,"OVE fold change, all genes",COAD,0.8260869565217391
+TCGA test,"OVE fold change, all genes",DLBC,1.0
+TCGA test,"OVE fold change, all genes",ESCA,0.8108108108108109
+TCGA test,"OVE fold change, all genes",GBM,0.9285714285714286
+TCGA test,"OVE fold change, all genes",HNSC,0.9423076923076923
+TCGA test,"OVE fold change, all genes",KICH,0.8461538461538461
+TCGA test,"OVE fold change, all genes",KIRC,0.9150943396226415
+TCGA test,"OVE fold change, all genes",KIRP,0.9310344827586207
+TCGA test,"OVE fold change, all genes",LAML,1.0
+TCGA test,"OVE fold change, all genes",LGG,0.9223300970873787
+TCGA test,"OVE fold change, all genes",LIHC,0.9594594594594594
+TCGA test,"OVE fold change, all genes",LUAD,0.9326923076923077
+TCGA test,"OVE fold change, all genes",LUSC,0.88
+TCGA test,"OVE fold change, all genes",MESO,1.0
+TCGA test,"OVE fold change, all genes",OV,0.9764705882352941
+TCGA test,"OVE fold change, all genes",PAAD,0.9142857142857143
+TCGA test,"OVE fold change, all genes",PCPG,1.0
+TCGA test,"OVE fold change, all genes",PRAD,1.0
+TCGA test,"OVE fold change, all genes",READ,0.45454545454545453
+TCGA test,"OVE fold change, all genes",SARC,0.9230769230769231
+TCGA test,"OVE fold change, all genes",SKCM,0.9468085106382979
+TCGA test,"OVE fold change, all genes",STAD,0.926829268292683
+TCGA test,"OVE fold change, all genes",TGCT,1.0
+TCGA test,"OVE fold change, all genes",THCA,0.9900990099009901
+TCGA test,"OVE fold change, all genes",THYM,1.0
+TCGA test,"OVE fold change, all genes",UCEC,0.926605504587156
+TCGA test,"OVE fold change, all genes",UCS,0.8181818181818182
+TCGA test,"OVE fold change, all genes",UVM,1.0

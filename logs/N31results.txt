@@ -1,0 +1,243 @@
+N31 results-
+
+Cell 1:
+[start 2026-12-25 23:28:31]
+ready | R processes at a time: 33
+[end   2026-12-25 23:28:33 | elapsed 0:00:01]
+
+Cell 2:
+[start 2026-12-25 23:28:33]
+development: (8374, 60660) | types: 33 | removed genes: 1496 (annotation 1469, read length 27)
+read-length genes (must equal the N15 Cell 13 list): FAM50A, TOM1, LGALS12, GNAT2, EGLN1, CAPN11, CIB3, ST8SIA6, MS4A14, TMEM208, NPIPB12, S100G, LDHAL6B, HTR1F, MAP6D1, ZBTB20, LRRC70, PRSS48, ZNF460, SETSIP, ATP5MGL, NACA2, MGAM, GTF2I, SRXN1, NUDT3, NBPF26
+[end   2026-12-25 23:28:36 | elapsed 0:00:03]
+
+Cell 3:
+[start 2026-12-25 23:28:36]
+halves: 4178 and 4196 tumours | candidate genes: 968 (pool), 10955 (all filtered) | 0.4 min
+control: CertTuple is reproduced for 33 of 33 classes
+[end   2026-12-25 23:29:03 | elapsed 0:00:27]
+
+Cell 4:
+[start 2026-12-25 23:29:03]
+DE and k-TSP: 0.8 min
+OVESEG: 10.5 min
+     DE, against every type  DE, one-vs-rest  OVESEG  k-TSP
+min                       0              300       2    300
+50%                      21              300      90    300
+max                     300              300     300    300
+[end   2026-12-25 23:39:32 | elapsed 0:10:29]
+
+Cell 5:
+[start 2026-12-25 23:39:32]
+multiclassPairs: 8.0 min
+LASSO: 8.6 min
+Boruta: 27.8 min
+     Boruta  DE, against every type  DE, one-vs-rest  LASSO  OVESEG  k-TSP  multiclassPairs
+min      43                       0              300      2       2    300               50
+50%     109                      21              300     11      90    300               50
+max     251                     300              300     17     300    300               50
+305357
+[end   2026-12-26 00:07:22 | elapsed 0:27:50]
+
+Cell 6:
+[start 2026-12-26 00:07:22]
+certified_methods.pkl sha256 b69d48c35315ae60d7d1b6961ce379a688fff834a653ca545e10b33c706be3a2
+classes with a panel (of 33): {'CertTuple': 29, 'DE, against every type + certificate': 18, 'DE, against every type, top 8': 29, 'DE, one-vs-rest + certificate': 14, 'DE, one-vs-rest, top 8': 33, 'k-TSP + certificate': 21, 'k-TSP, top 8': 33, 'OVESEG + certificate': 16, 'OVESEG, top 8': 33, 'multiclassPairs + certificate': 14, 'multiclassPairs, top 8': 33, 'LASSO + certificate': 12, 'LASSO, top 8': 33, 'Boruta + certificate': 12, 'Boruta, top 8': 33}
+
+=== CPTAC ===
+                                      types  features  replication  auc80  fixed_cut  median_prevalence  classes that hold   bacc
+method                                                                                                                           
+CertTuple                                12        66        0.939  0.924      0.742              0.922                 12  0.905
+DE, against every type + certificate      7        22        1.000  0.909      0.818              0.863                  7  0.770
+DE, against every type, top 8            12        90        0.756  0.711      0.411              0.603                 11  0.908
+DE, one-vs-rest + certificate             5        15        1.000  0.933      0.933              0.980                  5  0.730
+DE, one-vs-rest, top 8                   14       112        0.250  0.348      0.071              0.041                  3  0.935
+k-TSP + certificate                       8        45        0.978  0.978      0.756              0.901                  8  0.926
+k-TSP, top 8                             14       112        0.661  0.705      0.268              0.704                 11  0.886
+OVESEG + certificate                      6        21        1.000  0.905      0.952              0.894                  6  0.740
+OVESEG, top 8                            14       106        0.604  0.547      0.321              0.468                 10  0.810
+multiclassPairs + certificate             5        14        1.000  1.000      0.857              0.957                  5  0.828
+multiclassPairs, top 8                   14       112        0.652  0.652      0.161              0.596                 11  0.880
+LASSO + certificate                       6        12        1.000  1.000      0.917              0.898                  6  0.724
+LASSO, top 8                             14       111        0.441  0.432      0.153              0.311                  7  0.912
+Boruta + certificate                      5        13        1.000  0.923      1.000              0.974                  5  0.761
+Boruta, top 8                            14       112        0.571  0.607      0.161              0.504                  8  0.873
+effect of the certificate (certified minus top 8, same candidates, all classes):
+  DE, against every type   rep_prev +0.244 [+0.122, +0.381] | rep_auc +0.198 [+0.033, +0.333] | rep_cut +0.407 [+0.187, +0.657]
+  DE, one-vs-rest          rep_prev +0.750 [+0.616, +0.866] | rep_auc +0.585 [+0.357, +0.786] | rep_cut +0.862 [+0.732, +0.991]
+  k-TSP                    rep_prev +0.317 [+0.152, +0.497] | rep_auc +0.272 [+0.121, +0.446] | rep_cut +0.488 [+0.323, +0.685]
+  OVESEG                   rep_prev +0.396 [+0.230, +0.585] | rep_auc +0.358 [+0.125, +0.604] | rep_cut +0.632 [+0.452, +0.830]
+  multiclassPairs          rep_prev +0.348 [+0.188, +0.527] | rep_auc +0.348 [+0.179, +0.527] | rep_cut +0.696 [+0.514, +0.920]
+  LASSO                    rep_prev +0.559 [+0.429, +0.697] | rep_auc +0.568 [+0.420, +0.721] | rep_cut +0.764 [+0.614, +0.936]
+  Boruta                   rep_prev +0.429 [+0.250, +0.607] | rep_auc +0.316 [+0.004, +0.562] | rep_cut +0.839 [+0.723, +0.929]
+CertTuple minus:
+set                                                 all types                                                      same types, same size                                                  
+outcome                                              rep_prev                  rep_auc                  rep_cut                 rep_prev                  rep_auc                  rep_cut
+comparator                                                                                                                                                                                
+DE, against every type + certificate  -0.061 [-0.125, +0.000]  +0.015 [-0.102, +0.192]  -0.076 [-0.273, +0.113]  -0.023 [-0.068, +0.000]  +0.053 [+0.000, +0.195]  -0.009 [-0.224, +0.202]
+DE, against every type, top 8         +0.184 [+0.087, +0.280]  +0.213 [+0.120, +0.314]  +0.331 [+0.140, +0.511]  +0.154 [+0.049, +0.269]  +0.185 [+0.060, +0.315]  +0.308 [+0.093, +0.519]
+DE, one-vs-rest + certificate         -0.061 [-0.124, +0.000]  -0.009 [-0.101, +0.151]  -0.191 [-0.333, -0.087]  -0.031 [-0.088, +0.000]  +0.004 [-0.023, +0.089]  -0.121 [-0.286, +0.005]
+DE, one-vs-rest, top 8                +0.689 [+0.560, +0.814]  +0.576 [+0.400, +0.749]  +0.671 [+0.590, +0.758]  +0.621 [+0.463, +0.788]  +0.530 [+0.345, +0.714]  +0.621 [+0.507, +0.721]
+k-TSP + certificate                   -0.038 [-0.077, +0.000]  -0.054 [-0.118, +0.000]  -0.013 [-0.157, +0.094]  -0.031 [-0.071, +0.000]  -0.049 [-0.121, +0.000]  -0.006 [-0.150, +0.098]
+k-TSP, top 8                          +0.279 [+0.107, +0.471]  +0.219 [+0.046, +0.420]  +0.475 [+0.332, +0.619]  +0.106 [+0.000, +0.265]  +0.061 [-0.046, +0.190]  +0.318 [+0.182, +0.487]
+OVESEG + certificate                  -0.061 [-0.125, +0.000]  +0.019 [-0.101, +0.219]  -0.210 [-0.325, -0.082]  -0.025 [-0.071, +0.000]  +0.055 [+0.000, +0.212]  -0.172 [-0.306, -0.051]
+OVESEG, top 8                         +0.336 [+0.181, +0.499]  +0.377 [+0.209, +0.558]  +0.422 [+0.237, +0.597]  +0.227 [+0.082, +0.417]  +0.258 [+0.113, +0.422]  +0.318 [+0.150, +0.488]
+multiclassPairs + certificate         -0.061 [-0.123, +0.000]  -0.076 [-0.151, +0.000]  -0.115 [-0.317, +0.083]  +0.000 [+0.000, +0.000]  +0.000 [+0.000, +0.000]  -0.045 [-0.231, +0.115]
+multiclassPairs, top 8                +0.288 [+0.118, +0.485]  +0.272 [+0.102, +0.467]  +0.582 [+0.493, +0.671]  +0.106 [+0.014, +0.220]  +0.136 [+0.030, +0.269]  +0.470 [+0.349, +0.568]
+LASSO + certificate                   -0.061 [-0.125, +0.000]  -0.076 [-0.151, +0.000]  -0.174 [-0.333, -0.071]  -0.025 [-0.071, +0.000]  -0.050 [-0.143, +0.000]  -0.142 [-0.333, -0.020]
+LASSO, top 8                          +0.498 [+0.350, +0.657]  +0.492 [+0.327, +0.669]  +0.589 [+0.487, +0.700]  +0.364 [+0.233, +0.500]  +0.379 [+0.205, +0.554]  +0.485 [+0.333, +0.614]
+Boruta + certificate                  -0.061 [-0.124, +0.000]  +0.001 [-0.101, +0.260]  -0.258 [-0.334, -0.175]  -0.031 [-0.088, +0.000]  +0.014 [-0.021, +0.199]  -0.188 [-0.286, -0.088]
+Boruta, top 8                         +0.368 [+0.190, +0.554]  +0.317 [+0.133, +0.527]  +0.582 [+0.480, +0.693]  +0.182 [+0.066, +0.323]  +0.182 [+0.045, +0.362]  +0.485 [+0.358, +0.605]
+
+=== GDC external ===
+                                      types  features  replication  auc80  fixed_cut  median_prevalence  classes that hold   bacc
+method                                                                                                                           
+CertTuple                                11        60        0.917  0.867      0.767              0.898                 11  0.834
+DE, against every type + certificate      7        34        0.971  0.912      0.706              0.907                  7  0.808
+DE, against every type, top 8            11        76        0.724  0.658      0.382              0.690                  8  0.827
+DE, one-vs-rest + certificate             6        20        1.000  0.950      0.650              0.956                  6  0.740
+DE, one-vs-rest, top 8                   14       112        0.268  0.295      0.089              0.060                  4  0.813
+k-TSP + certificate                       8        46        0.978  0.978      0.804              0.885                  8  0.826
+k-TSP, top 8                             14       109        0.697  0.716      0.312              0.789                 10  0.790
+OVESEG + certificate                      7        34        0.971  0.912      0.794              0.893                  7  0.774
+OVESEG, top 8                            14       106        0.538  0.519      0.302              0.461                  9  0.773
+multiclassPairs + certificate             4        19        1.000  1.000      0.842              0.979                  4  0.757
+multiclassPairs, top 8                   14       112        0.607  0.679      0.205              0.704                  9  0.785
+LASSO + certificate                       6        17        1.000  1.000      0.765              0.914                  6  0.709
+LASSO, top 8                             14       111        0.468  0.459      0.144              0.304                  8  0.793
+Boruta + certificate                      5        19        1.000  0.947      0.737              0.953                  5  0.723
+Boruta, top 8                            14       112        0.536  0.554      0.125              0.507                 10  0.802
+effect of the certificate (certified minus top 8, same candidates, all classes):
+  DE, against every type   rep_prev +0.247 [+0.108, +0.395] | rep_auc +0.254 [+0.129, +0.396] | rep_cut +0.324 [+0.120, +0.525]
+  DE, one-vs-rest          rep_prev +0.732 [+0.571, +0.875] | rep_auc +0.655 [+0.436, +0.848] | rep_cut +0.561 [+0.417, +0.764]
+  k-TSP                    rep_prev +0.281 [+0.092, +0.500] | rep_auc +0.263 [+0.066, +0.495] | rep_cut +0.492 [+0.304, +0.701]
+  OVESEG                   rep_prev +0.433 [+0.247, +0.632] | rep_auc +0.393 [+0.187, +0.600] | rep_cut +0.492 [+0.302, +0.682]
+  multiclassPairs          rep_prev +0.393 [+0.196, +0.598] | rep_auc +0.321 [+0.125, +0.536] | rep_cut +0.637 [+0.441, +0.893]
+  LASSO                    rep_prev +0.532 [+0.369, +0.697] | rep_auc +0.541 [+0.366, +0.712] | rep_cut +0.621 [+0.446, +0.910]
+  Boruta                   rep_prev +0.464 [+0.286, +0.661] | rep_auc +0.394 [+0.107, +0.616] | rep_cut +0.612 [+0.298, +0.750]
+CertTuple minus:
+set                                                 all types                                                      same types, same size                                                  
+outcome                                              rep_prev                  rep_auc                  rep_cut                 rep_prev                  rep_auc                  rep_cut
+comparator                                                                                                                                                                                
+DE, against every type + certificate  -0.054 [-0.151, +0.055]  -0.045 [-0.154, +0.109]  +0.061 [-0.120, +0.281]  -0.044 [-0.128, +0.000]  -0.042 [-0.136, +0.071]  +0.088 [-0.137, +0.375]
+DE, against every type, top 8         +0.193 [+0.038, +0.348]  +0.209 [+0.045, +0.387]  +0.385 [+0.092, +0.683]  +0.169 [+0.000, +0.339]  +0.136 [-0.017, +0.302]  +0.356 [+0.019, +0.681]
+DE, one-vs-rest + certificate         -0.083 [-0.164, -0.013]  -0.083 [-0.167, +0.036]  +0.117 [-0.074, +0.335]  -0.054 [-0.154, +0.000]  -0.083 [-0.150, +0.000]  +0.073 [-0.167, +0.338]
+DE, one-vs-rest, top 8                +0.649 [+0.489, +0.804]  +0.572 [+0.367, +0.778]  +0.677 [+0.492, +0.859]  +0.533 [+0.343, +0.725]  +0.450 [+0.206, +0.707]  +0.617 [+0.375, +0.826]
+k-TSP + certificate                   -0.062 [-0.129, -0.006]  -0.112 [-0.223, -0.018]  -0.038 [-0.135, +0.076]  -0.052 [-0.128, +0.000]  -0.109 [-0.218, -0.008]  -0.036 [-0.142, +0.083]
+k-TSP, top 8                          +0.219 [+0.020, +0.446]  +0.151 [-0.054, +0.384]  +0.455 [+0.232, +0.691]  -0.014 [-0.109, +0.089]  -0.082 [-0.190, +0.024]  +0.284 [+0.059, +0.529]
+OVESEG + certificate                  -0.054 [-0.151, +0.055]  -0.045 [-0.154, +0.109]  -0.027 [-0.251, +0.260]  -0.044 [-0.128, +0.000]  -0.042 [-0.136, +0.071]  -0.015 [-0.278, +0.369]
+OVESEG, top 8                         +0.379 [+0.190, +0.578]  +0.348 [+0.159, +0.553]  +0.465 [+0.217, +0.704]  +0.183 [+0.017, +0.346]  +0.133 [+0.014, +0.266]  +0.317 [+0.031, +0.589]
+multiclassPairs + certificate         -0.083 [-0.164, -0.013]  -0.133 [-0.242, -0.033]  -0.075 [-0.274, +0.083]  +0.000 [+0.000, +0.000]  +0.000 [+0.000, +0.000]  -0.003 [-0.102, +0.049]
+multiclassPairs, top 8                +0.310 [+0.111, +0.530]  +0.188 [-0.017, +0.413]  +0.561 [+0.407, +0.728]  +0.117 [+0.000, +0.254]  -0.033 [-0.164, +0.091]  +0.467 [+0.308, +0.620]
+LASSO + certificate                   -0.083 [-0.164, -0.013]  -0.133 [-0.245, -0.033]  +0.002 [-0.235, +0.303]  +0.000 [+0.000, +0.000]  -0.081 [-0.231, +0.000]  +0.025 [-0.189, +0.357]
+LASSO, top 8                          +0.448 [+0.289, +0.622]  +0.407 [+0.226, +0.591]  +0.623 [+0.425, +0.819]  +0.283 [+0.172, +0.407]  +0.233 [+0.061, +0.411]  +0.500 [+0.243, +0.732]
+Boruta + certificate                  -0.083 [-0.164, -0.013]  -0.081 [-0.164, +0.133]  +0.030 [-0.212, +0.439]  +0.000 [+0.000, +0.000]  -0.045 [-0.082, +0.086]  +0.063 [-0.234, +0.505]
+Boruta, top 8                         +0.381 [+0.212, +0.567]  +0.313 [+0.141, +0.491]  +0.642 [+0.458, +0.824]  +0.217 [+0.077, +0.378]  +0.150 [+0.014, +0.321]  +0.583 [+0.351, +0.786]
+
+=== TCGA test ===
+                                      types  features  replication  auc80  fixed_cut  median_prevalence  classes that hold   bacc
+method                                                                                                                           
+CertTuple                                29       159        1.000  0.969      0.862              0.923                 29  0.932
+DE, against every type + certificate     18        99        0.990  0.939      0.889              0.923                 18  0.891
+DE, against every type, top 8            29       204        0.735  0.686      0.642              0.642                 23  0.914
+DE, one-vs-rest + certificate            14        71        0.986  0.972      0.901              0.933                 14  0.880
+DE, one-vs-rest, top 8                   33       264        0.167  0.182      0.125              0.000                  5  0.926
+k-TSP + certificate                      21       135        0.993  0.985      0.919              0.936                 21  0.917
+k-TSP, top 8                             33       260        0.554  0.577      0.454              0.520                 21  0.933
+OVESEG + certificate                     16        96        0.990  0.948      0.885              0.923                 16  0.895
+OVESEG, top 8                            33       258        0.539  0.477      0.492              0.466                 20  0.915
+multiclassPairs + certificate            14        75        0.987  1.000      0.920              0.959                 14  0.899
+multiclassPairs, top 8                   33       264        0.390  0.398      0.307              0.207                 14  0.925
+LASSO + certificate                      12        42        1.000  0.952      0.976              0.947                 12  0.779
+LASSO, top 8                             33       249        0.277  0.261      0.241              0.057                 10  0.914
+Boruta + certificate                     12        65        0.969  0.954      0.908              0.949                 12  0.881
+Boruta, top 8                            33       264        0.326  0.311      0.242              0.084                  9  0.914
+effect of the certificate (certified minus top 8, same candidates, all classes):
+  DE, against every type   rep_prev +0.255 [+0.154, +0.373] | rep_auc +0.253 [+0.152, +0.365] | rep_cut +0.247 [+0.134, +0.380]
+  DE, one-vs-rest          rep_prev +0.819 [+0.733, +0.902] | rep_auc +0.790 [+0.698, +0.874] | rep_cut +0.776 [+0.675, +0.875]
+  k-TSP                    rep_prev +0.439 [+0.312, +0.572] | rep_auc +0.408 [+0.270, +0.552] | rep_cut +0.465 [+0.322, +0.610]
+  OVESEG                   rep_prev +0.451 [+0.314, +0.589] | rep_auc +0.471 [+0.335, +0.603] | rep_cut +0.393 [+0.267, +0.527]
+  multiclassPairs          rep_prev +0.597 [+0.466, +0.723] | rep_auc +0.602 [+0.466, +0.735] | rep_cut +0.613 [+0.486, +0.738]
+  LASSO                    rep_prev +0.723 [+0.612, +0.825] | rep_auc +0.691 [+0.569, +0.798] | rep_cut +0.735 [+0.624, +0.840]
+  Boruta                   rep_prev +0.643 [+0.516, +0.769] | rep_auc +0.643 [+0.513, +0.754] | rep_cut +0.665 [+0.529, +0.814]
+CertTuple minus:
+set                                                 all types                                                      same types, same size                                                  
+outcome                                              rep_prev                  rep_auc                  rep_cut                 rep_prev                  rep_auc                  rep_cut
+comparator                                                                                                                                                                                
+DE, against every type + certificate  +0.010 [+0.000, +0.033]  +0.029 [-0.014, +0.100]  -0.027 [-0.094, +0.037]  +0.012 [+0.000, +0.037]  +0.024 [-0.013, +0.085]  +0.002 [-0.058, +0.058]
+DE, against every type, top 8         +0.265 [+0.162, +0.385]  +0.282 [+0.172, +0.413]  +0.219 [+0.102, +0.354]  +0.208 [+0.112, +0.314]  +0.202 [+0.099, +0.326]  +0.164 [+0.059, +0.284]
+DE, one-vs-rest + certificate         +0.014 [+0.000, +0.044]  -0.003 [-0.034, +0.047]  -0.040 [-0.119, +0.048]  +0.016 [+0.000, +0.048]  -0.001 [-0.042, +0.053]  -0.026 [-0.099, +0.062]
+DE, one-vs-rest, top 8                +0.833 [+0.742, +0.913]  +0.787 [+0.683, +0.883]  +0.737 [+0.641, +0.827]  +0.761 [+0.646, +0.864]  +0.711 [+0.590, +0.826]  +0.679 [+0.571, +0.784]
+k-TSP + certificate                   +0.007 [+0.000, +0.024]  -0.017 [-0.037, +0.000]  -0.057 [-0.131, +0.017]  +0.008 [+0.000, +0.026]  -0.012 [-0.028, +0.000]  -0.069 [-0.146, +0.005]
+k-TSP, top 8                          +0.446 [+0.318, +0.578]  +0.392 [+0.250, +0.538]  +0.408 [+0.281, +0.535]  +0.236 [+0.144, +0.346]  +0.185 [+0.087, +0.295]  +0.237 [+0.137, +0.352]
+OVESEG + certificate                  +0.010 [+0.000, +0.034]  +0.021 [-0.020, +0.086]  -0.024 [-0.092, +0.043]  +0.012 [+0.000, +0.038]  +0.011 [-0.022, +0.062]  -0.005 [-0.066, +0.054]
+OVESEG, top 8                         +0.461 [+0.325, +0.598]  +0.492 [+0.351, +0.630]  +0.369 [+0.237, +0.506]  +0.314 [+0.190, +0.448]  +0.340 [+0.206, +0.483]  +0.220 [+0.105, +0.344]
+multiclassPairs + certificate         +0.013 [+0.000, +0.042]  -0.031 [-0.076, +0.000]  -0.058 [-0.129, +0.024]  +0.015 [+0.000, +0.047]  +0.000 [+0.000, +0.000]  -0.047 [-0.134, +0.051]
+multiclassPairs, top 8                +0.610 [+0.477, +0.735]  +0.571 [+0.430, +0.712]  +0.555 [+0.422, +0.680]  +0.428 [+0.296, +0.566]  +0.390 [+0.244, +0.550]  +0.428 [+0.286, +0.571]
+LASSO + certificate                   +0.000 [+0.000, +0.000]  +0.016 [-0.053, +0.135]  -0.115 [-0.198, -0.022]  +0.000 [+0.000, +0.000]  +0.005 [-0.101, +0.147]  -0.049 [-0.123, +0.044]
+LASSO, top 8                          +0.723 [+0.612, +0.825]  +0.708 [+0.585, +0.822]  +0.621 [+0.495, +0.736]  +0.588 [+0.461, +0.709]  +0.609 [+0.478, +0.738]  +0.509 [+0.369, +0.637]
+Boruta + certificate                  +0.031 [+0.000, +0.098]  +0.015 [-0.027, +0.098]  -0.046 [-0.136, +0.056]  +0.035 [+0.000, +0.105]  +0.014 [-0.043, +0.102]  -0.029 [-0.110, +0.048]
+Boruta, top 8                         +0.674 [+0.542, +0.799]  +0.658 [+0.514, +0.792]  +0.619 [+0.500, +0.731]  +0.528 [+0.373, +0.679]  +0.522 [+0.357, +0.689]  +0.509 [+0.373, +0.642]
+
+PRE-SPECIFIED READING
+1. certificate is a general filter: YES (7 of 7 methods)
+2. CertTuple's search adds reliability: NO (0 of 7 methods)
+3. CertTuple's search adds coverage: YES (29 classes hold; best certified method: k-TSP + certificate, 21)
+[end   2026-12-26 00:08:52 | elapsed 0:01:30]
+
+Cell 7:
+[start 2026-12-26 00:08:52]
+small reference classes and tolerance factors: {'ACC': (np.int64(31), 2.07), 'CHOL': (np.int64(14), 2.36), 'DLBC': (np.int64(19), 2.23), 'KICH': (np.int64(27), 2.11), 'MESO': (np.int64(35), 2.04), 'UCS': (np.int64(23), 2.16), 'UVM': (np.int64(32), 2.06)}
+                    ACC  BLCA  BRCA  CESC  CHOL  COAD  DLBC  ESCA  GBM  HNSC  KICH  KIRC  KIRP  LAML  LGG  LIHC  LUAD  LUSC  MESO  OV  PAAD  PCPG  PRAD  READ  SARC  SKCM  STAD  TGCT  THCA  THYM  UCEC  UCS  UVM
+panel, usual          5     3     8     1     2     0     8     0    5     1     7     8     8     8    8     8     6     1     8   8     2     8     2     0     5     8     0     8     5     6     3    1    8
+panel, strict         5     4     8     1     2     0     8     0    5     1     8     8     8     8    8     8     5     1     8   8     2     8     2     0     4     8     0     8     5     6     3    1    8
+unchanged features    5     1     1     1     2     0     7     0    5     1     6     8     4     8    8     0     5     1     6   6     0     8     2     0     3     5     0     6     5     4     3    1    8
+classes with a panel: {'panel, usual': 29, 'panel, strict': 29} | lost: [] | features: {'panel, usual': 159, 'panel, strict': 159, 'unchanged features': 120}
+strict.pkl sha256 71b0df00b9323305429cd38c97952d147dc8cbe8ca2141980498c80697a1080d
+
+=== CPTAC ===
+                             types  features  replication  auc80  fixed_cut  median_prevalence  classes that hold   bacc
+method                                                                                                                  
+CertTuple                       12        66        0.939  0.924      0.742              0.922                 12  0.905
+CertTuple, strict threshold     12        65        0.938  0.923      0.785              0.923                 12  0.908
+
+=== GDC external ===
+                             types  features  replication  auc80  fixed_cut  median_prevalence  classes that hold   bacc
+method                                                                                                                  
+CertTuple                       11        60        0.917  0.867      0.767              0.898                 11  0.834
+CertTuple, strict threshold     11        59        0.915  0.881      0.729              0.898                 11  0.833
+
+=== TCGA test ===
+                             types  features  replication  auc80  fixed_cut  median_prevalence  classes that hold   bacc
+method                                                                                                                  
+CertTuple                       29       159          1.0  0.969      0.862              0.923                 29  0.932
+CertTuple, strict threshold     29       159          1.0  0.981      0.868              0.923                 29  0.927
+[end   2026-12-26 00:09:11 | elapsed 0:00:18]
+
+Cell 8:
+[start 2026-12-26 00:09:11]
+candidate genes: 1022 and 11871 | 0.4 min
+panel sizes, class: with removal -> without: {'CHOL': '2 -> 0', 'COAD': '0 -> 0', 'ESCA': '0 -> 1', 'READ': '0 -> 0', 'STAD': '0 -> 0'}
+no_gene_removal.pkl sha256 252b51487a053c0d9a1c9c41533d32969bd789d53dcbf08ed0dc3a98cf593655
+
+=== CPTAC ===
+                            types  features  replication  auc80  fixed_cut  median_prevalence  classes that hold
+method                                                                                                          
+CertTuple                      12        66        0.939  0.924      0.742              0.922                 12
+CertTuple, no gene removal     12        78        0.872  0.859      0.628              0.889                 11
+
+=== GDC external ===
+                            types  features  replication  auc80  fixed_cut  median_prevalence  classes that hold
+method                                                                                                          
+CertTuple                      11        60        0.917  0.867      0.767              0.898                 11
+CertTuple, no gene removal     12        70        0.857  0.771      0.714              0.854                 10
+
+=== TCGA test ===
+                            types  features  replication  auc80  fixed_cut  median_prevalence  classes that hold
+method                                                                                                          
+CertTuple                      29       159          1.0  0.969      0.862              0.923                 29
+CertTuple, no gene removal     29       170          1.0  0.935      0.876              0.923                 29
+
+features of the abstaining classes, if any (genes that the paper removes are marked):
+  ESCA 1: DSC3 + RPS27AP5 (no longer protein-coding)  minus  NPM3 + ADPRS | GDC external 0.04, TCGA test 0.59
+[end   2026-12-26 00:09:55 | elapsed 0:00:44]

@@ -1,0 +1,34 @@
+class,status,folds,folds_with_panel,panel,size,replication,jaccard,n_core,core_genes
+BLCA,validated,5,5,5.2,3.3461538461538463,1.0,0.36693487383292483,9,"UPK1A(up), PPARG(up), SNX31(up), PLA2G2F(up), UPK2(up), VGLL1(up), RGMA(down), HGD(down), SLC34A2(down)"
+BRCA,validated,5,5,7.6,3.4473684210526314,1.0,0.382642318168634,13,"FOXA1(up), ANKRD30A(up), SCGB2A2(up), XBP1(up), ESR1(up), IRX5(up), LMX1B(up), GATA3(up), PRLR(up), AARD(up), HNF1B(down), AZGP1(up), EFHD1(up)"
+DLBC,validated,5,5,8.0,2.925,1.0,0.1596992091472194,5,"POU2AF1(up), PAX5(up), IL21R(up), POU2F2(up), CD19(up)"
+GBM,validated,5,5,5.8,3.4482758620689653,0.8620689655172413,0.24632076098877106,8,"ATP5MGL(up), HEPACAM(up), B4GALT1(down), FBXW4(down), HMGN5(down), SPINK8(up), FCGBP(up), NOX4(up)"
+HNSC,validated,5,5,3.4,3.8823529411764706,0.9411764705882353,0.17015261888468242,3,"KRT5(up), HOXB5(down), KRT14(up)"
+KICH,validated,5,5,6.2,2.6451612903225805,0.7333333333333333,0.24611127443894842,6,"PVALB(up), BSND(up), TMEM213(up), RHCG(up), ATP6V0A4(up), ATP6V0D2(up)"
+KIRC,validated,5,5,8.0,3.275,1.0,0.233684723601306,7,"SLC6A3(up), NDUFA4L2(up), ENPP3(up), SLC28A1(up), GAL3ST1(up), ENPEP(up), MYOCOS(up)"
+KIRP,validated,5,5,8.0,3.775,1.0,0.2185122847829803,7,"PDZK1(up), CCDC198(up), PCDH17(down), CRYAB(up), TSPAN7(down), LRRN4(up), NDUFA4L2(down)"
+LGG,validated,5,5,8.0,3.55,1.0,0.25784255212536217,10,"ATP5MGL(down), NOX4(down), SERPINH1(down), ATP1B2(up), BLOC1S1(down), KCNJ10(up), CDH20(up), HMGN5(up), GNAO1(up), CACNG7(up)"
+LIHC,validated,5,5,8.0,2.9,1.0,0.2151190063206767,7,"ALB(up), ITIH1(up), ITIH2(up), RAB36(down), AMBP(up), GC(up), MTTP(up)"
+LUAD,validated,5,5,5.6,3.5,1.0,0.3010365326790386,9,"NKX2-1(up), SFTPB(up), SFTA2(up), NAPSA(up), NTRK2(down), CRYAB(down), DSC3(down), LGSN(up), GGTLC1(up)"
+LUSC,validated,5,3,0.6,4.0,1.0,0.20634920634920637,0,
+MESO,validated,5,5,8.0,3.65,1.0,0.3176852037665695,15,"TM4SF1(up), UPK3B(up), EFEMP1(up), CALB2(up), BSPRY(down), SLC44A4(down), CPA4(up), KLHL13(down), CLIC3(up), GALNT9(up), MSLN(up), RAB25(down), LRRN4(up), MYRF(up), GJB1(down)"
+OV,validated,5,5,8.0,3.55,0.95,0.29490315300611536,11,"WT1(up), KLK7(up), ZNF503(up), KCNK15(up), BCAM(up), MUC16(up), DOK5(up), RAB5IF(up), TMEM238(up), RAMP3(down), CTU1(up)"
+PAAD,validated,5,5,1.8,3.7777777777777777,1.0,0.06744810744810745,1,INS(up)
+PCPG,validated,5,5,6.8,2.7941176470588234,1.0,0.31410339174173985,8,"DBH(up), PHOX2A(up), SLC18A1(up), PHOX2B(up), CHGA(up), TH(up), CDH1(down), CHRNA3(up)"
+PRAD,validated,5,5,2.2,2.909090909090909,1.0,0.2724025974025974,2,"KLK2(up), KLK3(up)"
+SARC,validated,5,5,6.0,3.7666666666666666,1.0,0.1626686702314173,3,"OSR2(up), FAM83H(down), COL6A2(up)"
+SKCM,validated,5,5,7.8,3.5128205128205128,1.0,0.3647866522452825,16,"SLC45A2(up), GPRC5C(down), FOXD3(up), SOX10(up), TMEM200C(down), TYR(up), FMN1(up), DCT(up), SLC24A5(up), CDH19(up), DUSP4(up), HSPB7(down), PNMA3(down), EFHD1(down), ART5(down), S100B(up)"
+TGCT,validated,5,5,6.6,3.1818181818181817,1.0,0.15504956065439937,5,"VRTN(up), LIN28A(up), KHDC3L(up), GDF3(up), DPPA5(up)"
+THCA,validated,5,5,6.4,2.59375,1.0,0.3077905267035702,7,"NKX2-1(up), TSHR(up), EMX2(down), FOXE1(up), PAX8(up), TG(up), HOXB7(down)"
+THYM,validated,5,5,3.8,3.3157894736842106,1.0,0.28776415191275867,5,"CCL25(up), PAX1(up), TBATA(up), FOXN1(up), CALML3(up)"
+UCEC,validated,5,5,5.8,3.793103448275862,1.0,0.23448193204290763,8,"DLX6(up), DLX5(up), SCGB2A1(up), MSX1(up), PBX3(down), SOX17(up), ESR1(up), RHEB(down)"
+UVM,validated,5,5,8.0,3.375,1.0,0.4135659101159743,14,"TYRP1(up), LRRN4CL(up), EFHD1(up), HOXD9(down), SLC7A8(up), TMEM200C(up), TNC(down), LEF1(down), PNMA3(up), HOXB7(down), SOX1(up), MLANA(up), GAPDHS(up), LUM(down)"
+ESCA,not validated,5,1,0.4,4.0,0.0,,0,
+STAD,not validated,5,1,0.2,4.0,0.0,,0,
+UCS,not validated,5,2,0.8,3.75,1.0,0.07142857142857142,0,
+ACC,no held-out test,4,4,7.0,3.5,,0.29945690883190884,9,"STAR(up), AMHR2(up), SULT2A1(up), NR0B1(up), CYP11A1(up), MAMSTR(up), NR5A1(up), CHGA(down), FDXR(up)"
+CHOL,no held-out test,4,1,0.5,4.0,,,0,
+LAML,no held-out test,4,4,8.0,2.46875,,0.44746244602566443,7,"NFE2(up), CSF3R(up), HTRA1(down), MPO(up), FLT3(up), CPE(down), RAB44(up)"
+CESC,abstains,5,0,0.0,,,,0,
+COAD,abstains,5,0,0.0,,,,0,
+READ,abstains,5,0,0.0,,,,0,
